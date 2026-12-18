@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 78%.**
+**Active stage completion: 81%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 78% |
+| 1. Audit current catalogue | 10% | In progress | 81% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -75,6 +75,10 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Verified Superprof Ireland's tutor payment options, 10% online-payment commission without Premium, $30 PayPal payout threshold and 3-working-day transfer; disclosed unresolved tutor-specific age interpretation.
 - [x] Added Acumen's inactivity rule: membership may be closed after more than six months without panel activity, with 30 days after notice to redeem or reactivate.
 - [x] Updated the public opportunity cards and evidence register for these findings without changing the visual design.
+- [x] Rechecked Triaba Nigeria's local payment page and terms: country-specific reward range, mobile-network and retailer redemption minimums, delivery timing, and 15+ membership rule are now distinguished from Ireland's separate payout terms.
+- [x] Rechecked Clickworker's official worker pages: country pauses and payment thresholds confirmed; workforce age demographics are not treated as a formal minimum-age rule.
+- [x] Rechecked Respondent's current incentive help: USD incentives, Tremendous redemption, 5% fee with US$1 minimum, country-dependent payout choices and 7–10 business-day timing.
+- [x] Rechecked PlaytestCloud's child-testing guidance and clarified that an adult must create/verify the child profile and supervise the test.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -84,7 +88,7 @@ The audit CSV is an evolving evidence register, not a declaration that all 25 li
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining country/payment/age gaps for Triaba Nigeria, Clickworker, Respondent, Superprof and other partially audited providers; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining country/payment/age gaps for Clickworker, Superprof, Irish Opinions and other partially audited providers; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
