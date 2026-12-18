@@ -20,6 +20,11 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Currency-aware workday and task-rate calculators that require visitor-entered assumptions rather than prefilled earning estimates.
 - Structured metadata, canonical URLs, XML sitemap and GitHub Pages deployment workflow.
 
+## Long-term strategy and autopilot
+- [Master strategy](strategy/MASTER-STRATEGY.md): global earning intelligence, current opportunities, emerging work and five-year future scenarios.
+- [Progress ledger](strategy/PROGRESS.md): weighted roadmap, stage gates and transparent completion reporting. Say **continue** in the project conversation to advance the next stage.
+- The roadmap distinguishes verified live opportunities from emerging signals and speculative future scenarios.
+
 ## Research infrastructure added
 - Machine-readable opportunity record schema in `schemas/opportunity.schema.json`, including country evidence, recruitment status, pay units, payment constraints, sources, confidence and review dates.
 - Research operating manual in `research/README.md`, defining discovery, verification, publication gates, safety rules and review cadence.
