@@ -4,18 +4,18 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 3% (baseline estimate).**  
-**Active stage: Stage 0 — Foundations.**  
-**Active stage completion: 60% (provisional).**
+**Programme completion: 6.5%.**  
+**Active stage: Stage 1 — Audit current catalogue.**  
+**Active stage completion: 15%.**
 
-Percentages are based on the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md), not time spent, commits, or number of discovered links. A stage only earns completion credit for verified deliverables. The estimate is provisional until the Stage 0 acceptance gate is fully checked.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
 ## Weighted roadmap
 
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
-| 0. Foundations | 5% | In progress | 60% |
-| 1. Audit current catalogue | 10% | Not started | 0% |
+| 0. Foundations | 5% | Complete | 100% |
+| 1. Audit current catalogue | 10% | In progress | 15% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -25,7 +25,7 @@ Percentages are based on the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STR
 | 8. Growth and sustainability | 10% | Not started | 0% |
 | 9. Continuous quality and expansion | 10% | Not started | 0% |
 
-## Completed foundation deliverables
+## Stage 0 — Foundations: accepted
 
 - [x] Existing repository inspected before changes.
 - [x] Opportunity evidence schema added at `schemas/opportunity.schema.json`.
@@ -34,18 +34,33 @@ Percentages are based on the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STR
 - [x] Long-term master strategy added at `strategy/MASTER-STRATEGY.md`.
 - [x] Strategy defines current, emerging and five-year future horizons.
 - [x] Strategy defines stage gates, safety rules, evidence standards and weighted progress reporting.
+- [x] Main README links to the strategy and progress ledger.
+- [x] GitHub Pages deployment for the README/strategy baseline commit succeeded (run 50379859266; commit 46add4b572e7f845ee769fa397c89cb428fb09e6).
 
-## Remaining Stage 0 acceptance work
+## Stage 1 — Audit current catalogue
 
-- [ ] Link the strategy and progress ledger from the main README.
-- [ ] Confirm the deployment for the latest commits.
-- [ ] Define and run a baseline audit of the current public listing records.
-- [ ] Confirm the roadmap weighting and initial score after baseline checks.
+- [x] Confirmed the live codebase contains 25 public opportunity records.
+- [x] Created `research/catalogue-audit.csv` with an audit row for every public record.
+- [x] Completed an initial official-source pass for Prolific, UserTesting, Freecash, Clickworker, AttaPoll, OneForma, Outlier, PlaytestCloud and uTest.
+- [x] Recorded material age-label discrepancies for Freecash and AttaPoll.
+- [x] Recorded UserTesting's experience-specific country coverage and explicit Nigeria exclusion.
+- [ ] Complete official-source verification for every remaining provider and every material public claim.
+- [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
+- [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
+- [ ] Run validation against the opportunity schema and confirm all source URLs resolve.
 
-## Current stage
+The audit CSV is an initial evidence register, not a declaration that all 25 listings are verified. Rows marked not yet verified must not be used as evidence-backed claims.
 
-**Stage 0 — Foundations.** Next: complete the foundation acceptance checks, then begin Stage 1 by auditing each of the 25 existing public listings against official provider sources and the new evidence schema.
+## Current stage and next action
+
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding providers, then reconcile the verified facts against the public catalogue. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
-After each user message saying **continue**, update this ledger with the actual completed work, test results, commit and next stage. Report both programme completion and current-stage completion. Do not count unverified leads as published opportunities or describe queued deployments as successful.
+After each user message saying **continue**, inspect the repository and latest workflow state, continue the next unfinished acceptance criterion, research and implement in small verified steps, update this ledger, and report:
+1. Programme completion.
+2. Current-stage completion.
+3. Files and commits changed.
+4. Tests and deployment state.
+
+Do not count unverified leads as published opportunities, and do not describe queued deployments as successful.
