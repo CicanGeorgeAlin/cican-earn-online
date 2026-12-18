@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 83%.**
+**Active stage completion: 84%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 83% |
+| 1. Audit current catalogue | 10% | In progress | 84% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -83,6 +83,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Expanded Clickworker's official-source review to its worker overview and registration instructions; its legal-work requirement and date-of-birth collection do not establish a numerical minimum age, so the public listing continues to disclose the uncertainty.
 - [x] Reconciled Superprof Ireland's legal-age terms, free tutor listing, tutor-set rate range, 10% optional online-payment commission, $30 PayPal payout threshold and 3-working-day transfer; separated the €39 student-side Student Pass from tutor costs.
 - [x] Rechecked Microworkers' official worker FAQ and guidelines: 10% fee on tasks marked Satisfied and dashboard-specific country payout options are now included in the evidence record.
+- [x] Rechecked RED C Live's official FAQ and panel terms: all three payment routes, €50 threshold, monthly processing window and delayed survey-point credit (up to three months) are now stated separately.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
