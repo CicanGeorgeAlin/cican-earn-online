@@ -1,36 +1,45 @@
 # CICAN EARN
 **Find it. Join it. Earn it.**
 
-CICAN EARN is an independent, country-aware directory for discovering online earning opportunities. It helps visitors compare paid research, surveys, usability testing, AI/data projects, microtasks, transcription, freelance marketplaces, tutoring and game testing.
+CICAN EARN is an independent, global online-earning opportunity discovery platform. It helps people compare paid research, surveys, usability testing, AI training and data projects, microtasks, transcription, freelance marketplaces, tutoring, game testing and other remote opportunities.
 
 Website: https://cicangeorgealin.github.io/cican-earn-online/
 
-## First release
-- Mobile-first, responsive landing page and opportunity directory.
-- Country, category, payment-method, keyword and experience filters.
-- Platform cards with official links, eligibility notes, age guidance and payout context.
-- Pre-application reminder and risk checks.
-- Editable 8-hour day scenario calculator that accounts for unpaid time and costs.
-- Task-level effective hourly rate calculator.
-- Plain-language FAQ, evidence standard and responsible earning guidance.
-- SEO metadata and social sharing metadata.
+## Current release
+- Mobile-first, responsive directory using the CICAN EARN midnight-navy, luminous-lime, coral, mint, blue and gold palette.
+- Searchable country input: visitors can type a country even when it is not in the suggested list.
+- Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
+- Country guides: Ireland and Nigeria, plus a country-guide hub.
+- 25 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
+- Category, payment-method, experience and mobile-friendly filters.
+- Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
+- Pre-application reminders and scam-prevention guidance.
+- Editable workday calculator that accounts for unpaid time and costs, plus a task-level effective-rate calculator.
+- Structured metadata, canonical URLs, XML sitemap and GitHub Pages deployment workflow.
 
-## Important data policy
-Country availability, recruitment, payment methods, rewards and task supply change. Listings are starting points, not guarantees. Users must verify current eligibility and terms on the official platform website. A country appearing in a listing does not mean every task is available there. Advertised rates are not guaranteed earnings.
+## Editorial and evidence standard
+Country availability, recruitment, payment methods, rewards and task supply change. A published country list is not proof that a visitor will receive tasks. Distinguish:
+- **Published country support:** the provider's current public country information names the country.
+- **Broad marketplace:** the provider reports broad international coverage, but legal, account and payment restrictions still apply.
+- **Worldwide panel sign-up:** registration may be possible globally, but invitations can be much less frequent in some markets.
+- **Live eligibility check required:** the public evidence reviewed does not establish access for every country; visitors must check the official registration flow and payment options before investing time.
 
-CICAN EARN must never publish fabricated payment screenshots, testimonials, earnings claims, or imply that a platform has open recruitment without checking. Distinguish advertised rates, approved rewards and money actually received. Transcription rates quoted per audio minute/hour are not equivalent to real working-hour pay.
+Never infer country eligibility from nationality, language, an app-store listing or a platform's general marketing copy. Residence, legal status, identity checks and payment-provider availability may matter. Keep advertised rates separate from approved rewards and money actually received. Transcription rates per audio minute/hour are not equivalent to real working-hour pay.
 
-Never advise users to falsify age, identity, location, residency or screening answers, use VPNs to evade country restrictions, pay upfront fees to access ordinary work, or create duplicate accounts.
+CICAN EARN must never publish fabricated payment screenshots, testimonials, earnings claims, or imply open recruitment without checking. Never advise users to falsify age, identity, location, residency or screening answers, use VPNs to evade country restrictions, pay upfront fees to access ordinary work, or create duplicate accounts.
 
 ## Privacy
 The current release does not request accounts or collect visitor earnings data. Calculator values are processed in the browser and are not submitted to a server.
 
-## Deployment
-The GitHub Actions workflow at `.github/workflows/pages.yml` deploys the repository root to GitHub Pages on pushes to `main` and supports manual deployment. In Settings → Pages, use GitHub Actions as the build and deployment source.
+## SEO and deployment
+- Country hub and country guides are listed in `sitemap.xml`.
+- `robots.txt` permits crawling and points to the sitemap.
+- GitHub Actions deploys the repository root to GitHub Pages on pushes to `main`.
+- Google Search Console and Google Analytics are not yet connected to the dedicated CICAN EARN SEO project.
+- Keyword-volume and difficulty research is pending because the connected SEO workspace currently has only 2 credits remaining; no paid metrics have been invented.
 
 ## Maintenance
-Review official sources regularly. Update country coverage, recruitment status, payout rules and evidence dates before making stronger claims. Add affiliate links only with clear disclosure and never let commission determine editorial ranking.
+Review official sources regularly. Recheck country coverage, recruitment status, payout rules, fees, age requirements and live vacancies before updating a claim. Add affiliate links only with clear disclosure and never let commission determine editorial ranking. Prefer verified country depth over thin, mass-produced location pages.
 
-
-## Release note
-The initial global directory release is deployed from the repository root. See `index.html` for the live experience and `.github/workflows/pages.yml` for automated publishing.
+## Deployment source
+The website is hosted through GitHub Pages. In repository Settings → Pages, use GitHub Actions as the build and deployment source.
