@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 13%.**  
+**Programme completion: 14%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 89%.**
+**Active stage completion: 90%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 89% |
+| 1. Audit current catalogue | 10% | In progress | 90% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -99,6 +99,10 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Rechecked iReach Conversations' current thresholds: vouchers from €15, PayPal/Revolut from €20, with points normally credited within a couple of days; audit record reconciled.
 - [x] Rechecked Irish Opinions' official Ireland 16+ eligibility, one-year point expiry and non-time-based rewards; audit record reconciled.
 - [x] Rechecked the live RWS Ireland vacancy and application form: vacancy states 8–20 hours/week (average 15), while the application asks for a commitment up to 40 hours/week; discrepancy remains clearly disclosed for applicants to clarify.
+- [x] Rechecked official Prime Opinion country pages separately: Ireland currently advertises first cashout from €4 with PayPal/PayPal International/Revolut reward choices; Nigeria advertises first cashout from US$5 with PayPal and local voucher options. Updated the public listing and audit register with local-currency distinctions and 'up to' reward caveats.
+- [x] Rechecked Clickworker's country-registration guidance and payment options: registration may be paused by country; payment routes are account-specific, with SEPA listed for EU countries and other methods varying. Ireland/Nigeria live signup and exact account-level options remain deliberately unclaimed.
+- [x] Rechecked Microworkers' official FAQ: actual withdrawal routes vary by country and are only confirmed in the worker dashboard; KYC is required before withdrawal and tasks rated Satisfied incur the published 10% worker service fee. Country-specific Ireland/Nigeria routes remain unclaimed.
+- [x] Rechecked Respondent's Tremendous country-choice guidance: virtual gift card options depend on recipient country, and typical delivery is 7–10 business days after researcher confirmation. Public listing continues not to guarantee a specific redemption route for Ireland or Nigeria.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -113,7 +117,7 @@ A structural check of all 25 legacy in-page opportunity objects confirms that no
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining material claims for providers still partially audited (including payment fees, thresholds, payout timing and country restrictions); verify Ireland/Nigeria account-level availability for Clickworker, Microworkers, Respondent, Prime Opinion and other country-dependent services; reconcile source dates, check every official source URL, and decide whether any listing needs narrowing or archival. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; inspect every audit source URL for redirects/staleness; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 must not pass until each listing has a documented outcome. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
