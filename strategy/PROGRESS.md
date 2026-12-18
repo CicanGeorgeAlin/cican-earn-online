@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 10.5%.**  
+**Programme completion: 11.5%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 55%.**
+**Active stage completion: 65%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 55% |
+| 1. Audit current catalogue | 10% | In progress | 65% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -54,7 +54,14 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Corrected the public age model for Freecash (16+ eligible offers/games; surveys 18+), ySense (16+ outside US subject to local variations), and AttaPoll's baseline/local-age/guardian-consent qualifications.
 - [x] Corrected RED C Live's public eligibility wording from 'permanent Irish resident' to 'resident in Ireland'.
 - [x] Updated the 16–17 filter to use explicit minimum-age metadata where available, while keeping under-16 recommendations disabled.
-- [ ] Complete official-source verification for every remaining provider and every material public claim (Acumen, Superprof and RWS vacancy remain outstanding; several partially checked providers need additional claims verified).
+- [x] Verified uTest's 18+ rule, twice-monthly payout schedule, country-dependent PayPal/Payoneer and Ireland's Wise-powered direct-bank-transfer support.
+- [x] Verified Fiverr's 80% freelancer proceeds and parent/guardian-owned account rule for ages 13–17.
+- [x] Reconfirmed Upwork's 180+ country scope and 18-or-local-age-of-majority rule.
+- [x] Rechecked GoTranscript's current not-accepting-new-applicants waitlist and clarified audio-minute meaning.
+- [x] Rechecked Rev's current waitlist and published per-audio-minute rate bands.
+- [x] Rechecked the current TELUS Ireland Media Search Analyst vacancy (ReqEG-775) and narrowed the public listing to that specific project.
+- [x] Rechecked the RWS Ireland application form and recorded its inconsistent weekly-hours descriptions for applicant clarification.
+- [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
 - [ ] Run validation against the opportunity schema and confirm all source URLs resolve.
