@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 81%.**
+**Active stage completion: 82%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 81% |
+| 1. Audit current catalogue | 10% | In progress | 82% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -79,6 +79,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Rechecked Clickworker's official worker pages: country pauses and payment thresholds confirmed; workforce age demographics are not treated as a formal minimum-age rule.
 - [x] Rechecked Respondent's current incentive help: USD incentives, Tremendous redemption, 5% fee with US$1 minimum, country-dependent payout choices and 7–10 business-day timing.
 - [x] Rechecked PlaytestCloud's child-testing guidance and clarified that an adult must create/verify the child profile and supervise the test.
+- [x] Rechecked UserTesting's applicant and payment FAQs: 18+ applicant age, verified PayPal requirement, USD payment, automatic 14-day transfer and no minimum payout threshold are now explicit; country-specific test eligibility remains governed by the separate experience country list.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -88,7 +89,7 @@ The audit CSV is an evolving evidence register, not a declaration that all 25 li
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining country/payment/age gaps for Clickworker, Superprof, Irish Opinions and other partially audited providers; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: resolve the remaining Clickworker age uncertainty; clarify Superprof Ireland tutor-specific age rules; complete remaining provider country/payment/age gaps and source checks; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
