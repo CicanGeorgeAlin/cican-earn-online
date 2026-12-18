@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 14%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 91%.**
+**Active stage completion: 92%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 91% |
+| 1. Audit current catalogue | 10% | In progress | 92% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -117,7 +117,7 @@ A structural check of all 25 legacy in-page opportunity objects confirms that no
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Latest verified correction: Superprof Ireland's Student Pass is now €49/month (student-side), not the outdated €39 figure; the public card and audit register were corrected. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; inspect every audit source URL for redirects/staleness; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 must not pass until each listing has a documented outcome. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Latest verified correction: Superprof Ireland's Student Pass is now €49/month (student-side), not the outdated €39 figure; the public card and audit register were corrected. A source-link resolution tracker now records 20 of the 59 official URLs as successfully opened on 18 Dec 2026; this confirms page resolution, not the freshness or truth of every claim. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; complete the remaining 39 source URL resolution checks and separately assess stale/changed content; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 must not pass until each listing has a documented outcome. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
