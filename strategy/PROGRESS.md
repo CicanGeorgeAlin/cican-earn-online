@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 9%.**  
+**Programme completion: 9.5%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 40%.**
+**Active stage completion: 45%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 40% |
+| 1. Audit current catalogue | 10% | In progress | 45% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -47,6 +47,8 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Verified Triaba's separate Ireland and Nigeria panel/payment pages.
 - [x] Verified age or payout discrepancies/qualifications for ySense, Microworkers, Fiverr, Rev, GoTranscript, RED C Live and iReach Conversations.
 - [x] Identified a current Ireland-specific TELUS AI Community vacancy lead; it remains a dated vacancy, not a generic evergreen job.
+- [x] Re-verified the specific RWS TrainAI Ireland Search Engine Evaluator vacancy, including residency, 18+ rule, workload, advertised rate, payment routes and Gmail-only application requirement.
+- [x] Checked Superprof's Ireland tutor page and payment model; its student subscription, tutor's optional online-payment commission and direct-payment model must not be conflated.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (Acumen, Superprof and RWS vacancy remain outstanding; several partially checked providers need additional claims verified).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
