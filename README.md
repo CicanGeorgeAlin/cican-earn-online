@@ -28,7 +28,8 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 ## Research infrastructure added
 - Machine-readable opportunity record schema in `schemas/opportunity.schema.json`, including country evidence, recruitment status, pay units, payment constraints, sources, confidence and review dates.
 - Research operating manual in `research/README.md`, defining discovery, verification, publication gates, safety rules and review cadence.
-- Global discovery queue in `research/discovery-queue.csv` with 40+ leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
+- Global discovery queue in `research/discovery-queue.csv` with 40 research leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
+- Initial audit register in `research/catalogue-audit.csv` covers all 25 current public listings. It records which official-source checks have been completed and which claims still require verification; it is not a blanket endorsement or final audit.
 - Research expansion must distinguish task-based, time-based, skills-based, sales-based, audience-based and employment models.
 
 ## Next implementation stages
