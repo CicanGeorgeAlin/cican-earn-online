@@ -12,6 +12,7 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - A country-evidence filter separates published support, live checks and broad / worldwide access.
 - Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
+- Public evidence methodology and privacy notice.
 - 25 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
