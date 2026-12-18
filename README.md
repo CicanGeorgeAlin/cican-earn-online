@@ -30,3 +30,7 @@ The GitHub Actions workflow at `.github/workflows/pages.yml` deploys the reposit
 
 ## Maintenance
 Review official sources regularly. Update country coverage, recruitment status, payout rules and evidence dates before making stronger claims. Add affiliate links only with clear disclosure and never let commission determine editorial ranking.
+
+
+## Release note
+The initial global directory release is deployed from the repository root. See `index.html` for the live experience and `.github/workflows/pages.yml` for automated publishing.
