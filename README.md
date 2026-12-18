@@ -8,13 +8,15 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 ## Current release
 - Mobile-first, responsive directory using the CICAN EARN midnight-navy, luminous-lime, coral, mint, blue and gold palette.
 - Searchable country input: visitors can type a country even when it is not in the suggested list.
+- Age-aware matching for under-16, 16–17 and 18+ visitors, plus a phone-friendly filter.
+- A country-evidence filter separates published support, live checks and broad / worldwide access.
 - Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
 - 25 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
 - Pre-application reminders and scam-prevention guidance.
-- Editable workday calculator that accounts for unpaid time and costs, plus a task-level effective-rate calculator.
+- Currency-aware workday and task-rate calculators that require visitor-entered assumptions rather than prefilled earning estimates.
 - Structured metadata, canonical URLs, XML sitemap and GitHub Pages deployment workflow.
 
 ## Editorial and evidence standard
