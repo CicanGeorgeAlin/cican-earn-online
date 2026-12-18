@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 84%.**
+**Active stage completion: 85%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 84% |
+| 1. Audit current catalogue | 10% | In progress | 85% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -84,6 +84,9 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Reconciled Superprof Ireland's legal-age terms, free tutor listing, tutor-set rate range, 10% optional online-payment commission, $30 PayPal payout threshold and 3-working-day transfer; separated the €39 student-side Student Pass from tutor costs.
 - [x] Rechecked Microworkers' official worker FAQ and guidelines: 10% fee on tasks marked Satisfied and dashboard-specific country payout options are now included in the evidence record.
 - [x] Rechecked RED C Live's official FAQ and panel terms: all three payment routes, €50 threshold, monthly processing window and delayed survey-point credit (up to three months) are now stated separately.
+- [x] Rechecked Acumen's current panel terms: invitations are not guaranteed, surveys can end early with reduced/no points depending on progress, and rewards may be held for quality-control checks; these caveats are now explicit in the listing.
+- [x] Rechecked Respondent's current payment policy and terms: USD incentive, Tremendous country-specific redemption, 7–10 business-day timing, 5% fee with US$1 minimum and no withdrawable Respondent balance are now explicit; legacy PayPal references are no longer presented as guaranteed.
+- [x] Rechecked Irish Opinions' current member terms: eligibility, non-time-based rewards, US$50-equivalent standard threshold and one-year point expiry remain confirmed.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -93,7 +96,7 @@ The audit CSV is an evolving evidence register, not a declaration that all 25 li
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: seek explicit Clickworker age confirmation if available; complete remaining provider country/payment/age/fee gaps and source checks; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining material public claims for Clickworker, Irish Opinions, Acumen, UserTesting, Superprof and other partially audited providers; seek Clickworker's official numerical age clause if accessible; reconcile all source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
