@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 87%.**
+**Active stage completion: 88%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 87% |
+| 1. Audit current catalogue | 10% | In progress | 88% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -89,6 +89,9 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Rechecked Irish Opinions' current member terms: eligibility, non-time-based rewards, US$50-equivalent standard threshold and one-year point expiry remain confirmed.
 - [x] Located Clickworker's official rest-of-world General Terms: §2.1 explicitly requires users to be 18+. Updated the public record and audit register; also documented country-paused registration, country-specific payment options, published payout thresholds, EU tax details and stated PayPal/SEPA fees.
 - [x] Verified OneForma's official contributor terms require age 18+. Reconciled current payout help: global methods are account/region-dependent, the method must show Connected, the typical minimum is US$10, cycles are project-dependent, and PayPal is capped at US$300 per year. Updated public listing and audit register.
+- [x] Verified Outlier’s current official allowlist includes Ireland but not Nigeria, and its Terms require contributors to be at least 18 or the local age of legal majority; public listing and audit register updated.
+- [x] Verified PlaytestCloud’s worldwide signup caveat, location/demographic-driven invitation frequency, ages 3–15 child profiles with parent/guardian onboarding and supervision, official $5–$9 typical 15-minute reward guidance, no redemption minimum and Tremendous payout timing; public listing and audit register updated.
+- [x] Verified Fiverr’s current payout methods, withdrawal minimums and Fiverr fees (PayPal $1/$0, Payoneer $10/$3, bank transfer via Payoneer $20/$1), alongside location restrictions; public listing and audit register updated.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -98,7 +101,7 @@ The audit CSV is an evolving evidence register, not a declaration that all 25 li
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: verify live signup and payout availability for Ireland and Nigeria where official guidance leaves it account-dependent; close remaining material public claims for partially audited providers (including Outlier, PlaytestCloud, Respondent, Fiverr, Superprof and others); reconcile source dates and validate every live source URL and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: verify country-specific signup and payout availability for Ireland and Nigeria where official guidance leaves it account-dependent; finish remaining claims for ySense, AttaPoll, Upwork, RED C Live, iReach Conversations, Irish Opinions and RWS; reconcile source dates and validate all live source URLs and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
