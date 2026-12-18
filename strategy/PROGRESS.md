@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 9.5%.**  
+**Programme completion: 10.5%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 45%.**
+**Active stage completion: 55%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 45% |
+| 1. Audit current catalogue | 10% | In progress | 55% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -49,16 +49,21 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Identified a current Ireland-specific TELUS AI Community vacancy lead; it remains a dated vacancy, not a generic evergreen job.
 - [x] Re-verified the specific RWS TrainAI Ireland Search Engine Evaluator vacancy, including residency, 18+ rule, workload, advertised rate, payment routes and Gmail-only application requirement.
 - [x] Checked Superprof's Ireland tutor page and payment model; its student subscription, tutor's optional online-payment commission and direct-payment model must not be conflated.
+- [x] Verified Acumen's Republic of Ireland age/residency terms, €1-equivalent Sharepoints rate and €10 voucher threshold.
+- [x] Verified Irish Opinions' 16+ Ireland eligibility, US$50-equivalent standard redemption threshold and one-year points expiry.
+- [x] Corrected the public age model for Freecash (16+ eligible offers/games; surveys 18+), ySense (16+ outside US subject to local variations), and AttaPoll's baseline/local-age/guardian-consent qualifications.
+- [x] Corrected RED C Live's public eligibility wording from 'permanent Irish resident' to 'resident in Ireland'.
+- [x] Updated the 16–17 filter to use explicit minimum-age metadata where available, while keeping under-16 recommendations disabled.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (Acumen, Superprof and RWS vacancy remain outstanding; several partially checked providers need additional claims verified).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
 - [ ] Run validation against the opportunity schema and confirm all source URLs resolve.
 
-The audit CSV is an initial evidence register, not a declaration that all 25 listings are verified. Rows marked not yet verified must not be used as evidence-backed claims.
+The audit CSV is an evolving evidence register, not a declaration that all 25 listings are fully verified. Several records have only partial claim coverage; rows and next-action notes must be completed before the Stage 1 gate passes.
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding providers, then reconcile the verified facts against the public catalogue. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: payout fees/thresholds, provider-specific country eligibility, recruitment state and source links. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
