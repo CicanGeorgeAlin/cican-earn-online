@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 13%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 88%.**
+**Active stage completion: 89%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 88% |
+| 1. Audit current catalogue | 10% | In progress | 89% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -92,6 +92,13 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Verified Outlier’s current official allowlist includes Ireland but not Nigeria, and its Terms require contributors to be at least 18 or the local age of legal majority; public listing and audit register updated.
 - [x] Verified PlaytestCloud’s worldwide signup caveat, location/demographic-driven invitation frequency, ages 3–15 child profiles with parent/guardian onboarding and supervision, official $5–$9 typical 15-minute reward guidance, no redemption minimum and Tremendous payout timing; public listing and audit register updated.
 - [x] Verified Fiverr’s current payout methods, withdrawal minimums and Fiverr fees (PayPal $1/$0, Payoneer $10/$3, bank transfer via Payoneer $20/$1), alongside location restrictions; public listing and audit register updated.
+- [x] Rechecked ySense's official age and cashout help: 16+ outside the US subject to local variations; cashouts are USD, normally up to 10 business days and up to 15 for new/first-cashout accounts. Public listing and audit register now state the timing and account-specific threshold.
+- [x] Rechecked AttaPoll's Ireland-specific terms: 13+ baseline subject to higher local online-service age, under-18 guardian review/consent, activity verification, country/payment-specific in-app withdrawal threshold, and six-month completed-activity dormancy forfeiture. Public listing and audit register updated.
+- [x] Expanded Upwork payout evidence: Nigeria is explicitly listed for Direct to Wallet; Direct to Local Bank is listed at US$0.99 per transfer; Payoneer/provider fees may apply; hourly and fixed-price release timing clarified. Public listing and audit register updated without implying all methods appear in every account.
+- [x] Rechecked RED C Live's official FAQ for its €1-per-five-minutes typical survey reward, €50 threshold, monthly payout processing, delayed point credit and three payment routes; refreshed audit evidence.
+- [x] Rechecked iReach Conversations' current thresholds: vouchers from €15, PayPal/Revolut from €20, with points normally credited within a couple of days; audit record reconciled.
+- [x] Rechecked Irish Opinions' official Ireland 16+ eligibility, one-year point expiry and non-time-based rewards; audit record reconciled.
+- [x] Rechecked the live RWS Ireland vacancy and application form: vacancy states 8–20 hours/week (average 15), while the application asks for a commitment up to 40 hours/week; discrepancy remains clearly disclosed for applicants to clarify.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
@@ -106,7 +113,7 @@ A structural check of all 25 legacy in-page opportunity objects confirms that no
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: verify country-specific signup and payout availability for Ireland and Nigeria where official guidance leaves it account-dependent; finish remaining claims for ySense, AttaPoll, Upwork, RED C Live, iReach Conversations, Irish Opinions and RWS; reconcile source dates and validate all live source URLs and all 25 records against the opportunity schema. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining material claims for providers still partially audited (including payment fees, thresholds, payout timing and country restrictions); verify Ireland/Nigeria account-level availability for Clickworker, Microworkers, Respondent, Prime Opinion and other country-dependent services; reconcile source dates, check every official source URL, and decide whether any listing needs narrowing or archival. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
