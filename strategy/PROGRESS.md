@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 11.5%.**  
+**Programme completion: 12%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 65%.**
+**Active stage completion: 70%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 65% |
+| 1. Audit current catalogue | 10% | In progress | 70% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -61,6 +61,11 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Rechecked Rev's current waitlist and published per-audio-minute rate bands.
 - [x] Rechecked the current TELUS Ireland Media Search Analyst vacancy (ReqEG-775) and narrowed the public listing to that specific project.
 - [x] Rechecked the RWS Ireland application form and recorded its inconsistent weekly-hours descriptions for applicant clarification.
+- [x] Verified Prolific's £6/$6 combined PayPal cashout threshold and non-US PayPal country-matching rule.
+- [x] Verified Prime Opinion's first $5 cashout threshold and reward-specific later minimums; Ireland and Nigeria remain listed supported markets.
+- [x] Verified Triaba Ireland's €0.20–€4+ survey range, €10 PayPal minimum and 5% fee; kept Nigeria payout terms separate.
+- [x] Verified OneForma's global Payoneer/PayPal/Tipalti options, Connected requirement, typical $10 minimum and project-specific weekly/biweekly cycles.
+- [x] Verified Outlier's current permitted-country policy includes Ireland, with project-specific restrictions, location verification and weekly Tuesday payment.
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
