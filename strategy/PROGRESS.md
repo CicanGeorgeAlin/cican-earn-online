@@ -4,9 +4,9 @@ Last updated: 2026-12-18
 
 ## Programme progress
 
-**Programme completion: 6.5%.**  
+**Programme completion: 9%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 15%.**
+**Active stage completion: 40%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 15% |
+| 1. Audit current catalogue | 10% | In progress | 40% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -41,10 +41,13 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 
 - [x] Confirmed the live codebase contains 25 public opportunity records.
 - [x] Created `research/catalogue-audit.csv` with an audit row for every public record.
-- [x] Completed an initial official-source pass for Prolific, UserTesting, Freecash, Clickworker, AttaPoll, OneForma, Outlier, PlaytestCloud and uTest.
+- [x] Completed an initial official-source pass for Prolific, UserTesting, Triaba, Prime Opinion, Freecash, Clickworker, ySense, AttaPoll, Microworkers, OneForma, Outlier, TELUS Digital AI, Respondent, PlaytestCloud, uTest, Rev, GoTranscript, Fiverr, Upwork, RED C Live, iReach Conversations and Irish Opinions.
 - [x] Recorded material age-label discrepancies for Freecash and AttaPoll.
 - [x] Recorded UserTesting's experience-specific country coverage and explicit Nigeria exclusion.
-- [ ] Complete official-source verification for every remaining provider and every material public claim.
+- [x] Verified Triaba's separate Ireland and Nigeria panel/payment pages.
+- [x] Verified age or payout discrepancies/qualifications for ySense, Microworkers, Fiverr, Rev, GoTranscript, RED C Live and iReach Conversations.
+- [x] Identified a current Ireland-specific TELUS AI Community vacancy lead; it remains a dated vacancy, not a generic evergreen job.
+- [ ] Complete official-source verification for every remaining provider and every material public claim (Acumen, Superprof and RWS vacancy remain outstanding; several partially checked providers need additional claims verified).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
 - [ ] Run validation against the opportunity schema and confirm all source URLs resolve.
