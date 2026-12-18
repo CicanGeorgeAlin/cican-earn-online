@@ -20,6 +20,20 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Currency-aware workday and task-rate calculators that require visitor-entered assumptions rather than prefilled earning estimates.
 - Structured metadata, canonical URLs, XML sitemap and GitHub Pages deployment workflow.
 
+## Research infrastructure added
+- Machine-readable opportunity record schema in `schemas/opportunity.schema.json`, including country evidence, recruitment status, pay units, payment constraints, sources, confidence and review dates.
+- Research operating manual in `research/README.md`, defining discovery, verification, publication gates, safety rules and review cadence.
+- Global discovery queue in `research/discovery-queue.csv` with 40+ leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
+- Research expansion must distinguish task-based, time-based, skills-based, sales-based, audience-based and employment models.
+
+## Next implementation stages
+1. Audit every existing public listing against the new schema and official sources.
+2. Build a verified country/payment matrix, prioritising Nigeria and Ireland while expanding globally.
+3. Move the public opportunity catalogue into structured data without changing the current visual identity.
+4. Add category, country, payment and provider detail pages generated from verified records.
+5. Introduce dated change history and review workflows before claiming automated monitoring.
+6. Expand SEO only as evidence-backed pages become available.
+
 ## Editorial and evidence standard
 Country availability, recruitment, payment methods, rewards and task supply change. A published country list is not proof that a visitor will receive tasks. Distinguish:
 - **Published country support:** the provider's current public country information names the country.
