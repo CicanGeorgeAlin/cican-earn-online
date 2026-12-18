@@ -95,9 +95,14 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [ ] Complete official-source verification for every remaining provider and every material public claim (several providers still need full country/payment/age/fee coverage; Acumen, Superprof and RWS have useful evidence but not every possible claim is closed).
 - [ ] Reconcile each record's country evidence, age, payment methods, payout threshold, fees, recruitment status, pay unit and source dates.
 - [ ] Decide which records need correction, a narrower scope, an archived vacancy status or removal.
-- [ ] Run validation against the opportunity schema and confirm all source URLs resolve.
+- [ ] Confirm every official source URL resolves and document any stale/broken references. Schema-backed record validation is deferred to Stage 4: current public records remain legacy JavaScript objects and do not yet contain the schema's required structured fields.
 
 The audit CSV is an evolving evidence register, not a declaration that all 25 listings are fully verified. Several records have only partial claim coverage; rows and next-action notes must be completed before the Stage 1 gate passes.
+
+
+### Schema compatibility note
+
+A structural check of all 25 legacy in-page opportunity objects confirms that none yet contains every required field in `schemas/opportunity.schema.json` (for example `model`, `categories`, `country_evidence`, `age_minimum`, `last_verified` and structured `sources`). This is expected before Stage 4; do not claim these legacy objects pass schema validation. Stage 1 is focused on documenting and reconciling every existing public listing. Stage 4 will migrate the catalogue to schema-backed records and run full validation.
 
 ## Current stage and next action
 
