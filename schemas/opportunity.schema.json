@@ -1,0 +1,220 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CICAN EARN opportunity record",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "model",
+    "categories",
+    "official_url",
+    "status",
+    "country_evidence",
+    "age_minimum",
+    "last_verified",
+    "sources"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "model": {
+      "enum": [
+        "task-based",
+        "time-based",
+        "skills-based",
+        "sales-based",
+        "audience-based",
+        "employment",
+        "mixed"
+      ]
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "official_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "status": {
+      "enum": [
+        "accepting-applications",
+        "registration-open-work-limited",
+        "waitlist",
+        "project-based-recruitment",
+        "temporarily-closed",
+        "closed",
+        "unknown"
+      ]
+    },
+    "country_evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "country",
+          "status",
+          "source_url",
+          "checked_at"
+        ],
+        "properties": {
+          "country": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "explicitly-supported",
+              "explicitly-excluded",
+              "registration-flow-check",
+              "payment-check",
+              "project-specific",
+              "unknown"
+            ]
+          },
+          "source_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "notes": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "age_minimum": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "age_notes": {
+      "type": "string"
+    },
+    "payment_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "payment_country_limits": {
+      "type": "string"
+    },
+    "payout_threshold": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "fees": {
+      "type": "string"
+    },
+    "pay_unit": {
+      "type": "string"
+    },
+    "published_pay": {
+      "type": "string"
+    },
+    "work_availability": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "first_payment_timing": {
+      "type": "string"
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "source_type",
+          "checked_at"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "source_type": {
+            "enum": [
+              "official-terms",
+              "official-help",
+              "official-country-list",
+              "official-job-posting",
+              "official-payment-policy",
+              "official-platform-page",
+              "independent-secondary"
+            ]
+          },
+          "checked_at": {
+            "type": "string",
+            "format": "date"
+          },
+          "supports": {
+            "type": "string"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "evidence_confidence": {
+      "enum": [
+        "high",
+        "medium",
+        "low",
+        "unverified"
+      ]
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "next_review": {
+      "type": "string",
+      "format": "date"
+    },
+    "change_log": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
