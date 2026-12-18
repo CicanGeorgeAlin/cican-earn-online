@@ -6,7 +6,7 @@ Last updated: 2026-12-18
 
 **Programme completion: 14%.**  
 **Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 90%.**
+**Active stage completion: 91%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,7 +15,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 90% |
+| 1. Audit current catalogue | 10% | In progress | 91% |
 | 2. Global opportunity discovery | 15% | Not started | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
@@ -81,7 +81,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Rechecked PlaytestCloud's child-testing guidance and clarified that an adult must create/verify the child profile and supervise the test.
 - [x] Rechecked UserTesting's applicant and payment FAQs: 18+ applicant age, verified PayPal requirement, USD payment, automatic 14-day transfer and no minimum payout threshold are now explicit; country-specific test eligibility remains governed by the separate experience country list.
 - [x] Expanded Clickworker's official-source review to its worker overview and registration instructions; its legal-work requirement and date-of-birth collection do not establish a numerical minimum age, so the public listing continues to disclose the uncertainty.
-- [x] Reconciled Superprof Ireland's legal-age terms, free tutor listing, tutor-set rate range, 10% optional online-payment commission, $30 PayPal payout threshold and 3-working-day transfer; separated the €39 student-side Student Pass from tutor costs.
+- [x] Reconciled Superprof Ireland's legal-age terms, free tutor listing, tutor-set rate range, 10% optional online-payment commission, $30 PayPal payout threshold and 3-working-day transfer; rechecked the current €49/month student-side Student Pass and the Ireland terms' PayPal/Irish-bank payment routes.
 - [x] Rechecked Microworkers' official worker FAQ and guidelines: 10% fee on tasks marked Satisfied and dashboard-specific country payout options are now included in the evidence record.
 - [x] Rechecked RED C Live's official FAQ and panel terms: all three payment routes, €50 threshold, monthly processing window and delayed survey-point credit (up to three months) are now stated separately.
 - [x] Rechecked Acumen's current panel terms: invitations are not guaranteed, surveys can end early with reduced/no points depending on progress, and rewards may be held for quality-control checks; these caveats are now explicit in the listing.
@@ -117,7 +117,7 @@ A structural check of all 25 legacy in-page opportunity objects confirms that no
 
 ## Current stage and next action
 
-**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; inspect every audit source URL for redirects/staleness; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 must not pass until each listing has a documented outcome. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 1 — Audit current catalogue.** Continue official-source checks for the outstanding and partially checked providers, then reconcile the verified facts against the public catalogue. Latest verified correction: Superprof Ireland's Student Pass is now €49/month (student-side), not the outdated €39 figure; the public card and audit register were corrected. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; inspect every audit source URL for redirects/staleness; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 must not pass until each listing has a documented outcome. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 ## Reporting protocol
 
