@@ -13,7 +13,7 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
 - Public evidence methodology and privacy notice.
-- 34 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
+- 35 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
 - Latest verified additions (19 Dec 2026): User Interviews and Userlytics, with country-specific payout and eligibility caveats documented in `research/discovery-notes/`.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
@@ -30,7 +30,7 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Machine-readable opportunity record schema in `schemas/opportunity.schema.json`, including country evidence, recruitment status, pay units, payment constraints, sources, confidence and review dates.
 - Research operating manual in `research/README.md`, defining discovery, verification, publication gates, safety rules and review cadence.
 - Global discovery queue in `research/discovery-queue.csv` with 40 research leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
-- Audit register in `research/catalogue-audit.csv` covers all 34 public listings as of 19 December 2026. It records completed official-source checks and remaining claim-level caveats; it is not a blanket endorsement or guarantee of work.
+- Audit register in `research/catalogue-audit.csv` covers all 35 public listings as of 19 December 2026. It records completed official-source checks and remaining claim-level caveats; it is not a blanket endorsement or guarantee of work.
 - Research expansion must distinguish task-based, time-based, skills-based, sales-based, audience-based and employment models.
 
 ## Next implementation stages
