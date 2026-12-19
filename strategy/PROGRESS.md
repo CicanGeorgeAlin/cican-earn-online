@@ -927,3 +927,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Added research/stage3-audit-notes/userlytics.md and marked the Stage 3 row reviewed with PayPal-country caveats.
 - Stage 3: 11/49 listings reviewed (22.4%); 38 remain pending.
 - Next Stage 3 audit: Prime Opinion (primeopinion), priority 4.
+
+### 19 December 2026 — Stage 3 audits: Prime Opinion
+- [x] Verified Prime Opinion's 3 Nov 2026 country list includes all six focus markets: Ireland, Nigeria, UK, US, India and South Africa.
+- [x] Verified 18+ minimum age, free signup, 1,000 points = US$1 and first cashout 5,000 points / US$5 equivalent; subsequent reward minimums vary.
+- [x] Verified rewards methods are country/account-specific and the logged-in Rewards screen is authoritative. US-facing cash methods must not be promised to other markets. Ireland local page lists PayPal, PayPal International, Revolut, gift cards, prepaid Visa and donations; other country menus require live checks.
+- [x] Recorded instant cash-out claims subject to email confirmation/fraud review, pending offer/game verification up to seven business days, screen-out reward uncertainty and marketing-claim caveats.
+- [x] Updated the catalogue card and audit register; added research/stage3-audit-notes/prime-opinion.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 12/49 listings reviewed (24.5%); 37 remain pending.
+- Next Stage 3 audit: Gumroad (gumroad), priority 4.
