@@ -13,8 +13,8 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
 - Public evidence methodology and privacy notice.
-- 42 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
-- Latest verified additions (19 Dec 2026): YouTube Partner Programme (including the announced 1 February 2027 ad-entry threshold change), TikTok creator monetisation (country- and feature-dependent), User Interviews, Userlytics, Gumroad, Ko-fi, KDP, IngramSpark, Patreon, Etsy, Adobe Stock, Shutterstock, TestingTime, dscout, Test IO, Userfeel and PlaybookUX. Country-specific payout and eligibility caveats are documented in `research/discovery-notes/`.
+- 43 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
+- Latest verified additions (19 Dec 2026): YouTube Partner Programme (including the announced 1 February 2027 ad-entry threshold change), TikTok creator monetisation (country- and feature-dependent), TranscribeMe (worldwide signup claim; PayPal and country-payment caveats), User Interviews, Userlytics, Gumroad, Ko-fi, KDP, IngramSpark, Patreon, Etsy, Adobe Stock, Shutterstock, TestingTime, dscout, Test IO, Userfeel and PlaybookUX. Country-specific payout and eligibility caveats are documented in `research/discovery-notes/`.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
 - Pre-application reminders and scam-prevention guidance.
@@ -29,8 +29,8 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 ## Research infrastructure added
 - Machine-readable opportunity record schema in `schemas/opportunity.schema.json`, including country evidence, recruitment status, pay units, payment constraints, sources, confidence and review dates.
 - Research operating manual in `research/README.md`, defining discovery, verification, publication gates, safety rules and review cadence.
-- Global discovery queue in `research/discovery-queue.csv` with 40 research leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
-- Audit register in `research/catalogue-audit.csv` covers all 40 public listings as of 19 December 2026. It records completed official-source checks and remaining claim-level caveats; it is not a blanket endorsement or guarantee of work.
+- Global discovery queue in `research/discovery-queue.csv` with 43 research leads across AI evaluation, paid research, testing, language work, freelance marketplaces, creator monetisation, digital products, education and commerce. These are **research leads, not verified recommendations** and are not counted as public listings.
+- Audit register in `research/catalogue-audit.csv` covers all 43 public listings as of 19 December 2026. It records completed official-source checks and remaining claim-level caveats; it is not a blanket endorsement or guarantee of work.
 - Research expansion must distinguish task-based, time-based, skills-based, sales-based, audience-based and employment models.
 
 ## Next implementation stages
