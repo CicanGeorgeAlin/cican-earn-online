@@ -918,3 +918,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Triaba: rechecked provider panel list and country-specific payment pages. All six focus markets appear in the provider-facing panel list. IE/UK/US/ZA/NG local payment pages reviewed; India payment method not verified. Identified IE and NG payout threshold conflicts across official pages and retained live account Rewards screen as final authority. Age 15+ is only confirmed in older IE/NG terms, not generalized across all markets. Updated catalogue card and audit register; added stage3-audit-notes/triaba.md.
 - Stage 3: 10/49 listings reviewed (20.4%); 39 remain pending.
 - Next Stage 3 audit: Userlytics (userlytics), priority 3.
+
+### 19 December 2026 — Stage 3 audits: Userlytics
+- [x] Rechecked current Userlytics tester-country help: PayPal is the only method and there is no fixed public country list; participation is tied to PayPal-supported countries. Ireland route remains verified; Nigeria is not specifically confirmed because its PayPal receive route depends on a local partner.
+- [x] Reconciled signup age (16+) with September 2026 Tester Terms requiring legal capacity or parental approval.
+- [x] Verified advertised US$10–US$50 per study is a marketing range, not guaranteed pay or volume. Normal payment schedule is fortnightly after approximately 15 days; terms allow up to 30 days.
+- [x] Confirmed prominent data-rights risk: Userlytics takes full exclusive copyright ownership of test content/recordings and may use test data for AI/ML training; recordings may include screen, voice and webcam.
+- [x] Added research/stage3-audit-notes/userlytics.md and marked the Stage 3 row reviewed with PayPal-country caveats.
+- Stage 3: 11/49 listings reviewed (22.4%); 38 remain pending.
+- Next Stage 3 audit: Prime Opinion (primeopinion), priority 4.
