@@ -1144,3 +1144,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/playtestcloud.md.
 - Stage 3: 33/49 listings reviewed (67.3%); 16 remain pending.
 - Next Stage 3 audit: Userfeel (userfeel), priority 15.
+
+### 19 December 2026 — Stage 3 audits: Userfeel
+- [x] Rechecked global tester panel: 40+ countries, but no complete public country list; Ireland and Nigeria remain live-check.
+- [x] Confirmed 18+, unpaid qualification, and test rates of $3/5m, $10/20m, $20/40m and $30/60m.
+- [x] Confirmed approved payments reach Userfeel Wallet in about one week; PayPal or bank transfer only in selected countries; no universal minimum or public fee table.
+- [x] Kept Nigeria PayPal route conditional, with licensed local partner required and no Userfeel-specific confirmation.
+- [x] Added explicit safety warning: do not use real credit-card details, home address, phone, Social Security numbers or passwords in test scenarios.
+- [x] Updated card/audit register; added research/stage3-audit-notes/userfeel.md and marked the Stage 3 row reviewed.
+- Stage 3: 34/49 listings reviewed (69.4%); 15 remain pending.
+- Next Stage 3 audit: uTest (utest), priority 15.
