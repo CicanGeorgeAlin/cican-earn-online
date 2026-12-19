@@ -994,3 +994,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card with the two-cashouts-per-day and North America verification requirements; added research/stage3-audit-notes/ysense.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 18/49 listings reviewed (36.7%); 31 remain pending.
 - Next Stage 3 audit: IngramSpark (ingramspark), priority 7.
+
+### 19 December 2026 — Stage 3 audits: IngramSpark
+- [x] Rechecked official payment table and expanded country coverage to all six focus markets.
+- [x] Verified Ireland EUR BACS (€25), UK GBP BACS (no minimum), US USD ACH (no minimum; PayPal $30), and general USD PayPal ($30) for India/South Africa/Nigeria where no local bank route is listed. Nigeria's partner-linked PayPal compatibility remains unconfirmed.
+- [x] Kept the official User Guide's revision date uncertainty visible; account-level payment settings are authoritative.
+- [x] Verified 90-day-after-reporting-month payment, additional ebook retailer reporting lag, print wholesale less printing costs, ebook 85% net revenue, return chargebacks and negative-compensation risk.
+- [x] Rechecked legal age of majority, free account/title setup, ISBN requirements, Global Connect and KDP Expanded Distribution conflict.
+- [x] Updated card and audit register; added research/stage3-audit-notes/ingramspark.md and marked the Stage 3 row reviewed.
+- Stage 3: 19/49 listings reviewed (38.8%); 30 remain pending.
+- Next Stage 3 audit: AttaPoll (attapoll), priority 8.
