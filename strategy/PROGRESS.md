@@ -8,7 +8,7 @@ Last updated: 2026-12-19
 **Active stage: Stage 2 — Global opportunity discovery.**  
 **Active stage completion: 74.4%.**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the 40-lead queue; only evidence-passing leads become public records.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the current 43-lead queue (40 initial leads plus three verified discoveries added during research); only evidence-passing leads become public records.
 
 ## Weighted roadmap
 
@@ -30,7 +30,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Existing repository inspected before changes.
 - [x] Opportunity evidence schema added at `schemas/opportunity.schema.json`.
 - [x] Research and verification operating manual added at `research/README.md`.
-- [x] Discovery queue added at `research/discovery-queue.csv` (40 leads; not verified listings).
+- [x] Initial 40-lead discovery queue added at `research/discovery-queue.csv` (later expanded to 43 leads; queue rows are leads, not verified listings).
 - [x] Long-term master strategy added at `strategy/MASTER-STRATEGY.md`.
 - [x] Strategy defines current, emerging and five-year future horizons.
 - [x] Strategy defines stage gates, safety rules, evidence standards and weighted progress reporting.
@@ -762,3 +762,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - The 43-lead queue now reconciles to 12 existing-listing overlaps, five holds and fifteen verified publications = 32 dispositions. Current Stage 2 completion is 32/43 = 74.4%; weighted programme completion is 26.2%.
 - Public catalogue and audit register both reconcile to 40 unique records. README count corrected to 40.
 - Historical Stage 2 disposition percentages after KDP have been recalculated using the expanded denominator; no public listing is being counted as a disposition for the wrong lead.
+
+
+### 19 December 2026 — IngramSpark queue reconciliation entry
+- [x] IngramSpark added as new verified lead CR-005 rather than reusing CR-002, which is TikTok creator monetisation.
+- Stage 2 disposition count at this point: 21/42 (50%); 12 existing-listing overlaps, three holds and six verified publications. Programme completion: 22.5%.
+
+### 19 December 2026 — PlaybookUX queue reconciliation entry
+- [x] PlaybookUX added as new verified lead TE-006 rather than reusing an existing queue ID.
+- Stage 2 disposition count at this point: 32/43 (74.4%); 12 existing-listing overlaps, five holds and fifteen verified publications. Programme completion: 26.2%.
