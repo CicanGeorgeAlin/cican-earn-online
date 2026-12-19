@@ -830,3 +830,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources: https://contra.com/commission-free ; https://help.contra.com/en/articles/10008642-payouts ; https://client-help.contra.com/en/articles/9708244-payout-options-for-contractors ; https://help.contra.com/en/articles/9322934-fees-overview ; https://contra.com/policies/terms ; https://help.contra.com/en/articles/9322950-your-contra-wallet ; https://help.contra.com/en/articles/9322955-how-to-verify-your-identity-on-contra.
 - Current Stage 2 dispositions: 37/43 (86.0%). Public catalogue and audit register each contain 44 unique opportunity records. Weighted programme completion: 28.0%.
 - Next unprocessed queue lead: FR-002 — Freelancer.com marketplace.
+
+### 19 December 2026 — Freelancer.com discovery (FR-002)
+- [x] Confirmed Freelancer.com is a freelance marketplace, not an employer; its FAQ says the platform provides a system to find work and does not provide work itself.
+- [x] Verified current fees: 10% or US$5 minimum for fixed-price projects and contest prizes; 10% on hourly payments; 15% for Preferred Freelancer Recruiter projects.
+- [x] Verified six free bids per month for free members. The US$20 available balance requirement applies only to some projects (for example higher-risk projects), not every bid; risk-based higher balances may be set.
+- [x] Verified withdrawal charges and minimums: US$1 for PayPal/Skrill/Express Withdrawal, US$25 for international wire; most methods require US$50 minimum after fees, while wire requires US$500. First withdrawal is delayed 15 days; KYC may be required.
+- [x] Checked the Express Withdrawal country list: Ireland, India and the United States are listed among the six focus markets. United Kingdom, Nigeria and South Africa are not listed for Express Withdrawal; other methods may still be available and must be checked in the user's account.
+- [x] Verified age terms: under-16 use is prohibited; users must be legally capable of contracting; 16–17-year-olds may use an adult's account with permission, subject to local law.
+- [x] Verified Milestone Payments are the recommended protection and provide access to dispute resolution; direct Transfer Funds payments do not.
+- [x] Added the public Freelancer.com card, detailed research note, audit row and queue disposition.
+- Sources: https://www.freelancer.com/feesandcharges ; https://www.freelancer.com/support/payments/how-to-withdraw-funds ; https://www.freelancer.com/support/freelancer/payments/withdrawal-methods ; https://www.freelancer.com/faq/view.php ; https://www.freelancer.com/about/terms ; https://www.freelancer.com/support/payments/how-do-i-get-paid ; https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com.
+- Current Stage 2 dispositions: 38/43 (88.4%). Public catalogue and audit register each contain 45 unique opportunity records. Weighted programme completion: 28.4%.
+- Next unprocessed queue lead: FR-003 — PeoplePerHour marketplace.
