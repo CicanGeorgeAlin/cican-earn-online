@@ -359,3 +359,17 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public TELUS Digital AI card and catalogue audit register. No invented age, earnings, guaranteed hours or payment timetable added.
 - Official sources checked: https://jobs.telusdigital.com/jobs/18134703-media-search-analyst-english-ireland ; https://jobs.telusdigital.com/search/jobs/in/country/ireland?cfm5=AI+Community ; https://www.telusdigital.com/privacy-policy/contributors.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — Respondent country access, screening, payments and privacy audit
+- [x] Confirmed 18+ and legal capacity, one personal non-transferable account, truthful profile and internet-capable device.
+- [x] Verification: personal email + SMS phone for general-population studies; unique business-domain work email, reverified every 90 days, additionally required for B2B professional studies.
+- [x] Screeners are unpaid; researchers select participants and invitations are not guaranteed.
+- [x] Ireland is among 21 primary target countries. Nigeria is not on the primary list, but official Worldwide recruiting is supported; Nigerian eligibility is project-dependent, not categorically excluded.
+- [x] USD incentives via Tremendous after researcher confirmation, typically 7–10 business days; country-dependent redemption; no standard wallet/withdrawal or universal cashout minimum. Help says 5%/US$1 minimum; terms allow up to 5% or US$1 whichever is greater, may waive it and require fee/net disclosure before acceptance.
+- [x] Participant handles local tax reporting. Terms permit forfeiture for inaccurate/duplicate responses, unsatisfactory completion, violations or participant-controlled undeliverable incentives after six months.
+- [x] AI Moderator audio/video is recorded/transcribed and processed by third-party AI services; pre-recording consent is requested and may be declined.
+- [x] Privacy version discrepancy flagged: indexed result showed 8 Dec 2026 revision; opened page rendered 4 Oct 2023. Older visible version outlines profile/contact/financial/device/IP/cookie data, optional sensitive demographics with consent, researcher/service-provider sharing, EU rights, EEA safeguards and up to three-year retention.
+- [x] Updated public card, catalogue audit row and progress ledger. Marketing invitation/incentive headline claims not treated as guaranteed earnings.
+- Official sources: https://www.respondent.io/participant-terms-conditions ; https://help.respondent.io/en/articles/12552519-participant-incentive-payments-getting-paid-on-respondent-timelines-currencies-how-to-redeem ; https://help.respondent.io/en/articles/5471299-what-countries-can-i-recruit-in-on-respondent ; https://help.respondent.io/en/articles/12091943-phone-number-and-email-verification-for-participant-accounts ; https://www.respondent.io/privacy-policy.
+- Stage 1 remains 92%; this does not close the all-25-record audit gate.
