@@ -346,3 +346,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public Outlier card and catalogue audit register. Ireland is confirmed as a permitted country, but project access is still selective; Nigeria is not on the current permitted list.
 - Official sources checked: https://outlier.ai/legal/flexible-working-guidelines ; https://outlier.ai/faq ; https://outlier.ai/legal/terms-of-use ; https://outlier.ai/legal/privacy-policy ; https://app.outlier.ai/opportunities/4477728005.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — TELUS Digital AI Ireland vacancy, assessment and privacy audit
+- [x] Rechecked current TELUS AI Community careers filter: one Ireland role listed, Media Search Analyst - English (Ireland), ReqEG-775, remote and part-time.
+- [x] Full role requirements recorded: full professional English; at least one year resident in Ireland; familiarity with current and historical Irish business, media, sport, news and culture; Apple ID-associated email and Apple-product familiarity; daily secure broadband, computer and relevant software. High school qualification preferred but not required; no prior professional experience required.
+- [x] Corrected a device nuance: the Ireland vacancy does not explicitly require owning an iPhone/iPad. It asks for an Apple ID-associated email and Apple product experience/know-how. Do not incorrectly label it as iOS-device mandatory.
+- [x] Qualification is an open-book exam within a specified timeframe, followed by ID verification; ongoing quality checks apply. Role is part-time, but guaranteed hours are not stated.
+- [x] No numerical minimum age, Ireland compensation rate, payment frequency, minimum payout or fee appears in the reviewed vacancy. Related postings in other countries describe task-based independent-contractor compensation, but their rates and conditions are not transferred to Ireland. User must confirm written project/contract offer before accepting.
+- [x] No current Nigeria vacancy/availability conclusion established; left unconfirmed rather than inferred from the Ireland listing.
+- [x] Privacy notice updated 15 June 2026: may collect government ID, address, contact, IP, tax/bank data, education/work history, performance records and technical skills; IP geolocation used for opportunity matching. Optional demographic profile fields include sensitive categories; project-specific studies may request image, audio/video, handwriting and special-category/biometric/genetic/health data with explicit consent. AI-assisted skills assessments may record, transcribe and analyze audio/video responses.
+- [x] Updated public TELUS Digital AI card and catalogue audit register. No invented age, earnings, guaranteed hours or payment timetable added.
+- Official sources checked: https://jobs.telusdigital.com/jobs/18134703-media-search-analyst-english-ireland ; https://jobs.telusdigital.com/search/jobs/in/country/ireland?cfm5=AI+Community ; https://www.telusdigital.com/privacy-policy/contributors.
+- Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
