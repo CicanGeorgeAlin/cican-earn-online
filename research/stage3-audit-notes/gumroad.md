@@ -9,10 +9,10 @@ Result: **Pass — all six focus markets have a published payout route, with an 
 Gumroad is a merchant-of-record storefront for digital products, e-books, courses, tutorials and memberships. It is not a marketplace that guarantees customers or sales.
 
 Current official pricing:
-- Direct/profile/link sales: 10% + US$0.50 per transaction.
-- Discover marketplace sales: 30% per transaction.
+- Direct/profile/link sales: 10% + US$0.50 per transaction plus card processing of 2.9% + US$0.30.
+- Discover marketplace sales: 30% per transaction including processing.
 - No monthly subscription fee.
-- Do not add a separate 2.9% + US$0.30 card-processing fee to the public fee calculation; current pricing page displays 10% + US$0.50 as the direct-sale fee and 30% as the Discover fee.
+- Add card processing of 2.9% + US$0.30 to direct sales, as stated in the current detailed Gumroad fee help article. The headline pricing page shows 10% + US$0.50 direct and 30% Discover; the detailed help article clarifies that direct card processing is additional and Discover's 30% includes processing.
 - Gumroad acts as merchant of record and handles sales-tax collection/remittance where it has tax obligations. Creators remain responsible for personal/business income-tax obligations.
 
 ## Six focus-market payout routes
@@ -55,7 +55,7 @@ Do not confuse customer checkout methods with creator payout methods.
 
 ## Card accuracy
 
-- Corrected direct sale fee from 10% + US$0.50 plus card processing to 10% + US$0.50; Discover remains 30%.
+- Confirmed direct sale fee is 10% + US$0.50 plus card processing of 2.9% + US$0.30; Discover remains 30% including processing.
 - Expanded country list from Ireland/Nigeria to all six focus markets.
 - Added India new-account exception: PayPal payout only, despite India appearing in the bank table.
 - Added UK, US and South Africa payout currencies and schedule days.
@@ -67,6 +67,7 @@ Do not confuse customer checkout methods with creator payout methods.
 ## Official sources
 
 - Pricing: https://gumroad.com/pricing
+- Detailed fees (direct-sale card processing and Discover fee): https://gumroad.com/help/article/66-gumroads-fees
 - Getting paid and current country bank table: https://gumroad.com/help/article/13-getting-paid
 - Payout settings and under-18 guardian route: https://gumroad.com/help/article/260-your-payout-settings-page
 - PayPal Connect at checkout: https://gumroad.com/help/article/275-paypal-connect
