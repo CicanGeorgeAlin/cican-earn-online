@@ -1185,3 +1185,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Added research/stage3-audit-notes/rev.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 37/49 listings reviewed (75.5%); 12 remain pending.
 - Next Stage 3 audit: GoTranscript (gotranscript), priority 17.
+
+### 19 December 2026 — Stage 3 audits: GoTranscript
+- [x] Rechecked the official application page: 140+ language selector includes Romanian and English, but a live notice says new transcriber intake is closed and only an email waitlist is available.
+- [x] Confirmed weekly Friday payments are advertised; PayPal/Payoneer are public methods but region-dependent; some language-specific pages mention USDC, not a universal route.
+- [x] Updated advertised rate to "up to US$1.75 per audio/video minute" with clear warning that the waitlist page shows no language-specific rate or average.
+- [x] Left age, payout minimum and universal payout fee unknown because current public recruitment material does not state them.
+- [x] Added research/stage3-audit-notes/gotranscript.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 38/49 listings reviewed (77.6%); 11 remain pending.
+- Next Stage 3 audit: Fiverr (fiverr), priority 18.
