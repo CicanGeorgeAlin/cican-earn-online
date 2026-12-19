@@ -4,9 +4,9 @@ Last updated: 2026-12-19
 
 ## Programme progress
 
-**Programme completion: 26.9%.**  
+**Programme completion: 27.3%.**  
 **Active stage: Stage 2 — Global opportunity discovery.**  
-**Active stage completion: 79.1%.**
+**Active stage completion: 81.4%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the current 43-lead queue (40 initial leads plus three verified discoveries added during research); only evidence-passing leads become public records.
 
@@ -16,7 +16,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
-| 2. Global opportunity discovery | 15% | In progress | 79.1% |
+| 2. Global opportunity discovery | 15% | In progress | 81.4% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
@@ -794,3 +794,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Added public catalogue record, matching audit row, queue disposition and full research note. No VPN, false-location or purchased-account workaround recommended.
 - Official sources: https://ads.tiktok.com/resources/help/article/tiktok-shopping-and-showcase?lang=en ; https://seller-ie.tiktok.com/university/essay?default_language=en-GB&identity=1&knowledge_id=747894062696212 ; https://seller-ie.tiktok.com/university/essay?from=feature_guide&identity=1&knowledge_id=6600445774907168&role=2 ; https://support.tiktok.com/en/business-and-creator/tiktok-one/tiktok-one-eligibility ; https://newsroom.tiktok.com/empowering-creators-and-fostering-communities-with-the-expanded-subscription-feature?lang=en ; https://www.tiktok.com/creator-academy/en/article/creator-rewards-program.
 - Stage 2 disposition count: 34/43 (79.1%); catalogue and audit register each contain 42 unique records. Programme completion: 26.9%.
+
+
+### 19 December 2026 — TranscribeMe discovery (LA-003) and queue correction
+- [x] Reconciled the current queue: CR-001 YouTube Partner Programme and CR-002 TikTok creator monetisation are both marked verified-published; the earlier progress note saying they were still discovery leads was stale and is superseded by the queue and published records.
+- [x] Confirmed LA-003 TranscribeMe is the next open lead and researched its official freelancer page and crowd-worker terms.
+- [x] Verified the worldwide signup claim, computer/internet requirement, PayPal setup and entrance exam; terms require age 18+ and independent-contractor status.
+- [x] Recorded advertised US$15–22 per audio hour without presenting it as an hourly wage or guaranteed earnings.
+- [x] Checked current terms: quality review before payment, unpaid rejected work, changeable rates/threshold, PayPal payments, no published numeric minimum or fixed payout schedule, confidentiality and prohibition on AI assistance.
+- [x] Cross-checked PayPal's current country payout table: Ireland, UK, US and South Africa can send/receive/withdraw; India can receive/withdraw but not domestic payments; Nigeria requires a local partner bank to receive, and compatibility with TranscribeMe is not confirmed.
+- [x] Added the public card, source note, catalogue audit row and queue disposition. No unsupported weekly payout or US$10 minimum claims added.
+- Official sources: https://www.transcribeme.com/freelancers/ ; https://www.transcribeme.com/terms-of-service-crowd/ ; https://developer.paypal.com/payouts/supported-features/ ; https://securepayments.paypal.com/in/cshelp/article/can-i-use-paypal-to-receive-payments-from-indian-customers-help1049 ; https://www.paypal.com/za/cshelp/article/what-is-the-third-party-partner-service--help1010.
+- Current Stage 2 dispositions: 35/43 (81.4%). The public catalogue and audit register each contain 43 unique opportunity records. Weighted programme completion: 27.3%.
+- Next unprocessed queue lead: LA-004 — SpeechOcean.
