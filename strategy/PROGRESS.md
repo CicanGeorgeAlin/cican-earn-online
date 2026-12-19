@@ -1112,3 +1112,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card and audit register; added research/stage3-audit-notes/dscout.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 30/49 listings reviewed (61.2%); 19 remain pending.
 - Next Stage 3 audit: Respondent (respondent), priority 13.
+
+### 19 December 2026 — Stage 3 audits: Respondent
+- [x] Verified the 21 primary target countries include Ireland, UK, US, India and South Africa; Nigeria is not primary but Respondent supports worldwide project targeting, so Nigeria is not categorically excluded.
+- [x] Confirmed 18+, verified personal email/SMS for general population, and unique business-domain email reverified every 90 days for B2B studies.
+- [x] Verified screeners are unpaid; researcher must confirm attendance and issue the incentive; payment is via Tremendous eGift only, not a direct PayPal/bank payout from Respondent.
+- [x] Confirmed 5% fulfillment fee with US$1 minimum, typically 7–10 business days after researcher confirmation, and no universal cashout minimum.
+- [x] Recorded AI Moderator audio/video recording and transcription, third-party AI processing, pre-recording consent, and incentive forfeiture conditions.
+- [x] Updated five-market coverage in card and audit register; added research/stage3-audit-notes/respondent.md and marked the Stage 3 row reviewed.
+- Stage 3: 31/49 listings reviewed (63.3%); 18 remain pending.
+- Next Stage 3 audit: Test IO (testio), priority 14.
