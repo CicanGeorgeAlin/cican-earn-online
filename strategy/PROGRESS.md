@@ -1013,3 +1013,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card and audit register; added research/stage3-audit-notes/attapoll.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 20/49 listings reviewed (40.8%); 29 remain pending.
 - Next Stage 3 audit: Patreon (patreon), priority 8.
+
+### 19 December 2026 — Stage 3 audits: Patreon
+- [x] Verified new creators publishing after 4 Aug 2025 pay the standard 10% platform fee plus processing, currency conversion, payout fees and applicable taxes; legacy plans are not available to new creators.
+- [x] Confirmed local-currency bank payout routes in all six focus markets: Ireland EUR, UK GBP, India INR, Nigeria NGN, South Africa ZAR via Payoneer; US USD direct deposit via Stripe.
+- [x] Corrected Ireland bank payout minimum: the current fee table lists €0.50 bank payout fee but no threshold; PayPal $10 and Payoneer Wallet $25 minimums are separate.
+- [x] Verified payout fees, 5-day hold on first/new payout method, 1–5 days after initiation, monthly automatic payout on the 5th, web/Android 7-day pending and iOS 75-day pending; eligible iOS purchases may incur Apple's 30% App Store fee.
+- [x] Updated card and audit register; added research/stage3-audit-notes/patreon.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 21/49 listings reviewed (42.9%); 28 remain pending.
+- Next Stage 3 audit: Microworkers (microworkers), priority 9.
