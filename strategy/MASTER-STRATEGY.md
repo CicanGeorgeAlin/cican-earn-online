@@ -198,7 +198,7 @@ Score each stage by verified deliverables, not time spent or number of commits. 
 - Stage 0: foundations partially established; master strategy now documented.
 - Stage 1: not yet audited in this strategy cycle.
 - Stages 2–9: planned; no completion claimed.
-- The 40-row discovery queue is a set of leads, not 40 verified opportunities.
+- The discovery queue began with 40 leads and now contains 43 rows after three verified discoveries were added; queue rows are leads, not verified opportunities.
 - Current public catalogue baseline: 25 listings, subject to individual audit.
 
 ## 13. Definition of success
