@@ -140,3 +140,11 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Compensation is not stated in the reviewed vacancy text and no numerical minimum age is stated there; the public listing continues to avoid inventing either. This remains a vacancy-specific lead, not a general TELUS earning guarantee.
 - Official sources checked: https://jobs.telusdigital.com/jobs/18134703-media-search-analyst-english-ireland and https://jobs.telusdigital.com/search/jobs/in/country/ireland?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site.
 - Stage 1 remains at 92%; this confirms current listing status but does not close the outstanding country/payment/age/fee coverage across all 25 records.
+
+
+### 19 December 2026 — GoTranscript recruitment and payout recheck
+- [x] Reopened the official GoTranscript transcription-jobs page. Its default/current rendering says it is not accepting new transcribers and invites applicants to join a waitlist. Indexed variants of the same official URL contain promotional language about hiring across 140+ languages, but the waitlist notice is also present; this is a source-consistency warning, not proof applications are open.
+- [x] Official page confirms weekly payment for approved work and explains that an audio minute is recording duration, not working time. The FAQ says pay varies by language, file duration, difficulty, turnaround and quality; payout methods depend on region and should be checked in the approved contributor account. Some page variants promote PayPal/Payoneer, but no universal country-level availability is asserted.
+- [x] The reviewed recruitment page does not state a numerical applicant age. The 19+ years company-history claim is not treated as an age requirement.
+- Official sources checked: https://gotranscript.com/transcription-jobs and https://gotranscript.com/transcription-guidelines.
+- Public listing remains conservative: waitlist status, weekly payment for approved work, regional payout check and audio-minute caveat. Stage 1 remains at 92%; this recheck does not close the all-listings audit gate.
