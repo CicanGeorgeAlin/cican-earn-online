@@ -502,3 +502,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] No Nigeria eligibility; this is an Ireland-only panel.
 - [x] Updated public RED C Live card, audit register and progress ledger. Stage 1 remains 92%; programme completion remains 14%.
 - Official sources: https://www.redclive.ie/faq/ ; https://www.redclive.ie/panel-member-terms-conditions ; https://www.redclive.ie/privacy-policy/.
+
+
+### 19 December 2026 — iReach Conversations Ireland rewards, terms and privacy audit
+- [x] Current Ireland-specific homepage confirms residents aged 16+ may join free. Activities: surveys, polls, online conversations, discussion forums, video groups and product testing.
+- [x] Redemption thresholds: digital vouchers from €15; PayPal or Revolut from €20. Homepage says cash-equivalent points are normally added within a couple of days after survey/research completion. No fixed hourly rate or invitation volume published.
+- [x] General membership terms identify Philomath Research Private Limited (India) as platform supplier; panel owner sets panel-specific age/geographic requirements. One member per unique email; membership personal; registration/profile/survey information must be accurate and complete.
+- [x] Participation voluntary and personal/non-commercial. Terms prohibit speeding, duplicate surveys, false information and manipulation; inaccurate answers may disqualify or terminate membership without reward.
+- [x] Points are personal/non-transferable; valid for 12 months after account becomes inactive. Active panelist means survey/research/service participation or profile update at least once within 12 months. Termination may forfeit all unredeemed points; tax responsibility rests with member.
+- [x] Broad perpetual, irrevocable, unlimited, transferable, sublicensable, worldwide royalty-free licence over user content; no additional compensation unless expressly agreed.
+- [x] Privacy policy last updated 10 March 2023. It names iReach Conversations Pvt Ltd, whereas general terms name Philomath Research Private Limited; corporate relationship/roles unclear. It describes collection of contact/address, demographics incl. political affiliation, survey status/duration, IP/browser/ISP/OS, clickstream, cookies/pixels and browsing activity; profile/response data and IP may be shared with research clients and service providers. Current retention and international-transfer details are not clear from this dated policy.
+- [x] Separate generic legacy FAQ at ireach.panel-insights.com conflicts with the current Ireland homepage (US$10 threshold, US-centric inventory, PayPal 2% fee, 4–6 week sponsor review and 7–10 business-day gift-card/PayPal processing). Excluded from Ireland-specific listing claims; current homepage's local thresholds used.
+- [x] No Nigeria eligibility confirmed. Updated public card, audit register and progress ledger.
+- Official sources: https://www.ireachconversations.com/ ; https://ireachconversations.com/TermofMembership ; https://www.ireachconversations.com/Legal/PrivacyPolicy ; legacy conflicting FAQ: https://ireach.panel-insights.com/faqs.
