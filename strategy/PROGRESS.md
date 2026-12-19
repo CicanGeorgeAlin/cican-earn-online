@@ -545,3 +545,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [ ] Re-triage the 40-lead discovery queue against the evidence standard and remove duplicates or unsuitable leads.
 - [ ] Prioritise opportunities by earning model, country coverage, age, payment accessibility, entry cost and evidence quality.
 - [ ] Verify and publish new opportunities only after official-source checks; discovery leads remain unpublished until verified.
+
+
+### 19 December 2026 — Stage 2 first high-priority lead triage: DataAnnotation
+- [x] Reviewed the official FAQ, Trust & Safety page and current role-specific job-board pages.
+- [x] Confirmed PayPal payment, track-specific published rate bands, one-attempt Starter Assessment, Persona identity verification, and explicit no-fee/official-sign-up anti-scam guidance.
+- [x] Confirmed Ireland on specific specialist role pages only; no complete platform-wide country list or Nigeria eligibility confirmed.
+- [x] Recorded unresolved official conflicts: Generalist degree requirement (FAQ vs role page), weekly payout label vs FAQ's within-days-after-request language, and no clearly published universal minimum age or cash-out threshold.
+- [x] Kept AI-003 on hold; did not publish an unverified general opportunity or treat advertised rates as expected earnings. Evidence note: `research/discovery-notes/dataannotation.md`.
+- Official sources: https://www.dataannotation.tech/faqs ; https://www.dataannotation.tech/trust-safety ; https://www.dataannotation.tech/job-board/generalist ; https://www.dataannotation.tech/job-board/validation-engineer.
