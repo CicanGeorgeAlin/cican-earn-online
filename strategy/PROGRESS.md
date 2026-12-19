@@ -975,3 +975,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register, Stage 3 queue and added research/stage3-audit-notes/clickworker.md.
 - Stage 3: 16/49 listings reviewed (32.7%); 33 remain pending.
 - Next Stage 3 audit: Amazon Kindle Direct Publishing (KDP) (kdp), priority 6.
+
+### 19 December 2026 — Stage 3 audits: Amazon KDP
+- [x] Rechecked current KDP bank-location payment table and confirmed all six focus-market routes: Ireland EUR EFT, UK GBP/EUR EFT, US USD EFT, India INR EFT, South Africa ZAR EFT and Nigeria NGN wire only.
+- [x] Verified EFT has no minimum threshold; Nigeria wire minimum is marketplace-specific (e.g. US$100 Amazon.com, £100 Amazon.co.uk, €100 EU marketplaces), with separate royalty accrual by marketplace.
+- [x] Confirmed royalty payment timing about 60 days after month-end; Expanded Distribution about 90 days; direct deposit 1–5 business days (India 7–10), wire 5–10.
+- [x] Added South Africa's annual Reserve Bank Purpose of Payment code requirement.
+- [x] Rechecked royalty rates, printing/delivery cost deductions, tax interview/withholding, age/guardian publisher account and KDP Select 90-day digital exclusivity.
+- [x] Updated catalogue country coverage and audit record; added research/stage3-audit-notes/kdp.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 17/49 listings reviewed (34.7%); 32 remain pending.
+- Next Stage 3 audit: ySense (ysense), priority 7.
