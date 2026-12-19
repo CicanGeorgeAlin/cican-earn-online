@@ -1092,3 +1092,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/telus.md.
 - Stage 3: 28/49 listings reviewed (57.1%); 21 remain pending.
 - Next Stage 3 audit: TestingTime (testingtime), priority 12.
+
+### 19 December 2026 — Stage 3 audits: TestingTime
+- [x] Verified current core markets: Switzerland, Germany, France, Austria, UK and Netherlands. Ireland and Nigeria are not core markets, so invitation volume may be sparse.
+- [x] Confirmed 18+ registration, free signup, PayPal or bank/IBAN only, and country-specific wallet threshold.
+- [x] Added the official below-threshold exception: request must be made in writing to help@testingtime.com.
+- [x] Verified approx. 10 business days after payout request; TestingTime covers PayPal transfer costs; receiving banks outside Switzerland may charge fees.
+- [x] Recorded that deleting an account forfeits remaining wallet balance and study frequency is irregular; no income guarantee.
+- [x] Updated card and audit register; added research/stage3-audit-notes/testingtime.md and marked the Stage 3 row reviewed.
+- Stage 3: 29/49 listings reviewed (59.2%); 20 remain pending.
+- Next Stage 3 audit: dscout (dscout), priority 13.
