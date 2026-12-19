@@ -1,41 +1,41 @@
-lead_id,area,discovery_lead,what_to_verify,priority,status
-AI-001,AI evaluation,Prolific AI task and human feedback programmes,Contributor country eligibility and current project availability,high,discovery-lead
-AI-002,AI evaluation,Outlier contributor programmes,Country recruitment languages expertise pay unit payout,high,discovery-lead
-AI-003,AI data,DataAnnotation contributor work,"Country eligibility; role-specific Ireland openings; age and education discrepancies; task supply; published rate bands; PayPal timing; identity verification",high,hold-official-claim-conflicts
-AI-004,AI data,Remotasks contributor programmes,"Current operating status; new signup availability in Ireland and Nigeria; migration to Outlier; accepted-task pay and payout conditions; age and privacy requirements",high,hold-new-signups-redirected-outlier
-AI-005,AI data,OneForma projects,Live project countries languages pay units and payment policy,high,discovery-lead
-AI-006,AI data,TELUS Digital AI Community,Country-specific open roles and recruitment terms,high,discovery-lead
-AI-007,AI data,RWS TrainAI,Current open roles and country-specific vacancy terms,high,discovery-lead
-AI-008,AI data,Appen contributor projects,Current platform status country eligibility and available projects,high,discovery-lead
-AI-009,AI data,Welocalize search and ads quality roles,Employment versus contractor status and country-specific postings,medium,discovery-lead
-AI-010,AI data,Invisible Technologies specialist AI work,Recruitment countries role requirements compensation and worker status,medium,discovery-lead
-RE-001,Research,User Interviews participant panel,Country list age rules screening and payment policy,high,discovery-lead
-RE-002,Research,Respondent participant studies,Country eligibility screening and incentive delivery,high,discovery-lead
-RE-003,Research,Userlytics participant testing,Actual contributor country eligibility and payment details,high,discovery-lead
-RE-004,Research,TestingTime participant studies,Country coverage and current recruitment availability,medium,discovery-lead
-RE-005,Research,dscout participant missions,Country eligibility mission supply and payout conditions,medium,discovery-lead
-TE-001,Testing,UserTesting contributor programmes,Separate product experiences country lists age and payment,high,discovery-lead
-TE-002,Testing,uTest projects,Country-specific project availability payment and tester requirements,high,discovery-lead
-TE-003,Testing,PlaytestCloud tester panel,Country age device and payout requirements,medium,discovery-lead
-TE-004,Testing,Test IO tester community,Country eligibility onboarding payment and project access,medium,discovery-lead
-TE-005,Testing,Userfeel tester panel,Country/language eligibility and payment terms,medium,discovery-lead
-LA-001,Language,Rev freelancer work,Current worker recruitment country and language eligibility,medium,discovery-lead
-LA-002,Language,GoTranscript freelancer work,Country age test payment and task availability,medium,discovery-lead
-LA-003,Language,TranscribeMe freelancer work,Current hiring status tests payout and country restrictions,medium,discovery-lead
-LA-004,Language,SpeechOcean language projects,Official contributor recruitment and payment evidence,medium,discovery-lead
-FR-001,Freelance,Contra independent work marketplace,Country payment access fees and marketplace model,medium,discovery-lead
-FR-002,Freelance,Freelancer.com marketplace,Country payout methods fees and competition caveats,medium,discovery-lead
-FR-003,Freelance,PeoplePerHour marketplace,Country availability fees and payout details,medium,discovery-lead
-CR-001,Creator,YouTube Partner Programme,Country eligibility thresholds policy and payment setup,medium,discovery-lead
-CR-002,Creator,TikTok creator monetisation programmes,Country-specific programme availability and eligibility,medium,discovery-lead
-CR-003,Creator,Patreon creator memberships,Creator country payout onboarding fees and tax obligations,medium,discovery-lead
-DP-001,Digital products,Gumroad creator sales,Country payouts fees thresholds and product/refund obligations,high,discovery-lead
-DP-002,Digital products,Ko-fi creator shop and memberships,Country payment processor requirements fees and eligibility,medium,discovery-lead
-DP-003,Digital products,Etsy seller marketplace,Country onboarding payment fees and fulfilment rules,medium,discovery-lead
-DP-004,Digital products,Adobe Stock contributor programme,Country payout tax and content acceptance rules,medium,discovery-lead
-DP-005,Digital products,Shutterstock contributor programme,Country payout tax and content licensing terms,medium,discovery-lead
-ED-001,Education,Preply tutor marketplace,Tutor country onboarding payout fees and requirements,medium,discovery-lead
-ED-002,Education,italki teacher marketplace,Teacher recruitment status country requirements and payout terms,medium,discovery-lead
-ED-003,Education,Superprof tutor marketplace,Country operation payment model and fee differences,medium,discovery-lead
-EC-001,Commerce,Printful creator and seller model,Country fulfilment costs fees and store requirements,medium,discovery-lead
-EC-002,Commerce,Redbubble artist marketplace,Country payout thresholds fees and account eligibility,medium,discovery-lead
+"lead_id","area","discovery_lead","what_to_verify","priority","status"
+"AI-001","AI evaluation","Prolific AI task and human feedback programmes","Contributor country eligibility and current project availability","high","existing-public-listing-scope-check"
+"AI-002","AI evaluation","Outlier contributor programmes","Country recruitment languages expertise pay unit payout","high","existing-public-listing-scope-check"
+"AI-003","AI data","DataAnnotation contributor work","Country eligibility; role-specific Ireland openings; age and education discrepancies; task supply; published rate bands; PayPal timing; identity verification","high","hold-official-claim-conflicts"
+"AI-004","AI data","Remotasks contributor programmes","Current operating status; new signup availability in Ireland and Nigeria; migration to Outlier; accepted-task pay and payout conditions; age and privacy requirements","high","hold-new-signups-redirected-outlier"
+"AI-005","AI data","OneForma projects","Live project countries languages pay units and payment policy","high","existing-public-listing-scope-check"
+"AI-006","AI data","TELUS Digital AI Community","Country-specific open roles and recruitment terms","high","existing-public-listing-scope-check"
+"AI-007","AI data","RWS TrainAI","Current open roles and country-specific vacancy terms","high","existing-public-listing-scope-check"
+"AI-008","AI data","Appen contributor projects","Current platform status country eligibility and available projects","high","hold-project-country-and-live-availability"
+"AI-009","AI data","Welocalize search and ads quality roles","Employment versus contractor status and country-specific postings","medium","discovery-lead"
+"AI-010","AI data","Invisible Technologies specialist AI work","Recruitment countries role requirements compensation and worker status","medium","discovery-lead"
+"RE-001","Research","User Interviews participant panel","Country list age rules screening and payment policy","high","discovery-lead"
+"RE-002","Research","Respondent participant studies","Country eligibility screening and incentive delivery","high","existing-public-listing-scope-check"
+"RE-003","Research","Userlytics participant testing","Actual contributor country eligibility and payment details","high","discovery-lead"
+"RE-004","Research","TestingTime participant studies","Country coverage and current recruitment availability","medium","discovery-lead"
+"RE-005","Research","dscout participant missions","Country eligibility mission supply and payout conditions","medium","discovery-lead"
+"TE-001","Testing","UserTesting contributor programmes","Separate product experiences country lists age and payment","high","existing-public-listing-scope-check"
+"TE-002","Testing","uTest projects","Country-specific project availability payment and tester requirements","high","existing-public-listing-scope-check"
+"TE-003","Testing","PlaytestCloud tester panel","Country age device and payout requirements","medium","existing-public-listing-scope-check"
+"TE-004","Testing","Test IO tester community","Country eligibility onboarding payment and project access","medium","discovery-lead"
+"TE-005","Testing","Userfeel tester panel","Country/language eligibility and payment terms","medium","discovery-lead"
+"LA-001","Language","Rev freelancer work","Current worker recruitment country and language eligibility","medium","existing-public-listing-scope-check"
+"LA-002","Language","GoTranscript freelancer work","Country age test payment and task availability","medium","existing-public-listing-scope-check"
+"LA-003","Language","TranscribeMe freelancer work","Current hiring status tests payout and country restrictions","medium","discovery-lead"
+"LA-004","Language","SpeechOcean language projects","Official contributor recruitment and payment evidence","medium","discovery-lead"
+"FR-001","Freelance","Contra independent work marketplace","Country payment access fees and marketplace model","medium","discovery-lead"
+"FR-002","Freelance","Freelancer.com marketplace","Country payout methods fees and competition caveats","medium","discovery-lead"
+"FR-003","Freelance","PeoplePerHour marketplace","Country availability fees and payout details","medium","discovery-lead"
+"CR-001","Creator","YouTube Partner Programme","Country eligibility thresholds policy and payment setup","medium","discovery-lead"
+"CR-002","Creator","TikTok creator monetisation programmes","Country-specific programme availability and eligibility","medium","discovery-lead"
+"CR-003","Creator","Patreon creator memberships","Creator country payout onboarding fees and tax obligations","medium","discovery-lead"
+"DP-001","Digital products","Gumroad creator sales","Country payouts fees thresholds and product/refund obligations","high","discovery-lead"
+"DP-002","Digital products","Ko-fi creator shop and memberships","Country payment processor requirements fees and eligibility","medium","discovery-lead"
+"DP-003","Digital products","Etsy seller marketplace","Country onboarding payment fees and fulfilment rules","medium","discovery-lead"
+"DP-004","Digital products","Adobe Stock contributor programme","Country payout tax and content acceptance rules","medium","discovery-lead"
+"DP-005","Digital products","Shutterstock contributor programme","Country payout tax and content licensing terms","medium","discovery-lead"
+"ED-001","Education","Preply tutor marketplace","Tutor country onboarding payout fees and requirements","medium","discovery-lead"
+"ED-002","Education","italki teacher marketplace","Teacher recruitment status country requirements and payout terms","medium","discovery-lead"
+"ED-003","Education","Superprof tutor marketplace","Country operation payment model and fee differences","medium","existing-public-listing-scope-check"
+"EC-001","Commerce","Printful creator and seller model","Country fulfilment costs fees and store requirements","medium","discovery-lead"
+"EC-002","Commerce","Redbubble artist marketplace","Country payout thresholds fees and account eligibility","medium","discovery-lead"
