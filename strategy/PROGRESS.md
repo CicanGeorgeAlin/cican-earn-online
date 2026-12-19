@@ -856,3 +856,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources: https://www.peopleperhour.com/static/manual ; https://www.peopleperhour.com/terms.php ; https://support.peopleperhour.com/hc/en-us/articles/205218447-Withdrawing-Money ; https://support.peopleperhour.com/hc/en-us/articles/205218337-Freelancer-commission-fees ; https://support.peopleperhour.com/hc/en-us/articles/17826151118097-What-is-Escrow-and-how-is-it-used ; https://support.peopleperhour.com/hc/en-us/articles/205218217-Money-Protection-Guarantee.
 - Current Stage 2 dispositions: 39/43 (90.7%). Public catalogue and audit register each contain 46 unique opportunity records. Weighted programme completion: 28.8%.
 - Next unprocessed queue lead: check queue for next discovery lead.
+
+### 19 December 2026 — Preply tutor marketplace discovery (ED-001)
+- [x] Verified Preply tutor applications require age 18+; profiles are free, but application review and approval are required. Current help states up to 5 business days for review; the marketing page says 3 business days, so the public card uses the conservative help-centre timeframe.
+- [x] Verified the commission model: 100% of each new student's trial lesson; 33%–18% on subsequent lessons depending on cumulative completed teaching hours.
+- [x] Verified current payout methods: Wise-powered bank transfer, Wise, PayPal, Payoneer and Skrill, with availability and account requirements varying by country.
+- [x] Confirmed bank transfer country list includes Ireland, United Kingdom, United States, India and South Africa. Nigeria is not listed for bank transfer; NGN is not a supported Wise payout currency in Preply's current withdrawal help.
+- [x] Recorded withdrawal minimums and fees: bank transfer US$10 minimum; Wise US$10 minimum and average 0.6% cross-currency; PayPal 2% up to US$20/no minimum; Skrill 1%; Payoneer account US$20 + US$1 and legacy-only direct bank transfer US$23 + US$3.
+- [x] Verified lesson earnings confirmation: about 15 minutes after lessons in Preply Classroom or 72 hours after lessons outside it unless the student confirms sooner.
+- [x] Recorded independent-contractor tax responsibility and avoided earnings guarantees.
+- [x] Added public card, detailed research note, audit row and queue disposition.
+- Sources: https://preply.com/en/teach ; https://help.preply.com/en/articles/4175138-register-to-teach-on-preply ; https://help.preply.com/en/articles/4171383-preply-commission-model ; https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings ; https://help.preply.com/en/articles/4171348-when-and-how-you-get-paid-for-lessons ; https://help.preply.com/en/articles/6246414-how-to-pay-taxes-if-you-re-a-tutor-on-preply ; https://termsofuse.preply.com/terms_of_use/en_TermsOfService.pdf.
+- Current Stage 2 dispositions: 40/43 (93.0%). Public catalogue and audit register each contain 47 unique opportunity records. Weighted programme completion: 29.2%.
+- Next unprocessed queue lead: italki teacher marketplace.
