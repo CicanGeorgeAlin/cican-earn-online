@@ -1022,3 +1022,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card and audit register; added research/stage3-audit-notes/patreon.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 21/49 listings reviewed (42.9%); 28 remain pending.
 - Next Stage 3 audit: Microworkers (microworkers), priority 9.
+
+### 19 December 2026 — Stage 3 audits: Microworkers
+- [x] Verified international membership; all six focus markets are within the general registration scope, while task supply remains location-targeted.
+- [x] Confirmed 18+ in the linked Terms (effective 30 Aug 2013; old version date noted) and country of residence cannot be changed after signup.
+- [x] Verified account verification before tasks (SMS, PayPal Connect, Skrill Connect or Airtm Connect), plus withdrawal KYC after US$1 earnings requiring government ID, selfie and selfie holding ID.
+- [x] Verified 10% worker fee on every task rated Satisfied; published withdrawal minimums $9 AirTM/PayPal/Skrill/Onto, $10 Transpay, $20 Payoneer.
+- [x] Distinguished withdrawal request availability (Mon–Fri) from payout processing runs (Wed/Sun); arrival timing not guaranteed.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/microworkers.md.
+- Stage 3: 22/49 listings reviewed (44.9%); 27 remain pending.
+- Next Stage 3 audit: Etsy (etsy), priority 9.
