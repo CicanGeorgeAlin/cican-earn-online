@@ -1175,3 +1175,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/playbookux.md.
 - Stage 3: 36/49 listings reviewed (73.5%); 13 remain pending.
 - Next Stage 3 audit: Rev (rev), priority 16.
+
+### 19 December 2026 — Stage 3 audits: Rev
+- [x] Rechecked current freelancer landing page: high-volume waitlist; applications may still be submitted; role-specific assessment and sample required.
+- [x] Verified current per-audio/video-minute rates: transcription $0.40–$1.10; captioning $0.54–$1.10; subtitle translation $1.70–$4.00+; legal transcription $0.55–$2.00+.
+- [x] Confirmed weekly PayPal payments for approved work; no published minimum payout or freelancer-specific platform fee.
+- [x] Confirmed age over 18 or higher local age of majority, independent-contractor/tax obligations and strict customer confidentiality.
+- [x] Live Ireland check: transcription, captioning and legal-transcription application endpoints reject the current location; subtitle route unclear. Nigeria remains unconfirmed. The Ireland gate overrides older third-party country lists.
+- [x] Added research/stage3-audit-notes/rev.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 37/49 listings reviewed (75.5%); 12 remain pending.
+- Next Stage 3 audit: GoTranscript (gotranscript), priority 17.
