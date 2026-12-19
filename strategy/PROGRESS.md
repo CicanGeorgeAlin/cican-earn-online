@@ -203,3 +203,15 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public listing and audit register. No cash wage, guaranteed volume or guaranteed hourly income claim added.
 - Official sources checked: https://www.acumenpanel.ie/Rewards ; https://www.acumenpanel.ie/Terms ; https://www.acumenpanel.ie/Privacy ; https://www.acumenpanel.ie/Rewards/Tesco-Giftcard.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — Irish Opinions Ireland rewards, inactivity and privacy recheck
+- [x] Official terms confirm residents of Ireland aged 16+ and one account per person. The panel describes online/mobile surveys, product tests and focus groups; public pages also promote diary studies and advertising feedback.
+- [x] Homepage currently advertises up to €7 per survey. Terms explicitly say points/rewards are not compensation for time and are not calculated or pro-rated by time spent. Keep €7 labelled as an advertised maximum, not typical earnings or hourly pay.
+- [x] Terms say points expire one year after posting unless forfeited/cancelled earlier. Standard redemption threshold is the equivalent of US$50 unless a lower option is available. The live Irish catalogue's exact minimum and conversion are not exposed in public page HTML; a third-party €10 claim is not sufficient evidence. Listing retains standard threshold caveat and says check live catalogue after login.
+- [x] Terms define Active as completing a survey or updating profile at least once every six months. Following deactivation or termination other than for breach, rewards can be redeemed for 30 days subject to applicable threshold; breach termination immediately forfeits unredeemed rewards.
+- [x] Veriff may be used before redemption; official explainer describes government-issued ID and face photo/selfie steps. This is a material privacy friction worth disclosing.
+- [x] Privacy policy version effective 6 May 2026 lists registration data (name, address, email, phone, DOB, occupation, education, gender), survey and reward data, possible sensitive-category data with explicit consent where required, location data, cookies/device identifiers, and uses/sharing for research, audience modelling and targeted advertising.
+- [x] Updated public card, audit register and progress ledger. No cash payout, typical earnings, €10 redemption threshold or guaranteed survey frequency asserted.
+- Official sources checked: https://www.irishopinions.com/ ; https://www.irishopinions.com/terms ; https://www.irishopinions.com/privacy ; https://www.irishopinions.com/auth/veriff-info ; https://www.irishopinions.com/auth/explore.
+- Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
