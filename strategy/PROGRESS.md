@@ -1133,3 +1133,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/test-io.md.
 - Stage 3: 32/49 listings reviewed (65.3%); 17 remain pending.
 - Next Stage 3 audit: PlaytestCloud (playtestcloud), priority 14.
+
+### 19 December 2026 — Stage 3 audits: PlaytestCloud
+- [x] Verified worldwide panel signup; testers outside USA/UK/Canada are likely to receive fewer and less frequent invitations.
+- [x] Confirmed typical US$5–US$9 for a 15-minute playtest plus survey, exact reward in invitation, unpaid onboarding, no payout threshold, Tremendous reward up to three days after good completion.
+- [x] Verified 6% Tremendous PayPal processing fee; virtual Visa and gift cards fee-free; redemption options vary by country and are shown in live catalog.
+- [x] Confirmed rewards cannot be combined and USD is converted to local currency at redemption.
+- [x] Added warning: live public-game purchase prompts are real charges and PlaytestCloud says it will not reimburse them unless an invitation explicitly provides approved credentials.
+- [x] Kept adult minimum age as unknown in current FAQ; child tests ages 3–15 require parent/guardian-owned account and supervision.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/playtestcloud.md.
+- Stage 3: 33/49 listings reviewed (67.3%); 16 remain pending.
+- Next Stage 3 audit: Userfeel (userfeel), priority 15.
