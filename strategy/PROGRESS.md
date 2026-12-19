@@ -1032,3 +1032,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/microworkers.md.
 - Stage 3: 22/49 listings reviewed (44.9%); 27 remain pending.
 - Next Stage 3 audit: Etsy (etsy), priority 9.
+
+### 19 December 2026 — Stage 3 audits: Etsy
+- [x] Verified current Etsy Payments eligibility: Ireland, UK, US, South Africa and India via Payoneer; Nigeria excluded.
+- [x] Rechecked payment processing fees: IE 4%+€0.30; UK 4%+£0.20; US 3%+$0.25; India 5%+INR25; South Africa 4.5%+ZAR8, in addition to 6.5% transaction and US$0.20 listing fees.
+- [x] Verified UK 0.48% and India 0.05% regulatory operating fees, 2.5% currency conversion, setup fee variability and India US$10 setup/GSTIN/Payoneer/international-only restrictions.
+- [x] Corrected deposit minimums: EUR20, GBP15, USD25 and ZAR1500 daily; South Africa also has ZAR35 deposit minimum, ZAR1500 fee threshold and ZAR30 deposit fee.
+- [x] Confirmed new seller funds generally eligible 14 days after sale, weekly Monday default, 1–5 business day bank transfer and 5-day hold after bank changes; age 18+ account owner/minor guardian rules.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/etsy.md.
+- Stage 3: 23/49 listings reviewed (46.9%); 26 remain pending.
+- Next Stage 3 audit: OneForma (oneforma), priority 10.
