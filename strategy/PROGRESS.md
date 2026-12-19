@@ -1052,3 +1052,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated audit register and Stage 3 queue; added research/stage3-audit-notes/oneforma.md.
 - Stage 3: 24/49 listings reviewed (49.0%); 25 remain pending.
 - Next Stage 3 audit: Adobe Stock Contributor (adobestock), priority 10.
+
+### 19 December 2026 — Stage 3 audits: Adobe Stock Contributor
+- [x] Verified current payout rules: US$25 minimum royalties, 45 days since first sale, verified email/phone, linked PayPal/Payoneer/Skrill, and typical 7–10 business-day provider transfer.
+- [x] Confirmed provider scope: PayPal listed globally; Payoneer outside US and specifically required in South Africa; Skrill available in most countries. Exact provider eligibility must be checked in the Contributor Portal; Nigeria's PayPal partner route is not confirmed by Adobe.
+- [x] Rechecked royalty rates: 33% non-video and 35% video on net license price, not fixed download earnings.
+- [x] Verified 18+ and sole content ownership, release requirements, tax form/possible 30% withholding, Ireland treaty relief and Nigeria non-treaty position.
+- [x] Confirmed Adobe Stock content has no opt-out from Firefly/AI training use; retained prominently.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/adobe-stock.md.
+- Stage 3: 25/49 listings reviewed (51.0%); 24 remain pending.
+- Next Stage 3 audit: Outlier (outlier), priority 11.
