@@ -879,3 +879,15 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources reviewed: https://www.payoneer.com/resources/business/company-spotlight-italki/ ; https://www.italki.com/instructorterms ; https://www.italki.com/paymentterms ; https://www.italki.com/en/teach ; https://premiertefl.com/blogs/posts/teaching-on-italki ; https://www.tostracker.app/document/italki-2.
 - Current Stage 2 dispositions: 41/43 (95.3%). Public catalogue and audit register remain at 47 unique opportunity records. Weighted programme completion: 29.6%.
 - Next unprocessed queue lead: Printful creator and seller model.
+
+### 19 December 2026 — Printful print-on-demand discovery (EC-001)
+- [x] Confirmed Printful is a print-on-demand production/fulfillment provider, not a marketplace that supplies customers or guarantees income.
+- [x] Verified free plan, per-order fulfillment charges and current Growth pricing (US$24.99/month; up to 33% product discount; free at US$12,000 annual sales).
+- [x] Separated two payment models: connected-store customer payments go to the seller through the store/payment provider while Printful separately charges fulfillment; Quick Stores is a separate US-only direct storefront.
+- [x] Verified Quick Stores requires US tax residence, US customer delivery, Stripe onboarding and a US$25 monthly delivered-order profit threshold for payout; smaller balances roll over.
+- [x] Checked six-market caveats: connected-store and payment-provider eligibility must be verified per country; Nigeria is not guaranteed. Quick Stores is not available outside US tax-resident sellers.
+- [x] Documented product, shipping, tax and optional costs, as well as seller working-capital risk.
+- [x] Added public card, detailed research note, audit row and queue disposition.
+- Sources: https://www.printful.com/pricing ; https://help.printful.com/hc/en-us/articles/50261163157905-How-much-does-Printful-cost ; https://help.printful.com/hc/en-us/articles/50264607936785-How-does-the-Printful-billing-system-work ; https://help.printful.com/hc/en-us/articles/50262099109777-How-does-Printful-s-product-pricing-work ; https://help.printful.com/hc/en-us/articles/50262145635601-How-do-I-accept-payments-for-my-orders ; https://help.printful.com/hc/en-us/articles/50260105614481-Can-I-use-Printful-in-my-country ; https://help.printful.com/hc/en-us/articles/50265219092753-Which-countries-apply-to-which-Printful-shipping-regions ; https://help.printful.com/hc/en-us/articles/50265737247889-Is-Quick-Stores-available-in-my-area ; https://help.printful.com/hc/en-us/articles/50265765622417-How-do-I-get-paid-with-Quick-Stores ; https://help.printful.com/hc/en-us/articles/50265762991505-Is-there-a-minimum-Quick-Stores-order-payout.
+- Current Stage 2 dispositions: 42/43 (97.7%). Public catalogue and audit register each contain 48 unique opportunity records. Weighted programme completion: 30.0%.
+- Next unprocessed queue lead: Redbubble artist marketplace.
