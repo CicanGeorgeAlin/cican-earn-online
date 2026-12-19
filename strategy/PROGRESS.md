@@ -912,3 +912,9 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Current Stage 2: 43/43 discovery leads dispositioned (100%).
 - Stage 3: 8/49 listings reviewed (16.3%); 41 remain pending.
 - Next Stage 3 audit: User Interviews (userinterviews), priority 2.
+
+### 19 December 2026 — Stage 3 audits: User Interviews and Triaba
+- [x] User Interviews: rechecked the current 34-country participant list, Participant Terms, mobile verification, researcher selection and incentive routes. Confirmed IE/UK/US/IN/ZA supported, NG excluded; age 18+ or 16–17 with guardian consent. User Interviews-distributed Recruit incentives are gift cards and their narrower payout country list excludes Ireland; researcher-paid incentives vary by study. Added stage3-audit-notes/user-interviews.md.
+- [x] Triaba: rechecked provider panel list and country-specific payment pages. All six focus markets appear in the provider-facing panel list. IE/UK/US/ZA/NG local payment pages reviewed; India payment method not verified. Identified IE and NG payout threshold conflicts across official pages and retained live account Rewards screen as final authority. Age 15+ is only confirmed in older IE/NG terms, not generalized across all markets. Updated catalogue card and audit register; added stage3-audit-notes/triaba.md.
+- Stage 3: 10/49 listings reviewed (20.4%); 39 remain pending.
+- Next Stage 3 audit: Userlytics (userlytics), priority 3.
