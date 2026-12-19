@@ -1072,3 +1072,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/outlier.md.
 - Stage 3: 26/49 listings reviewed (53.1%); 23 remain pending.
 - Next Stage 3 audit: Shutterstock Contributor (shutterstock), priority 11.
+
+### 19 December 2026 — Stage 3 audits: Shutterstock Contributor
+- [x] Verified age 18+, sole rights ownership and release requirements; AI-generated content is not accepted.
+- [x] Confirmed payout methods PayPal, Payoneer and Skrill only; no direct bank, wire or cheque. Provider availability varies by country and no complete country matrix is published.
+- [x] Verified configurable US$25–US$2,000 minimum, monthly calculation and payments usually sent 7th–15th.
+- [x] Recorded automated 90-day waiting period for some accounts flagged as originating from high-fraud areas; affected-country list is not public.
+- [x] Confirmed approved tax form required, W-8 three-year expiry, up to 30% US-source withholding absent treaty relief, and 15%–40% annual royalty levels resetting each 1 January.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/shutterstock.md.
+- Stage 3: 27/49 listings reviewed (55.1%); 22 remain pending.
+- Next Stage 3 audit: TELUS Digital AI (telus), priority 12.
