@@ -192,3 +192,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public listing and audit register. No fixed hourly earnings, survey frequency or guaranteed invitation volume added.
 - Official sources checked: https://www.ireachconversations.com/ ; https://ireachconversations.com/TermofMembership ; https://ireach.panel-insights.com/faqs.
 - Stage 1 remains at 92%; this review does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — Acumen Panel Ireland rewards and account-closure recheck
+- [x] Reopened official Rewards, Terms and Privacy pages. Terms confirm Republic of Ireland residency and age 16+; one personal account per person. Rewards page gives the main-survey examples: 100 Sharepoints = €1 AllGifts value for an estimated five-minute survey; 1,000 points (€10) minimum redemption. AllGifts vouchers can be used across the AllGifts catalogue; Acumen's Tesco page says redemption carries no Acumen fee and describes Tesco eGift cards.
+- [x] Added reward-choice nuance: the Rewards page describes Allgo Digital+/physical Mastercard and Perx prepaid Mastercard gifts for selected online focus groups, product tests and online community projects. These are project-specific, not a universal cash payout route.
+- [x] Documented reward wording conflict: Rewards page says 10 points may be given when a member does not qualify; Terms allow reduced or no points depending on survey stage/profile. Public copy avoids promising non-qualification points.
+- [x] Critical account-closure distinction: Terms allow termination after more than six months without panel activity or survey-link response, with notice and 30 days to redeem or reactivate. Privacy policy separately says a voluntary unsubscribe deletes the account within two working days and forfeits unredeemed points. Public card now tells users to redeem before voluntarily unsubscribing.
+- [x] Confirmed no minimum or maximum number of surveys per year is guaranteed; rewards can be held pending quality/fraud checks. Privacy notice describes demographic/profile and device/website data collection; explicit consent is required for sensitive-category research.
+- [x] Updated public listing and audit register. No cash wage, guaranteed volume or guaranteed hourly income claim added.
+- Official sources checked: https://www.acumenpanel.ie/Rewards ; https://www.acumenpanel.ie/Terms ; https://www.acumenpanel.ie/Privacy ; https://www.acumenpanel.ie/Rewards/Tesco-Giftcard.
+- Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
