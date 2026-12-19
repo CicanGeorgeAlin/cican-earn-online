@@ -183,3 +183,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public card and audit register to distinguish completion, study closure, reward credit and payment timing. Survey invitations remain non-guaranteed and may close when quotas fill. No unsupported frequency or monthly earning estimate added.
 - Official sources checked: https://www.redclive.ie/faq/ ; https://www.redclive.ie/panel-member-terms-conditions ; https://www.redclive.ie/privacy-policy/.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — iReach Conversations Ireland rewards recheck
+- [x] Reopened the Ireland-specific official homepage. It says residents of Ireland aged 16+ may join free; points can be redeemed for digital vouchers from €15, or PayPal/Revolut from €20. It says cash-equivalent points are normally added within a couple of days after survey/research completion. Activities include surveys, polls, online conversations, discussion forums, video groups and product testing; project rewards vary.
+- [x] Identified and documented a material source conflict: the separate legacy generic FAQ at ireach.panel-insights.com describes a US-centric survey inventory, a US$10 PayPal/gift-card threshold, and different redemption mechanics. These statements conflict with the current Ireland homepage's €15 voucher and €20 PayPal/Revolut thresholds. The Ireland public card uses the Ireland homepage and explicitly excludes the legacy FAQ from local payout claims.
+- [x] General terms on ireachconversations.com/TermofMembership say points are personal/non-transferable and redeemable for 12 months after account becomes inactive, after which unredeemed incentives may be revoked. As terms are generic and inactivity wording is not explained on the Ireland homepage, recorded as a caution rather than a precise inactivity countdown guarantee.
+- [x] Updated public listing and audit register. No fixed hourly earnings, survey frequency or guaranteed invitation volume added.
+- Official sources checked: https://www.ireachconversations.com/ ; https://ireachconversations.com/TermofMembership ; https://ireach.panel-insights.com/faqs.
+- Stage 1 remains at 92%; this review does not close the all-25-record audit gate.
