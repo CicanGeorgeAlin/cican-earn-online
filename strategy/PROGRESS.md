@@ -488,3 +488,17 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] FAQ says personal details are confidential and never passed to third parties; clarify in site that privacy policy separately describes processor/service-provider access, professional advisers and legally required disclosures. Avoid an absolute 'never shared' claim.
 - [x] Updated public RED C Live card, audit register and progress ledger. Stage 1 remains 92%; programme completion remains 14%.
 - Official sources: https://www.redclive.ie/faq/ ; https://www.redclive.ie/panel-member-terms-conditions ; https://www.redclive.ie/privacy-policy/.
+
+
+### 19 December 2026 — RED C Live Ireland panel reward, payment and privacy audit
+- [x] Terms updated 25 June 2026. Only permanent Republic of Ireland residents aged 16+ may join. RED C employees/affiliates and their family members excluded. Free registration, one personal account, accurate/current profile; identity/address proof may be requested.
+- [x] Registration does not guarantee selection. Invitations are profile-matched/random with no set frequency; quotas can close surveys.
+- [x] Typical reward €1 per five minutes only for full, accurate completion within acceptable time. Do not equate this with guaranteed hourly earnings; survey duration and quality acceptance vary.
+- [x] Points credited only after survey closes (1 day to 3 months). Points have no cash value before threshold. 50 points = €50. When threshold reached during month, payout is actioned at month-end and paid within two weeks.
+- [x] One payout route at a time: bank transfer, Revolut or digital card. FAQ gives no method-specific minimum, processing fee or comparative timing; do not invent these details.
+- [x] RED C may delete account and associated data after 12 months without use. Quality controls include speeding, inconsistent/illogical responses, straight-lining, duplicate accounts, bots/scripts and identity/IP/device verification; points may be withheld and account suspended/terminated.
+- [x] Panel use is domestic/private only, not commercial/business use. Member retains IP in response material but grants RED C a perpetual, irrevocable, worldwide, non-exclusive, royalty-free licence to use it for research and related purposes. Client reporting ordinarily anonymised/aggregated unless identifiable sharing expressly consented.
+- [x] Privacy notice updated 25 June 2026. Data includes identity/contact, financial/payment, IP/device/location, profile/points, usage, survey, communications and demographic/social data. Pseudonymous panel ID separates identity from survey data. RED C may receive identity/contact information from data brokers/public sources. AI/analytical tools may be used; identifiers removed/pseudonymised where appropriate; some providers may process data outside EEA under safeguards. Basic identity/contact/financial/transaction records retained six years after membership ends for tax purposes; GDPR access, correction, erasure, restriction/objection and portability rights documented.
+- [x] No Nigeria eligibility; this is an Ireland-only panel.
+- [x] Updated public RED C Live card, audit register and progress ledger. Stage 1 remains 92%; programme completion remains 14%.
+- Official sources: https://www.redclive.ie/faq/ ; https://www.redclive.ie/panel-member-terms-conditions ; https://www.redclive.ie/privacy-policy/.
