@@ -965,3 +965,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated Ko-fi card and audit record; added research/stage3-audit-notes/ko-fi.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 15/49 listings reviewed (30.6%); 34 remain pending.
 - Next Stage 3 audit: Clickworker (clickworker), priority 6.
+
+### 19 December 2026 — Stage 3 audits: Clickworker
+- [x] Rechecked current country registration policy: registration can be paused where worker supply is sufficient or work is scarce. User must select true residence and check the Payment details screen before working; do not register if no payment method is available.
+- [x] Verified current payout methods and minimums: PayPal €10; SEPA €10 (EU); Payoneer €/$20; non-EU direct bank €20; US ACH $10; AirTM/eWallet often €/$10. Availability is account/country-specific.
+- [x] Verified fees: PayPal 2%; SEPA €0.18; AirTM 1%; Payoneer €2.50 local-currency or €12 euro-account transfer (with higher minimum); ACH no platform fee; eWallet provider fees may apply.
+- [x] Reconciled weekly bill runs (Wednesday–Friday), task clearing 7–30 days and UHRS 39 days; EU TIN and US SSN/W-9 requirements.
+- [x] Kept 18+ requirement from the account agreement but flagged that the official agreement PDF could not be opened during this review; recheck at signup.
+- [x] Updated card, audit register, Stage 3 queue and added research/stage3-audit-notes/clickworker.md.
+- Stage 3: 16/49 listings reviewed (32.7%); 33 remain pending.
+- Next Stage 3 audit: Amazon Kindle Direct Publishing (KDP) (kdp), priority 6.
