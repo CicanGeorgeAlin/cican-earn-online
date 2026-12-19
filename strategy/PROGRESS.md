@@ -956,3 +956,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated catalogue country note, audit record and Stage 3 queue; added research/stage3-audit-notes/freecash.md.
 - Stage 3: 14/49 listings reviewed (28.6%); 35 remain pending.
 - Next Stage 3 audit: Ko-fi (kofi), priority 5.
+
+### 19 December 2026 — Stage 3 audits: Ko-fi
+- [x] Verified current fee model: Free mode 0% on one-time tips and 5% on shop/memberships/monthly tips/commissions; Standard default 5% on all payment types; Gold US$12/month for 0% Ko-fi service fee. Processor fees remain extra.
+- [x] Confirmed direct PayPal/Stripe payments, no Ko-fi-held balance, no minimum and no Ko-fi payout schedule; Stripe first payout typically 7–14 days.
+- [x] Audited all six provider markets: IE/UK/US/ZA have supported provider routes; India PayPal receive/withdraw only and Stripe invite-only; Nigeria not on PayPal's current payout list and Ko-fi does not confirm its Stripe Extended Network integration. Marked Nigeria unverified rather than claiming support.
+- [x] Verified 18+ terms, page currency limits (EUR/GBP/USD etc.; no INR/ZAR/NGN) and creator responsibility for merchant obligations, tax, delivery, refunds and disputes.
+- [x] Updated Ko-fi card and audit record; added research/stage3-audit-notes/ko-fi.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 15/49 listings reviewed (30.6%); 34 remain pending.
+- Next Stage 3 audit: Clickworker (clickworker), priority 6.
