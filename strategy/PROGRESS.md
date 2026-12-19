@@ -1194,3 +1194,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Added research/stage3-audit-notes/gotranscript.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 38/49 listings reviewed (77.6%); 11 remain pending.
 - Next Stage 3 audit: Fiverr (fiverr), priority 18.
+
+### 19 December 2026 — Stage 3 audits: Fiverr
+- [x] Verified seller earns 80% of order value (20% Fiverr commission); standard clearance 14 days after completion, Top Rated 7 days, hourly reports 7 days.
+- [x] Confirmed payout minimums and fees: PayPal $1 / Fiverr fee $0 / up to 24h; Payoneer Account $10 / $3 / up to 2 business days; Bank Transfer via Payoneer $20, but official general withdrawal page lists $1 while detailed Payoneer setup page lists $3 local-currency / $1 USD wire. Live Earnings page is authoritative.
+- [x] Verified age 18+ own account; 13–17 only through parent/guardian-owned and managed account; under13 prohibited.
+- [x] Confirmed desktop-only freelancer activation and Gig creation, KYC/phone/email checks, EU DAC7 where applicable, and possible one-time ID verification fee in official Fiverr flow.
+- [x] Rechecked payout security holds (24h method change, 48h phone change, 24h first withdrawal) and $5,000 transaction limit.
+- [x] Updated six-market provider caveats, including Nigeria PayPal partner uncertainty; updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/fiverr.md.
+- Stage 3: 39/49 listings reviewed (79.6%); 10 remain pending.
+- Next Stage 3 audit: Upwork (upwork), priority 19.
