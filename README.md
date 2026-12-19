@@ -14,7 +14,7 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
 - Public evidence methodology and privacy notice.
 - 40 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
-- Latest verified additions (19 Dec 2026): User Interviews and Userlytics, with country-specific payout and eligibility caveats documented in `research/discovery-notes/`.
+- Latest verified additions (19 Dec 2026): User Interviews, Userlytics, Gumroad, Ko-fi, KDP, IngramSpark, Patreon, Etsy, Adobe Stock, Shutterstock, TestingTime, dscout, Test IO, Userfeel and PlaybookUX. Country-specific payout and eligibility caveats are documented in `research/discovery-notes/`.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
 - Pre-application reminders and scam-prevention guidance.
