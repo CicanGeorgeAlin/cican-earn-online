@@ -1042,3 +1042,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/etsy.md.
 - Stage 3: 23/49 listings reviewed (46.9%); 26 remain pending.
 - Next Stage 3 audit: OneForma (oneforma), priority 10.
+
+### 19 December 2026 — Stage 3 audits: OneForma
+- [x] Rechecked global payout options: Payoneer, PayPal and Tipalti depending on country/account; connected status required before production work.
+- [x] Verified $10 typical minimum, PayPal US$300 annual cap, Payoneer/Tipalti no platform cap, Tipalti $10 minimum.
+- [x] Recorded official payment-cycle inconsistency: general Help Center says weekly/biweekly by project and 2–3 business days after cycle; Tipalti guide says monthly; Terms say payment info submitted by 25th paid around 10th following month. Project SOW/Earnings page is authoritative.
+- [x] Rechecked live project snapshot: 30 projects, Ireland filter one project requiring Apple ID/iOS; no Nigeria listing at that snapshot, not treated as a permanent ban. Device compatibility explicitly recorded.
+- [x] Verified 18+, identity and timed certifications, NDA/PII consent, Persona identity processing and contractor tax obligations.
+- [x] Updated audit register and Stage 3 queue; added research/stage3-audit-notes/oneforma.md.
+- Stage 3: 24/49 listings reviewed (49.0%); 25 remain pending.
+- Next Stage 3 audit: Adobe Stock Contributor (adobestock), priority 10.
