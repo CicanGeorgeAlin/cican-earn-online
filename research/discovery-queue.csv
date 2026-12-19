@@ -13,7 +13,7 @@
 "RE-002","Research","Respondent participant studies","Country eligibility screening and incentive delivery","high","existing-public-listing-scope-check"
 "RE-003","Research","Userlytics participant testing","Actual contributor country eligibility and payment details","high","verified-published"
 "RE-004","Research","TestingTime participant studies","Country coverage and current recruitment availability","medium","verified-published-with-country-caveat"
-"RE-005","Research","dscout participant missions","Country eligibility mission supply and payout conditions","medium","discovery-lead"
+"RE-005","Research","dscout participant missions","Country eligibility mission supply and payout conditions","medium","verified-published-with-country-caveat"
 "TE-001","Testing","UserTesting contributor programmes","Separate product experiences country lists age and payment","high","existing-public-listing-scope-check"
 "TE-002","Testing","uTest projects","Country-specific project availability payment and tester requirements","high","existing-public-listing-scope-check"
 "TE-003","Testing","PlaytestCloud tester panel","Country age device and payout requirements","medium","existing-public-listing-scope-check"
