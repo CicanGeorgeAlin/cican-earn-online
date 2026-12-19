@@ -4,11 +4,11 @@ Last updated: 2026-12-19
 
 ## Programme progress
 
-**Programme completion: 15%.**  
+**Programme completion: 21%.**  
 **Active stage: Stage 2 — Global opportunity discovery.**  
-**Active stage completion: 0%.**
+**Active stage completion: 40%.**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the 40-lead queue; only evidence-passing leads become public records.
 
 ## Weighted roadmap
 
@@ -16,7 +16,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
-| 2. Global opportunity discovery | 15% | In progress | 0% |
+| 2. Global opportunity discovery | 15% | In progress | 40% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
@@ -39,8 +39,8 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 
 ## Stage 1 — Audit current catalogue
 
-- [x] Confirmed the live codebase contains 25 public opportunity records.
-- [x] Created `research/catalogue-audit.csv` with an audit row for every public record.
+- [x] Confirmed the Stage 1 baseline contained 25 public opportunity records; all 25 received documented audit outcomes before Stage 2 expansion.
+- [x] Created `research/catalogue-audit.csv` with an audit row for every baseline public record; Stage 2 additions also receive an audit row before publication.
 - [x] Completed an initial official-source pass for Prolific, UserTesting, Triaba, Prime Opinion, Freecash, Clickworker, ySense, AttaPoll, Microworkers, OneForma, Outlier, TELUS Digital AI, Respondent, PlaytestCloud, uTest, Rev, GoTranscript, Fiverr, Upwork, RED C Live, iReach Conversations and Irish Opinions.
 - [x] Recorded material age-label discrepancies for Freecash and AttaPoll.
 - [x] Recorded UserTesting's experience-specific country coverage and explicit Nigeria exclusion.
@@ -110,16 +110,16 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 - [x] Reviewed 64 official-source references for resolution and replaced/documented stale or inaccessible URLs where identified. Source freshness and ongoing changes remain subject to periodic recheck.
 - [x] Confirmed schema-backed record validation is deferred to Stage 4: current public records remain legacy JavaScript objects and do not yet contain all required structured fields.
 
-The audit CSV is an evolving evidence register, not a declaration that every possible claim for all 25 listings is fully verified. The Stage 1 gate is narrower: every public listing must have a documented audit outcome. That gate is now passed; unresolved claim-level questions remain visible in each row's next-action notes and must not be presented as confirmed facts.
+The audit CSV is an evolving evidence register, not a declaration that every possible claim for all 26 listings is fully verified. The Stage 1 gate is narrower: every public listing must have a documented audit outcome. That gate is now passed; unresolved claim-level questions remain visible in each row's next-action notes and must not be presented as confirmed facts.
 
 
 ### Schema compatibility note
 
-A structural check of all 25 legacy in-page opportunity objects confirms that none yet contains every required field in `schemas/opportunity.schema.json` (for example `model`, `categories`, `country_evidence`, `age_minimum`, `last_verified` and structured `sources`). This is expected before Stage 4; do not claim these legacy objects pass schema validation. Stage 1 is focused on documenting and reconciling every existing public listing. Stage 4 will migrate the catalogue to schema-backed records and run full validation.
+A structural check of the 25 baseline legacy in-page opportunity objects confirmed that none contained every required field in `schemas/opportunity.schema.json` (for example `model`, `categories`, `country_evidence`, `age_minimum`, `last_verified` and structured `sources`). This is expected before Stage 4; do not claim these legacy objects pass schema validation. Stage 1 documented and reconciled the 25-record baseline. The first Stage 2 addition, User Interviews, has a separate official-source audit row. Stage 4 will migrate the catalogue to schema-backed records and run full validation.
 
 ## Current stage and next action
 
-**Stage 2 — Global opportunity discovery.** Re-triage the 40 discovery leads against the evidence standard, remove duplicates or unsuitable leads, and prioritise by earning model, country coverage, age, payment accessibility, entry cost and evidence quality. Keep every lead unpublished until it independently passes the official-source publication gate. Latest verified correction: Superprof Ireland's Student Pass is now €49/month (student-side), not the outdated €39 figure; the public card and audit register were corrected. The source-link tracker now records 64 official source references opened or replaced on 18 Dec 2026; the inaccessible Clickworker legacy help URL was replaced by the current official 'How much will I be paid?' article; RWS vacancy and application URLs were confirmed through current official RWS search results; Prime Opinion's country-availability source was added and confirms both Ireland and Nigeria; Respondent's current participant marketing page was added to document a conflict with its specific payment-help terms. This confirms page resolution only, not the freshness or truth of every claim. The Triaba audit source was corrected from French-Canadian terms to Ireland terms. Prime Opinion's audit evidence was reconciled to remove contradictory legacy wording: its official help article dated 4 Nov 2026 confirms a US$5 first-claim minimum; later reward minima vary. Rev's official Services Agreement age rule was added; GoTranscript and the TELUS Ireland vacancy do not state a numerical age in the reviewed recruitment content, so the public catalogue does not invent one. Upwork's official Direct to Wallet country list confirms Nigeria is an eligible market, but the method may not appear on every account due to profile, rollout and wallet-provider conditions; this caveat is now explicit in the audit and public listing. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; assess source content freshness and changes, now that all 64 references have a resolvable official source or documented replacement; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 passed on 19 December 2026 because all 25 public listings have documented audit outcomes. This does not mean every claim is fully verified; unknowns, conflicts and conditional availability remain explicitly disclosed. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
+**Stage 2 — Global opportunity discovery.** The 40-lead queue now has 16 documented dispositions: 12 overlaps with existing public listings, three holds (DataAnnotation, Remotasks and Appen Experts), and one verified new publication (User Interviews). This is 16/40, or 40% of queue triage. The public catalogue now contains 26 unique records and the audit register has 26 matching rows. The new User Interviews listing explicitly distinguishes Ireland recruitment eligibility from its narrower UI-distributed incentive-country list; Nigeria remains excluded. Appen Experts remains unpublished until country/project access is verified. Next lead: RE-003 Userlytics. All future leads remain unpublished until they independently pass the official-source publication gate. Latest verified correction: Superprof Ireland's Student Pass is now €49/month (student-side), not the outdated €39 figure; the public card and audit register were corrected. The source-link tracker now records 64 official source references opened or replaced on 18 Dec 2026; the inaccessible Clickworker legacy help URL was replaced by the current official 'How much will I be paid?' article; RWS vacancy and application URLs were confirmed through current official RWS search results; Prime Opinion's country-availability source was added and confirms both Ireland and Nigeria; Respondent's current participant marketing page was added to document a conflict with its specific payment-help terms. This confirms page resolution only, not the freshness or truth of every claim. The Triaba audit source was corrected from French-Canadian terms to Ireland terms. Prime Opinion's audit evidence was reconciled to remove contradictory legacy wording: its official help article dated 4 Nov 2026 confirms a US$5 first-claim minimum; later reward minima vary. Rev's official Services Agreement age rule was added; GoTranscript and the TELUS Ireland vacancy do not state a numerical age in the reviewed recruitment content, so the public catalogue does not invent one. Upwork's official Direct to Wallet country list confirms Nigeria is an eligible market, but the method may not appear on every account due to profile, rollout and wallet-provider conditions; this caveat is now explicit in the audit and public listing. Next focus: close remaining material claims for providers still partially audited, especially payment fees, country eligibility, payout thresholds, pay units and recruitment status; assess source content freshness and changes, now that all 64 references have a resolvable official source or documented replacement; review all 25 public listings for unsupported claims and decide whether any need narrowing or archival. Stage 1 passed on 19 December 2026 because all 25 public listings have documented audit outcomes. This does not mean every claim is fully verified; unknowns, conflicts and conditional availability remain explicitly disclosed. Full schema validation remains Stage 4 after the legacy catalogue migration. Do not publish speculative country or payout claims. Preserve the current visual identity while correcting data.
 
 
 ### 19 December 2026 — RWS Ireland vacancy recheck
@@ -590,3 +590,15 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated `research/discovery-queue.csv` and created `research/discovery-notes/appen-experts.md`.
 - Stage 2 remains at 0% against its publication gate: triage and research are progress, but no new lead has yet passed all requirements for a new public record.
 - Official sources: https://appenexperts.com/terms-of-service/ ; https://appenexperts.com/faq/payments/general-payments-faq/ ; https://appenexperts.com/faq/payments/flexible-payout-options-with-dots/ ; https://usedots.com/platform/coverage-map/ ; https://appenexperts.com/faq/trust-and-safety/online-safety/how-do-i-know-if-something-is-a-scam/ ; https://appenexperts.com/software-engineers/.
+
+
+### 19 December 2026 — User Interviews verified and published (Stage 2)
+- [x] Confirmed Ireland is explicitly included in User Interviews' current 34-country participant list; Nigeria is not listed.
+- [x] Verified participant age rule: 18+, or 16–17 with parent/guardian consent; account activation requires a mobile phone number.
+- [x] Verified incentive distinction: User Interviews-distributed Recruit incentives are Tremendous digital gift cards and the published eight-country list does not include Ireland; researcher-paid incentives vary and the exact method is shown before applying.
+- [x] Verified most incentives arrive within 1–2 days, researchers have up to 10 business days, and UserTesting/UserZoom studies routed through the platform have a 14-day payment process.
+- [x] Recorded conflicting official study-frequency guidance and avoided publishing an expected study count or guaranteed earnings.
+- [x] Added the public `userinterviews` record, matching audit row, queue status and full source note.
+- [x] Updated README and checked that the public catalogue has 26 unique IDs and 26 matching audit rows.
+- Stage 2 triage is now 16/40 leads (40%): 12 existing-listing overlaps, three holds and one verified publication. Weighted programme progress is 21% (Stage 0 100%, Stage 1 100%, Stage 2 40%).
+- Official sources: https://support.userinterviews.com/hc/en-us/articles/51535822654099-Countries-where-you-can-participate-in-studies ; https://www.userinterviews.com/legal/participant-terms-and-conditions ; https://support.userinterviews.com/hc/en-us/articles/51535829031571-Create-a-participant-account ; https://support.userinterviews.com/hc/en-us/articles/51535828055699-Learn-how-and-when-you-ll-receive-your-incentive-payment ; https://support.userinterviews.com/hc/en-us/articles/51531751498003-What-policies-should-I-be-aware-of-as-a-participant ; https://support.userinterviews.com/hc/en-us/articles/52432244889235-FAQ-UserTesting-studies.
