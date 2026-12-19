@@ -21,7 +21,7 @@
 "TE-005","Testing","Userfeel tester panel","Country/language eligibility and payment terms","medium","verified-published-with-country-payout-check"
 "LA-001","Language","Rev freelancer work","Current worker recruitment country and language eligibility","medium","existing-public-listing-scope-check"
 "LA-002","Language","GoTranscript freelancer work","Country age test payment and task availability","medium","existing-public-listing-scope-check"
-"LA-003","Language","TranscribeMe freelancer work","Current hiring status tests payout and country restrictions","medium","discovery-lead"
+"LA-003","Language","TranscribeMe freelancer work","Current hiring status tests payout and country restrictions","medium","verified-published-with-country-payment-caveat"
 "LA-004","Language","SpeechOcean language projects","Official contributor recruitment and payment evidence","medium","discovery-lead"
 "FR-001","Freelance","Contra independent work marketplace","Country payment access fees and marketplace model","medium","discovery-lead"
 "FR-002","Freelance","Freelancer.com marketplace","Country payout methods fees and competition caveats","medium","discovery-lead"
