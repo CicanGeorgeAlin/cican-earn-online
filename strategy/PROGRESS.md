@@ -869,3 +869,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources: https://preply.com/en/teach ; https://help.preply.com/en/articles/4175138-register-to-teach-on-preply ; https://help.preply.com/en/articles/4171383-preply-commission-model ; https://help.preply.com/en/articles/15083120-how-to-withdraw-your-earnings ; https://help.preply.com/en/articles/4171348-when-and-how-you-get-paid-for-lessons ; https://help.preply.com/en/articles/6246414-how-to-pay-taxes-if-you-re-a-tutor-on-preply ; https://termsofuse.preply.com/terms_of_use/en_TermsOfService.pdf.
 - Current Stage 2 dispositions: 40/43 (93.0%). Public catalogue and audit register each contain 47 unique opportunity records. Weighted programme completion: 29.2%.
 - Next unprocessed queue lead: italki teacher marketplace.
+
+### 19 December 2026 — italki research hold (ED-002)
+- [x] Confirmed italki is a teacher marketplace through a Payoneer company spotlight dated 27 Aug 2026.
+- [x] Reviewed current discovery material indicating upcoming Terms and Teacher/Payment Policy changes around 20–21 Dec 2026, including a reported platform service fee and revised payment-processing structure.
+- [x] Attempted to retrieve the official Teacher Policy, Payment Policy and teacher application pages; these endpoints were inaccessible in this review.
+- [x] Determined older teacher handbooks and third-party summaries are not sufficient to publish current commissions, payout fees or country availability while the new terms are about to take effect.
+- [x] Decision: hold ED-002, do not add a public card. Created research note at research/discovery-notes/italki-hold.md and updated the discovery queue.
+- Sources reviewed: https://www.payoneer.com/resources/business/company-spotlight-italki/ ; https://www.italki.com/instructorterms ; https://www.italki.com/paymentterms ; https://www.italki.com/en/teach ; https://premiertefl.com/blogs/posts/teaching-on-italki ; https://www.tostracker.app/document/italki-2.
+- Current Stage 2 dispositions: 41/43 (95.3%). Public catalogue and audit register remain at 47 unique opportunity records. Weighted programme completion: 29.6%.
+- Next unprocessed queue lead: Printful creator and seller model.
