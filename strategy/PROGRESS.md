@@ -554,3 +554,15 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Recorded unresolved official conflicts: Generalist degree requirement (FAQ vs role page), weekly payout label vs FAQ's within-days-after-request language, and no clearly published universal minimum age or cash-out threshold.
 - [x] Kept AI-003 on hold; did not publish an unverified general opportunity or treat advertised rates as expected earnings. Evidence note: `research/discovery-notes/dataannotation.md`.
 - Official sources: https://www.dataannotation.tech/faqs ; https://www.dataannotation.tech/trust-safety ; https://www.dataannotation.tech/job-board/generalist ; https://www.dataannotation.tech/job-board/validation-engineer.
+
+
+### 19 December 2026 — Stage 2 lead triage: Remotasks
+- [x] Checked current official sign-up, migration, homepage, Africa landing page, terms, working-location policy, privacy policy and a role-specific Ireland project page.
+- [x] Confirmed current sign-up gate served to this review says new contributors are not being accepted from that location and points to Outlier.
+- [x] Confirmed Remotasks' own migration page says generative-AI work is transitioning to Outlier and existing accounts, task data, assignments and pending-pay data are to be transferred/merged.
+- [x] Distinguished remaining Remotasks image/video/3D sensor-data annotation from Outlier's generative-AI expert platform; avoid duplicate opportunity counting.
+- [x] Recorded official task-paid model, task-dependent amounts, marketing claims of weekly PayPal/AirTM, Africa FAQ's Thursday PayPal detail, no stated minimum hours, free joining and possible third-party payment fees. No universal rate, threshold or country-specific payout guarantee found.
+- [x] Recorded 18+ privacy baseline and potentially biometric identity verification, government ID/selfie/video/face measurements, with verification data retained up to two years after last interaction.
+- [x] Ireland has a specific specialist fitness project page listing the country, but that does not establish general signup availability. Nigeria is not currently confirmed; the old 2022 country list is not treated as current evidence.
+- [x] Moved AI-004 to `hold-new-signups-redirected-outlier`; no duplicate public card created. Full evidence note: `research/discovery-notes/remotasks.md`.
+- Official sources: https://www.remotasks.com/en/signup ; https://www.remotasks.com/en/migration ; https://www.remotasks.com/en/home/africa ; https://www.remotasks.com/en/legal/privacy-policy.
