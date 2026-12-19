@@ -148,3 +148,11 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] The reviewed recruitment page does not state a numerical applicant age. The 19+ years company-history claim is not treated as an age requirement.
 - Official sources checked: https://gotranscript.com/transcription-jobs and https://gotranscript.com/transcription-guidelines.
 - Public listing remains conservative: waitlist status, weekly payment for approved work, regional payout check and audio-minute caveat. Stage 1 remains at 92%; this recheck does not close the all-listings audit gate.
+
+
+### 19 December 2026 — Fiverr payout and clearance recheck
+- [x] Reopened Fiverr's official Earnings page, payout Help Center, Payoneer setup instructions and October 2026 Payment Terms. Confirmed sellers receive 80% of completed order value and standard orders normally clear after 14 days; eligible seller programmes may have shorter periods.
+- [x] Corrected bank-transfer fee detail: Payoneer instructions list US$3 for local-currency bank transfer and US$1 for USD wire, both with a US$20 minimum. Payoneer account withdrawal has a US$10 minimum and US$3 fee; PayPal has a US$1 minimum and no Fiverr withdrawal fee. PayPal/Payoneer provider or currency-conversion charges may still apply. The generic payout page and detailed Payoneer instructions differ in how the bank fee is summarised, so the public listing now distinguishes transfer types rather than quoting one universal fee.
+- [x] Updated the public Fiverr card and audit register. Revenue Card remains explicitly excluded for new users; country availability remains an account-level check. No claim is made that sales or client orders are guaranteed.
+- Official sources checked: https://help.fiverr.com/hc/en-us/articles/360010530058-Withdrawing-your-earnings-managing-payout-methods ; https://help.fiverr.com/hc/en-us/articles/14257019400465-Setting-up-Payoneer-as-a-payout-method ; https://help.fiverr.com/hc/en-us/articles/9234443621137-Your-earnings-page ; https://www.fiverr.com/legal-portal/legal-terms/payment-terms-of-service.
+- Stage 1 remains at 92%; this closes a payout-detail correction for one provider but not the all-25-listings audit gate.
