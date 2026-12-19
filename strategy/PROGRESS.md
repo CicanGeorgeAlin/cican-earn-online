@@ -843,3 +843,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources: https://www.freelancer.com/feesandcharges ; https://www.freelancer.com/support/payments/how-to-withdraw-funds ; https://www.freelancer.com/support/freelancer/payments/withdrawal-methods ; https://www.freelancer.com/faq/view.php ; https://www.freelancer.com/about/terms ; https://www.freelancer.com/support/payments/how-do-i-get-paid ; https://www.freelancer.com/support/General/communicating-or-paying-outside-freelancer-com.
 - Current Stage 2 dispositions: 38/43 (88.4%). Public catalogue and audit register each contain 45 unique opportunity records. Weighted programme completion: 28.4%.
 - Next unprocessed queue lead: FR-003 — PeoplePerHour marketplace.
+
+### 19 December 2026 — PeoplePerHour discovery (FR-003)
+- [x] Confirmed PeoplePerHour is a freelance marketplace, not employment; new freelancers must apply and choose a paid access subscription before selling.
+- [x] Verified current Manual (last updated 18 Dec 2026) and Terms (last modified 14 Dec 2026): PPH Basic and TopAccess are 12-month paid subscriptions; fees are shown at sign-up and are non-refundable except where required by law. A subscription does not guarantee application approval or work.
+- [x] Reconciled service fee tiers per buyer's lifetime billing: 20% below £250 / US$350 / €300; 7.5% up to £5,000 / US$7,000 / €6,000; 3.5% above. Proposal-credit allowances are subscription-based; extra credits can be purchased.
+- [x] Verified local bank payout markets: Ireland (EUR SEPA), UK (GBP), US (USD ACH), India (INR) and South Africa (ZAR). Nigeria is not listed in the local-currency bank table and is explicitly designated slow-to-pay for international bank transfers.
+- [x] Recorded published withdrawal fees, including UK bank and US ACH free; SEPA/local-currency fees; India and international bank fees; PayPal 1.9%; Payoneer £2 / US$3 / €2.50.
+- [x] Verified clearing periods of 14, 7 or 3 calendar days based on recent paid invoices, plus up to 2 working days processing. International transfers to slow-to-pay countries can take a week to a month.
+- [x] Checked current public Terms and Manual: no numerical minimum freelancer age was stated in the reviewed materials, so the public card does not invent an age rule.
+- [x] Added public card, detailed source note, catalogue audit row and queue disposition, with paid-access and country-payout caveats.
+- Sources: https://www.peopleperhour.com/static/manual ; https://www.peopleperhour.com/terms.php ; https://support.peopleperhour.com/hc/en-us/articles/205218447-Withdrawing-Money ; https://support.peopleperhour.com/hc/en-us/articles/205218337-Freelancer-commission-fees ; https://support.peopleperhour.com/hc/en-us/articles/17826151118097-What-is-Escrow-and-how-is-it-used ; https://support.peopleperhour.com/hc/en-us/articles/205218217-Money-Protection-Guarantee.
+- Current Stage 2 dispositions: 39/43 (90.7%). Public catalogue and audit register each contain 46 unique opportunity records. Weighted programme completion: 28.8%.
+- Next unprocessed queue lead: check queue for next discovery lead.
