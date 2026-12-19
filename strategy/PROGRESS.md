@@ -946,3 +946,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated catalogue card and audit register; added research/stage3-audit-notes/gumroad.md and marked the Stage 3 row reviewed.
 - Stage 3: 13/49 listings reviewed (26.5%); 36 remain pending.
 - Next Stage 3 audit: Freecash (freecash), priority 5.
+
+### 19 December 2026 — Stage 3 audits: Freecash
+- [x] Verified current Terms: platform use is 16+ subject to legal capacity; surveys are restricted to 18+; one account per person and household.
+- [x] Verified official PayPal cashout country list includes all six focus markets: Ireland, Nigeria, UK, US, South Africa and India. Ireland is also on the SEPA bank-transfer list; no other focus-market bank route is promised without account-level confirmation.
+- [x] Verified first withdrawal generally requires US$25 but can vary by region, plus email and ID/selfie verification. Subsequent PayPal withdrawals generally start at US$5.
+- [x] Verified 5% withdrawal fee on PayPal/Venmo/Visa/bank methods, plus US$1 fixed fee on PayPal $5/$10/$20 cashouts; gift cards have no fee. Most PayPal cashouts use Tremendous claim links.
+- [x] Recorded sensitive-category survey consent requirements and external survey-provider data-controller caveat.
+- [x] Updated catalogue country note, audit record and Stage 3 queue; added research/stage3-audit-notes/freecash.md.
+- Stage 3: 14/49 listings reviewed (28.6%); 35 remain pending.
+- Next Stage 3 audit: Ko-fi (kofi), priority 5.
