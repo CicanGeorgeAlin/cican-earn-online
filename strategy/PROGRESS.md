@@ -249,3 +249,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public card and audit register with separate country options, fee/threshold conflicts, 2021 terms date, no-guarantee caveat and points-loss risks.
 - Official sources checked: https://www.triaba.com/ie/Payment ; https://www.triaba.com/ie/FAQ ; https://www.triaba.com/ie/Terms-and-Conditions ; https://www.triaba.com/ng/Payment ; https://www.triaba.com/ng/FAQ ; https://www.triaba.com/ng/Terms-and-Conditions.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — Prime Opinion Ireland and Nigeria rewards recheck
+- [x] Reopened official country pages, minimum cashout article, age rule, rewards catalogue, screen-out guidance and offer verification guidance. Ireland and Nigeria are listed as supported markets; membership is 18+.
+- [x] Confirmed 1,000 points = US$1 and first claim requires 5,000 points (US$5 equivalent); after the first claim each reward has its own minimum. Country determines local currency. Ireland page advertises cashout from €4 and lists PayPal, PayPal International, Revolut, gift cards, prepaid Visa and donations. Nigeria page advertises cashout from US$5 and currently displays a smaller catalogue. Because local EUR presentation and global US$5-equivalent wording differ, logged-in Rewards screen is authoritative for exact local threshold and account-specific options.
+- [x] Prime Opinion says withdrawals are instant, but arrival depends on payout method; some require email confirmation or fraud review. Partner verification for games/offers may take up to seven business days before points are credited.
+- [x] Screen-outs may receive partial points, but amount varies and some receive no reward. Surveys, games and offers share one points balance; availability depends on profile, device and country.
+- [x] Local landing pages advertise up to €5 per survey in Ireland and US$5 in Nigeria, plus recent activity/average user earning claims. Treated as marketing snapshots, not typical earnings, guaranteed daily income or guaranteed survey availability.
+- [x] Updated public card and audit register with local reward catalogues, points conversion, first-claim rule, local-currency caution, partner delays and non-guaranteed availability.
+- Official sources checked: https://www.primeopinion.com/en-ie/ ; https://www.primeopinion.com/en-ng/ ; https://www.primeopinion.com/blog/help/minimum-cash-out/ ; https://www.primeopinion.com/blog/help/minimum-age/ ; https://www.primeopinion.com/rewards/ ; https://www.primeopinion.com/blog/help/survey-screenout-payouts/ ; https://www.primeopinion.com/earn/offers/.
+- Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
