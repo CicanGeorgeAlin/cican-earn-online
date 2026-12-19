@@ -4,9 +4,9 @@ Last updated: 2026-12-19
 
 ## Programme progress
 
-**Programme completion: 27.3%.**  
+**Programme completion: 27.6%.**  
 **Active stage: Stage 2 — Global opportunity discovery.**  
-**Active stage completion: 81.4%.**
+**Active stage completion: 83.7%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the current 43-lead queue (40 initial leads plus three verified discoveries added during research); only evidence-passing leads become public records.
 
@@ -16,7 +16,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
-| 2. Global opportunity discovery | 15% | In progress | 81.4% |
+| 2. Global opportunity discovery | 15% | In progress | 83.7% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
@@ -807,3 +807,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Official sources: https://www.transcribeme.com/freelancers/ ; https://www.transcribeme.com/terms-of-service-crowd/ ; https://developer.paypal.com/payouts/supported-features/ ; https://securepayments.paypal.com/in/cshelp/article/can-i-use-paypal-to-receive-payments-from-indian-customers-help1049 ; https://www.paypal.com/za/cshelp/article/what-is-the-third-party-partner-service--help1010.
 - Current Stage 2 dispositions: 35/43 (81.4%). The public catalogue and audit register each contain 43 unique opportunity records. Weighted programme completion: 27.3%.
 - Next unprocessed queue lead: LA-004 — SpeechOcean.
+
+
+### 19 December 2026 — SpeechOcean research (LA-004)
+- [x] Confirmed SpeechOcean is a genuine speech-data and language-services provider, with company materials describing speech collection, transcription, annotation, validation and multilingual datasets.
+- [x] Checked current public recruitment evidence. No generally accessible official contributor application route, current open projects, six-country eligibility policy or current payment terms could be verified.
+- [x] Reviewed a historical Freelancer.com voice-recording listing: it is marked completed, was posted about five years ago, advertised US$50 for a two-hour session, and had narrow US-born / specified-region eligibility. It is not evidence of current pay or broad global eligibility.
+- [x] Decision: hold LA-004; do not publish a public opportunity card until a current official project/application route and country/payment terms can be verified.
+- [x] Added research note at `research/discovery-notes/speechocean.md`; queue disposition updated. Public catalogue and audit remain at 43 records because this lead did not pass the publication gate.
+- Sources: https://speechocean.wordpress.com/about-us/ ; https://en.speechocean.com/ ; https://www.freelancer.ie/projects/english-us/paid-remote-hour-voice-recording ; https://services.isca-speech.org/iscapad/iscapad.php?back=p%2C323&id=31831&module=article ; https://www.isca-archive.org/interspeech_2021/zhang21x_interspeech.pdf.
+- Current Stage 2 dispositions: 36/43 (83.7%). Public catalogue and audit register remain 43 unique opportunity records. Weighted programme completion: 27.6%.
+- Next unprocessed queue lead: FR-001 — Contra independent work marketplace.
