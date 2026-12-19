@@ -1062,3 +1062,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/adobe-stock.md.
 - Stage 3: 25/49 listings reviewed (51.0%); 24 remain pending.
 - Next Stage 3 audit: Outlier (outlier), priority 11.
+
+### 19 December 2026 — Stage 3 audits: Outlier
+- [x] Verified the permitted-work list effective 15 Jul 2026 includes Ireland, UK, US, India and South Africa; Nigeria is absent. Project-specific location restrictions can be stricter.
+- [x] Confirmed 18+ or local age of majority, accurate residence, one account, local ID/mobile, resume, LinkedIn and project skill screening.
+- [x] Verified weekly Tuesday payments for work completed previous Tuesday–Monday UTC via PayPal, AirTM or ACH; project-specific hourly/per-task rates shown before work; no universal payout minimum confirmed.
+- [x] Recorded contractor status, own equipment/internet/tax responsibility, payment investigations/possible forfeiture and no guaranteed task supply.
+- [x] Confirmed Persona identity verification may collect ID, selfies and video/audio that may be biometric/sensitive, with retention up to two years after last interaction.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/outlier.md.
+- Stage 3: 26/49 listings reviewed (53.1%); 23 remain pending.
+- Next Stage 3 audit: Shutterstock Contributor (shutterstock), priority 11.
