@@ -985,3 +985,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated catalogue country coverage and audit record; added research/stage3-audit-notes/kdp.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 17/49 listings reviewed (34.7%); 32 remain pending.
 - Next Stage 3 audit: ySense (ysense), priority 7.
+
+### 19 December 2026 — Stage 3 audits: ySense
+- [x] Verified age rules: 13+ in the US, 16+ elsewhere, with local variation; under-18 users require parent/guardian approval under Terms.
+- [x] Confirmed ySense does not publish a definitive current country list or six-market payout matrix; account registration and Cashout menu remain authoritative.
+- [x] Verified USD balances, account-specific minimums (no universal amount published), PayPal/Payoneer/Skrill and region-dependent reward choices.
+- [x] Confirmed up to two cashouts per day; standard processing up to 10 business days, new/first cashouts up to 15; Payoneer first-link process up to 3 working days; US/Canada postal verification for electronic cashouts.
+- [x] Updated card with the two-cashouts-per-day and North America verification requirements; added research/stage3-audit-notes/ysense.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 18/49 listings reviewed (36.7%); 31 remain pending.
+- Next Stage 3 audit: IngramSpark (ingramspark), priority 7.
