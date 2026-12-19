@@ -13,8 +13,8 @@ Website: https://cicangeorgealin.github.io/cican-earn-online/
 - Country eligibility is separated into published-supported countries, broad marketplace coverage, worldwide panel sign-up, and listings that still require a live eligibility check.
 - Country guides: Ireland and Nigeria, plus a country-guide hub.
 - Public evidence methodology and privacy notice.
-- 44 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
-- Latest verified additions (19 Dec 2026): YouTube Partner Programme (including the announced 1 February 2027 ad-entry threshold change), TikTok creator monetisation (country- and feature-dependent), TranscribeMe (held pending a verifiable current contributor route), Contra (freelance marketplace; country payout checks and Free-plan fees), User Interviews, Userlytics, Gumroad, Ko-fi, KDP, IngramSpark, Patreon, Etsy, Adobe Stock, Shutterstock, TestingTime, dscout, Test IO, Userfeel and PlaybookUX. Country-specific payout and eligibility caveats are documented in `research/discovery-notes/`.
+- 45 opportunity listings, including Ireland-specific research panels and a specific RWS TrainAI vacancy.
+- Latest verified additions (19 Dec 2026): YouTube Partner Programme (including the announced 1 February 2027 ad-entry threshold change), TikTok creator monetisation (country- and feature-dependent), TranscribeMe (held pending a verifiable current contributor route), Contra (freelance marketplace; country payout checks and Free-plan fees), Freelancer.com (10% project fees, country-dependent withdrawals and milestone protections), User Interviews, Userlytics, Gumroad, Ko-fi, KDP, IngramSpark, Patreon, Etsy, Adobe Stock, Shutterstock, TestingTime, dscout, Test IO, Userfeel and PlaybookUX. Country-specific payout and eligibility caveats are documented in `research/discovery-notes/`.
 - Category, payment-method, experience and mobile-friendly filters.
 - Official source links, eligibility notes, age guidance, recruitment context and payout details where confirmed.
 - Pre-application reminders and scam-prevention guidance.
