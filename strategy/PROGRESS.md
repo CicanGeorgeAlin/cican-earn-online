@@ -1102,3 +1102,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card and audit register; added research/stage3-audit-notes/testingtime.md and marked the Stage 3 row reviewed.
 - Stage 3: 29/49 listings reviewed (59.2%); 20 remain pending.
 - Next Stage 3 audit: dscout (dscout), priority 13.
+
+### 19 December 2026 — Stage 3 audits: dscout
+- [x] Corrected age rules: 13+ in the US, 16+ in Europe, with parent/guardian permission for anyone under 18.
+- [x] Verified Dscout-managed rewards are USD via PayPal only; no alternative payout method and no Dscout minimum threshold.
+- [x] Confirmed standard missions are paid within 10 business days after mission close and approval; Express missions pay after 8 days, but are only available in the US and UK and must be completed within two hours.
+- [x] Clarified PayPal's $1 bank-withdrawal minimum is PayPal's rule, not Dscout's payout threshold; PayPal card-withdrawal fees are separate.
+- [x] Kept Ireland signup as live-check, Nigeria PayPal partner compatibility unverified, and applications/screeners unpaid.
+- [x] Updated card and audit register; added research/stage3-audit-notes/dscout.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 30/49 listings reviewed (61.2%); 19 remain pending.
+- Next Stage 3 audit: Respondent (respondent), priority 13.
