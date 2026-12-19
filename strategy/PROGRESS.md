@@ -134,3 +134,9 @@ After each user message saying **continue**, inspect the repository and latest w
 4. Tests and deployment state.
 
 Do not count unverified leads as published opportunities, and do not describe queued deployments as successful.
+
+### 19 December 2026 — TELUS Ireland vacancy status recheck
+- [x] Rechecked the official TELUS Digital vacancy and the current Ireland-filtered AI Community careers results. The Ireland filter still returns one AI Community role: Media Search Analyst - English (Ireland), ReqEG-775, part-time and remote. The vacancy remains accessible and lists one-year Ireland residence, full professional English, Apple ID, familiarity with Ireland's media/cultural landscape, secure broadband/computer, an open-book qualification exam and ID verification.
+- [x] Compensation is not stated in the reviewed vacancy text and no numerical minimum age is stated there; the public listing continues to avoid inventing either. This remains a vacancy-specific lead, not a general TELUS earning guarantee.
+- Official sources checked: https://jobs.telusdigital.com/jobs/18134703-media-search-analyst-english-ireland and https://jobs.telusdigital.com/search/jobs/in/country/ireland?cfm5=AI+Community&ns_category=ai-community%3Fintcmp%3Dtelus-digital-site.
+- Stage 1 remains at 92%; this confirms current listing status but does not close the outstanding country/payment/age/fee coverage across all 25 records.
