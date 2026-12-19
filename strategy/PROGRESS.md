@@ -1004,3 +1004,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card and audit register; added research/stage3-audit-notes/ingramspark.md and marked the Stage 3 row reviewed.
 - Stage 3: 19/49 listings reviewed (38.8%); 30 remain pending.
 - Next Stage 3 audit: AttaPoll (attapoll), priority 8.
+
+### 19 December 2026 — Stage 3 audits: AttaPoll
+- [x] Rechecked current Ireland help: PayPal and gift cards; exact payout methods and thresholds are displayed in-app and vary by country.
+- [x] Confirmed the old 2022 ~$3 threshold is not a current guarantee. PayPal usually processes within minutes but can take up to 72 hours; India may require extra KYC for international payments.
+- [x] Verified current Terms: age 13+ baseline subject to higher local rules; under-18 users require parent/guardian review and consent; payment account must be owned by user.
+- [x] Added the £3 discretionary one-off below-threshold withdrawal fee, six-month no-activity forfeiture, partner verification, and precise-location/privacy caveats.
+- [x] Updated card and audit register; added research/stage3-audit-notes/attapoll.md and marked the Stage 3 queue row reviewed.
+- Stage 3: 20/49 listings reviewed (40.8%); 29 remain pending.
+- Next Stage 3 audit: Patreon (patreon), priority 8.
