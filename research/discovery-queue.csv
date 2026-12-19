@@ -18,7 +18,7 @@
 "TE-002","Testing","uTest projects","Country-specific project availability payment and tester requirements","high","existing-public-listing-scope-check"
 "TE-003","Testing","PlaytestCloud tester panel","Country age device and payout requirements","medium","existing-public-listing-scope-check"
 "TE-004","Testing","Test IO tester community","Country eligibility onboarding payment and project access","medium","verified-published"
-"TE-005","Testing","Userfeel tester panel","Country/language eligibility and payment terms","medium","discovery-lead"
+"TE-005","Testing","Userfeel tester panel","Country/language eligibility and payment terms","medium","verified-published-with-country-payout-check"
 "LA-001","Language","Rev freelancer work","Current worker recruitment country and language eligibility","medium","existing-public-listing-scope-check"
 "LA-002","Language","GoTranscript freelancer work","Country age test payment and task availability","medium","existing-public-listing-scope-check"
 "LA-003","Language","TranscribeMe freelancer work","Current hiring status tests payout and country restrictions","medium","discovery-lead"
