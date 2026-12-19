@@ -1082,3 +1082,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/shutterstock.md.
 - Stage 3: 27/49 listings reviewed (55.1%); 22 remain pending.
 - Next Stage 3 audit: TELUS Digital AI (telus), priority 12.
+
+### 19 December 2026 — Stage 3 audits: TELUS Digital AI Community
+- [x] Rechecked the current Ireland Media Search Analyst vacancy (ReqEG-775): part-time remote; 12-month Ireland residency, professional English, Irish market knowledge, Apple ID email/product familiarity, open-book exam and ID verification.
+- [x] Corrected the device claim: the vacancy does not explicitly require owning an iPhone/iPad; it requires an Apple ID-associated email and familiarity with Apple products.
+- [x] Verified Hyperwallet is the standard payment solution; account is created automatically with first payment, activation via profile email and Unique Identifier, withdrawal to bank or PayPal. No universal payment schedule, minimum or fee is published.
+- [x] Current AI Community job-board snapshot: Ireland 1, UK 2, US 9, India 3; no South Africa or Nigeria AI Community role surfaced. These are dated counts, not permanent exclusions.
+- [x] Retained that the Ireland vacancy publishes no age, rate or guaranteed hours; contract must be checked before accepting. Updated privacy/consent caveats for project-specific recordings and sensitive data.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/telus.md.
+- Stage 3: 28/49 listings reviewed (57.1%); 21 remain pending.
+- Next Stage 3 audit: TestingTime (testingtime), priority 12.
