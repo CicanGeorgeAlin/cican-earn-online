@@ -29,7 +29,7 @@ These are in addition to the 6.5% transaction fee and the US$0.20 listing fee. A
 Additional country charges:
 - UK regulatory operating fee: 0.48% of item price plus shipping/gift wrap (excluding tax collected by Etsy).
 - India regulatory operating fee: 0.05% on the same base.
-- South Africa daily deposit minimum: ZAR 35. If the deposit is above the minimum but below the ZAR 1,500 fee threshold, a ZAR 30 deposit fee applies.
+- Daily deposit minimums: EUR 20, GBP 15, USD 25, ZAR 1,500. South Africa also has a ZAR 35 deposit minimum, ZAR 1,500 fee threshold and ZAR 30 fee for deposits below the fee threshold.
 - 2.5% currency conversion fee applies if listing currency differs from payment-account currency.
 - Offsite Ads: 15% on attributed orders if shop revenue is below US$10,000 in a 365-day period (opt-out allowed); 12% once at/above US$10,000, when participation is mandatory, capped at US$100 per order.
 
@@ -53,7 +53,7 @@ The India payment-processing fee is 5% + INR 25, plus the 0.05% regulatory opera
 - Etsy may place a rolling reserve on a shop's payment account; reserved funds are held back and released under the reserve schedule.
 - Payoneer-connected India shops are paid on Mondays.
 
-The deposit-fee table shows special daily deposit minimums only for certain countries; among the focus markets, South Africa is the one with a published ZAR 35 minimum and ZAR 1,500 fee threshold. Ireland, UK and US have no special daily minimum listed in the reviewed table. India Payoneer payout terms may impose Payoneer-specific thresholds/fees.
+Daily deposit minimums: EUR 20, GBP 15, USD 25, ZAR 1,500. South Africa additionally has a deposit minimum of ZAR 35 and a fee threshold of ZAR 1,500; deposits between those values incur a ZAR 30 fee. Ireland, UK and US have daily minimums but no separate deposit fee threshold in the reviewed table. India uses Payoneer, so Payoneer-specific withdrawal minimums/fees apply.
 
 ## Age and product eligibility
 
