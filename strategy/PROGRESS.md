@@ -1122,3 +1122,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated five-market coverage in card and audit register; added research/stage3-audit-notes/respondent.md and marked the Stage 3 row reviewed.
 - Stage 3: 31/49 listings reviewed (63.3%); 18 remain pending.
 - Next Stage 3 audit: Test IO (testio), priority 14.
+
+### 19 December 2026 — Stage 3 audits: Test IO
+- [x] Rechecked current Cirro payout settings: Bank Transfer and PayPal are the actual Test IO payout methods; Payoneer/Wise/Grey/PingPong are possible receiving-account details for bank transfer where accepted, not separate payout methods.
+- [x] Verified US$25 minimum threshold; bank transfer cycles 11th and 26th; PayPal monthly on the 11th; USD payments and local FX.
+- [x] Confirmed Ireland bank transfer is free; Nigeria bank transfer fee is US$10–US$25, with Test IO covering US$3 and the tester paying US$7–US$22.
+- [x] Verified global 190+ country community; exact payout options for all six focus markets must be checked in Cirro.
+- [x] Added financial risk: active payment testing can require a personal payment method and reimbursement may take up to two months; passive payment testing may lease a payment method and needs separate security/liability review.
+- [x] Confirmed 18+, six mandatory onboarding modules, W8/W9 tax form and independent-contractor status.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/test-io.md.
+- Stage 3: 32/49 listings reviewed (65.3%); 17 remain pending.
+- Next Stage 3 audit: PlaytestCloud (playtestcloud), priority 14.
