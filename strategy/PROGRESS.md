@@ -4,9 +4,9 @@ Last updated: 2026-12-19
 
 ## Programme progress
 
-**Programme completion: 14%.**  
-**Active stage: Stage 1 — Audit current catalogue.**  
-**Active stage completion: 92%.**
+**Programme completion: 15%.**  
+**Active stage: Stage 2 — Global opportunity discovery.**  
+**Active stage completion: 0%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Discovery leads are not counted as verified public opportunities.
 
@@ -15,8 +15,8 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | Stage | Weight | Status | Completion |
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
-| 1. Audit current catalogue | 10% | In progress | 92% |
-| 2. Global opportunity discovery | 15% | Not started | 0% |
+| 1. Audit current catalogue | 10% | Complete | 100% |
+| 2. Global opportunity discovery | 15% | In progress | 0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
@@ -537,3 +537,11 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] No universal payout minimum, fee, frequency or Ireland-specific settlement timing was found in the official sources reviewed. Do not invent one or imply that general community terms settle the exact vacancy's contract terms.
 - [x] Updated the RWS public card and audit register with the corrected hours distinction, Gmail requirement, free-joining safeguard and payment uncertainty. Stage 1 remains 92%; programme completion remains 14% pending the existing catalogue stage gate.
 - Official sources: https://jobs.lever.co/rws/eaf1a9a4-fdb7-4bd4-b183-f93d7cda34f0 ; https://jobs.lever.co/rws/eaf1a9a4-fdb7-4bd4-b183-f93d7cda34f0/apply ; https://community.rws.com/community-hub/resources/rws-services-train-ai-others/trainai/w/faq/6805/recruiting-process.
+
+- [x] Completed and reconciled a documented audit outcome for all 25 public listings; matched all 25 audit IDs to all 25 public cards, repaired CSV quoting/column integrity, and validated eight fields per record with no duplicate IDs or missing required audit fields.
+
+## Stage 2 — Global opportunity discovery
+
+- [ ] Re-triage the 40-lead discovery queue against the evidence standard and remove duplicates or unsuitable leads.
+- [ ] Prioritise opportunities by earning model, country coverage, age, payment accessibility, entry cost and evidence quality.
+- [ ] Verify and publish new opportunities only after official-source checks; discovery leads remain unpublished until verified.
