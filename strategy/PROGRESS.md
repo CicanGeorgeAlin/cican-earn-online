@@ -936,3 +936,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated the catalogue card and audit register; added research/stage3-audit-notes/prime-opinion.md and marked the Stage 3 queue row reviewed.
 - Stage 3: 12/49 listings reviewed (24.5%); 37 remain pending.
 - Next Stage 3 audit: Gumroad (gumroad), priority 4.
+
+### 19 December 2026 — Stage 3 audits: Gumroad
+- [x] Rechecked current pricing and detailed fee help. Direct sales are 10% + US$0.50 plus card processing 2.9% + US$0.30; Discover sales are 30% including processing; no monthly fee.
+- [x] Confirmed six focus-market payout routes: Ireland EUR, UK GBP, US USD, Nigeria NGN, South Africa ZAR bank payouts. India appears in bank table but India-based accounts created now cannot set up bank payouts and must use PayPal.
+- [x] Verified standard US$100 payout minimum, 7-day hold on standard weekly/monthly/quarterly payouts, bank processing 2–7 business days, PayPal 2% fee and 1–3 business days, and first account review may take 1–3 weeks.
+- [x] Verified age/payout rules: sellers may create accounts from 13, but 13–17 payout guardian route is currently US-only; all other five focus markets require 18+ to receive payouts.
+- [x] Added India checkout-versus-payout distinction, local-currency payout days, country-change unpaid-balance risk, and no Payoneer/Wise/wire.
+- [x] Updated catalogue card and audit register; added research/stage3-audit-notes/gumroad.md and marked the Stage 3 row reviewed.
+- Stage 3: 13/49 listings reviewed (26.5%); 36 remain pending.
+- Next Stage 3 audit: Freecash (freecash), priority 5.
