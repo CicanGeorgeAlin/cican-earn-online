@@ -1165,3 +1165,13 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/utest.md.
 - Stage 3: 35/49 listings reviewed (71.4%); 14 remain pending.
 - Next Stage 3 audit: PlaybookUX (playbookux), priority 16.
+
+### 19 December 2026 — Stage 3 audits: PlaybookUX
+- [x] Verified global participant panel (40+ countries), PayPal-only payment, payment within eight days after approved study, and no published minimum payout threshold.
+- [x] Confirmed current published rates: $10 for 10–20 minute unmoderated, $30/30-minute, $60/60-minute, $90/90-minute moderated, and $2 per card/tree sort. Older FAQ has a 10–15 minute duration discrepancy; invitation amount is authoritative.
+- [x] Found conflicting official age documents: June 2025 Tester Terms contain an under-16 guardian clause, while Privacy Policy says no tester data under 18 and age validation is 18+. Retained 18+ as safe minimum pending written clarification.
+- [x] Confirmed practice test and screeners unpaid; VPN, misrepresentation, multiple profiles, AI/LLM assistance and outsourcing prohibited.
+- [x] Retained warning not to enter real credit-card details or sensitive credentials in a test; Nigeria PayPal partner compatibility unconfirmed.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/playbookux.md.
+- Stage 3: 36/49 listings reviewed (73.5%); 13 remain pending.
+- Next Stage 3 audit: Rev (rev), priority 16.
