@@ -4,9 +4,9 @@ Last updated: 2026-12-19
 
 ## Programme progress
 
-**Programme completion: 27.6%.**  
+**Programme completion: 28.0%.**  
 **Active stage: Stage 2 — Global opportunity discovery.**  
-**Active stage completion: 83.7%.**
+**Active stage completion: 86.0%.**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the current 43-lead queue (40 initial leads plus three verified discoveries added during research); only evidence-passing leads become public records.
 
@@ -16,7 +16,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
-| 2. Global opportunity discovery | 15% | In progress | 83.7% |
+| 2. Global opportunity discovery | 15% | In progress | 86.0% |
 | 3. Country/payment intelligence | 15% | Not started | 0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
@@ -818,3 +818,15 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - Sources: https://speechocean.wordpress.com/about-us/ ; https://en.speechocean.com/ ; https://www.freelancer.ie/projects/english-us/paid-remote-hour-voice-recording ; https://services.isca-speech.org/iscapad/iscapad.php?back=p%2C323&id=31831&module=article ; https://www.isca-archive.org/interspeech_2021/zhang21x_interspeech.pdf.
 - Current Stage 2 dispositions: 36/43 (83.7%). Public catalogue and audit register remain 43 unique opportunity records. Weighted programme completion: 27.6%.
 - Next unprocessed queue lead: FR-001 — Contra independent work marketplace.
+
+
+### 19 December 2026 — Contra research (FR-001)
+- [x] Verified Contra's marketplace model and current Terms: independent business use; age 18+ or local age of majority; accurate identity/location; no employment or income guarantee.
+- [x] Checked the "commission-free" claim against the official fee table. Free plan platform fees are US$15 for payments/projects US$1–499 and US$29 for US$500+; Pro costs US$29/month or US$199/year and waives platform fees. Processor and FX fees remain.
+- [x] Verified payout options: local bank, PayPal, Payoneer, USDC; debit card is US-only. Contra states 180+ supported payout countries but method availability depends on the country selected in the verified Wallet.
+- [x] Recorded six-market details only where supported by the official fee table: Ireland SEPA EUR US$1; UK GBP US$0.50; US ACH US$0 / US$0.75 depending US-person status; India INR US$1.25. South Africa and Nigeria are not itemised in the reviewed local-bank table; country-specific wallet methods must be checked.
+- [x] Recorded payout costs and timing: PayPal 2%; Payoneer US$3 + 1–2% with some country-specific exceptions; USD-to-local FX; standard 4-day safety clearance plus provider timeline; client ACH/SEPA settlement delays.
+- [x] Added public card, source note, catalogue audit row and queue disposition.
+- Sources: https://contra.com/commission-free ; https://help.contra.com/en/articles/10008642-payouts ; https://client-help.contra.com/en/articles/9708244-payout-options-for-contractors ; https://help.contra.com/en/articles/9322934-fees-overview ; https://contra.com/policies/terms ; https://help.contra.com/en/articles/9322950-your-contra-wallet ; https://help.contra.com/en/articles/9322955-how-to-verify-your-identity-on-contra.
+- Current Stage 2 dispositions: 37/43 (86.0%). Public catalogue and audit register each contain 44 unique opportunity records. Weighted programme completion: 28.0%.
+- Next unprocessed queue lead: FR-002 — Freelancer.com marketplace.
