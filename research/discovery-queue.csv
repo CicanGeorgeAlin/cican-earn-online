@@ -2,7 +2,7 @@ lead_id,area,discovery_lead,what_to_verify,priority,status
 AI-001,AI evaluation,Prolific AI task and human feedback programmes,Contributor country eligibility and current project availability,high,discovery-lead
 AI-002,AI evaluation,Outlier contributor programmes,Country recruitment languages expertise pay unit payout,high,discovery-lead
 AI-003,AI data,DataAnnotation contributor work,"Country eligibility; role-specific Ireland openings; age and education discrepancies; task supply; published rate bands; PayPal timing; identity verification",high,hold-official-claim-conflicts
-AI-004,AI data,Remotasks contributor programmes,Current operating status country access payment and relationship to other platforms,high,discovery-lead
+AI-004,AI data,Remotasks contributor programmes,"Current operating status; new signup availability in Ireland and Nigeria; migration to Outlier; accepted-task pay and payout conditions; age and privacy requirements",high,hold-new-signups-redirected-outlier
 AI-005,AI data,OneForma projects,Live project countries languages pay units and payment policy,high,discovery-lead
 AI-006,AI data,TELUS Digital AI Community,Country-specific open roles and recruitment terms,high,discovery-lead
 AI-007,AI data,RWS TrainAI,Current open roles and country-specific vacancy terms,high,discovery-lead
