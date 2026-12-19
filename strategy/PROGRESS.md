@@ -1154,3 +1154,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated card/audit register; added research/stage3-audit-notes/userfeel.md and marked the Stage 3 row reviewed.
 - Stage 3: 34/49 listings reviewed (69.4%); 15 remain pending.
 - Next Stage 3 audit: uTest (utest), priority 15.
+
+### 19 December 2026 — Stage 3 audits: uTest
+- [x] Verified global membership (200+ countries), age 18+ and twice-monthly payments on the 15th and month-end.
+- [x] Confirmed Wise Direct To Bank Transfer country list includes Ireland, UK and India; pays in local currency only, no USD; minimum US$2 accrued. Nigeria, US and South Africa are not on the Wise list.
+- [x] Confirmed Payoneer is not supported for US testers and requires US$2 accrued per pay period; PayPal availability and minimums vary by country, with no universal official threshold confirmed.
+- [x] Rechecked current project snapshots: Nigeria card-payment testing (US$15 per transaction test case before GeoPayments fee) and Ireland crypto-testing project; these are dated, project-specific invitations, not standing country eligibility.
+- [x] Confirmed reports may take up to 15 days after cycle lock to be reviewed; approved bugs/test cases only are paid; project rates vary.
+- [x] Added safety guidance for real payment testing and noted generic 2023 privacy policy is not a full tester data inventory; project-specific recording/NDA rules must be reviewed.
+- [x] Updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/utest.md.
+- Stage 3: 35/49 listings reviewed (71.4%); 14 remain pending.
+- Next Stage 3 audit: PlaybookUX (playbookux), priority 16.
