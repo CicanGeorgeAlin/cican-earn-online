@@ -308,3 +308,16 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public AttaPoll card and catalogue audit register. No verified current Nigeria country availability or universal payout fee was found; both remain unconfirmed rather than assumed.
 - Official sources checked: https://attapoll.com/en-ie/help/ ; https://attapoll.com/en-ie/how-to-request-a-paypal-payment-with-attapoll/ ; https://attapoll.com/en-gb/terms-and-conditions/ ; https://attapoll.com/en-in/privacy-policy/.
 - Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
+
+
+### 19 December 2026 — Microworkers worker fee, KYC and task-safety audit
+- [x] Rechecked official terms: minimum age 18+. Signup form says country of residence cannot later be changed. FAQ describes membership as international, but task access is campaign-zone/country-targeted.
+- [x] Separated two verification stages: account verification (SMS, PayPal Connect, Skrill Connect or Airtm Connect) is required before accessing jobs; withdrawal KYC is triggered after $1 task earnings and requires a government ID, selfie and selfie holding the ID. No withdrawal until KYC passes.
+- [x] Verified published payout thresholds: $9 Airtm/PayPal/Skrill/Onto; $10 Transpay; $20 Payoneer. Methods vary by country and must be confirmed in the Worker withdrawal dashboard. Payments are in USD.
+- [x] Corrected an important fee point: the official FAQ says a 10% service fee is deducted from worker earnings for every task rated Satisfied. This is separate from employer campaign fees, which are also published on the site. Directory now discloses the worker-side fee clearly.
+- [x] Reconciled schedule wording: Guidelines say payment processing Wednesday and Sunday after KYC; FAQ says withdrawal requests can be placed Monday-Friday. These are request window vs processing batch and do not promise a specific arrival time.
+- [x] Recorded temporary success rate requirement above 75%, location-targeted task supply, single-account and no VPN/proxy rules, and the risk of false proofs/poor quality.
+- [x] Added worker safety warnings from official employer task rules: reject tasks requesting card/bank details, payments, paid signups, risky free trials, fake reviews, ad clicks or sensitive personal information.
+- [x] Updated public Microworkers card and catalogue audit register. Ireland/Nigeria-specific method availability remains dashboard-dependent; no country-level payout promise added.
+- Official sources checked: https://www.microworkers.com/terms.php ; https://www.microworkers.com/faq.php ; https://www.microworkers.com/faq-guidelines.php ; https://www.microworkers.com/privacy.php ; https://www.microworkers.com/blog/alternative-account-verification-methods-now-available-on-microworkers/.
+- Stage 1 remains at 92%; this recheck does not close the all-25-record audit gate.
