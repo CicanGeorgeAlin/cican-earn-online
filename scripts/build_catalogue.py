@@ -197,7 +197,7 @@ def validate_filter_regressions(records: list[dict]) -> None:
         "superprof": by_id.get("superprof"),
         "redclive": by_id.get("redclive"),
         "tiktok-creator-monetisation": by_id.get("tiktok-creator-monetisation"),
-        "contra": by_id.get("contra"),
+        "upwork": by_id.get("upwork"),
         "prolific": by_id.get("prolific"),
     }
     missing = [key for key, value in required.items() if value is None]
@@ -215,7 +215,7 @@ def validate_filter_regressions(records: list[dict]) -> None:
     tiktok = required["tiktok-creator-monetisation"]
     if evidence_matches(tiktok, "confirmed", "UK") or not evidence_matches(tiktok, "check", "UK"):
         fail("feature-dependent TikTok evidence filter regression")
-    if not evidence_matches(required["contra"], "broad") or not evidence_matches(required["prolific"], "confirmed", "IE"):
+    if not evidence_matches(required["upwork"], "broad") or not evidence_matches(required["prolific"], "confirmed", "IE"):
         fail("broad/confirmed evidence filter regression")
 
 def render_cards(records: list[dict]) -> str:
