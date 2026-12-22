@@ -236,7 +236,8 @@
         "rate",
         "priority",
         "source_url",
-        "age"
+        "age",
+        "age_by_country"
       ],
       "properties": {
         "initials": {
@@ -313,6 +314,14 @@
         },
         "age": {
           "type": "string"
+        },
+        "age_by_country": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 120
+          }
         }
       },
       "additionalProperties": false
