@@ -1,77 +1,94 @@
 # Upwork — Stage 3 quality and payout audit
 
-Reviewed: 19 December 2026  
+Reviewed: 22 December 2026  
 Catalogue ID: upwork  
-Result: **Pass — all six focus markets have documented payout routes.**
+Result: **Pass with important country-specific payout caveats.**
 
 ## Country eligibility
 
-Upwork supports freelancers in more than 180 countries, subject to sanctions, location restrictions and local work-authorisation rules. The six focus markets (Ireland, Nigeria, UK, US, India and South Africa) are not on the current general restricted-country list.
+Upwork says it supports freelancers in 180+ countries, but is not available everywhere. Users must be at least 18 or the age of majority in their country, whichever is older, and must comply with local work-authorisation rules. The current eligibility page lists restricted locations and sanctioned-person screening. Ireland, Nigeria, the UK, US, India and South Africa are not named in the published examples of restricted locations, but the page does not provide a complete positive six-country eligibility matrix. Account approval, current sanctions screening, payment-partner rules and the signup flow remain authoritative.
+
+Do not turn "180+ countries" into an unconditional guarantee that every account or payout method works in all six focus markets.
 
 ## Freelancer fee and proposal costs
 
-- Freelancer Service Fee: 0%–15% per contract. The exact percentage is displayed before the freelancer submits a proposal or accepts an offer, and is fixed once the contract begins.
-- Connects cost US$0.15 each. The number needed for a proposal varies by job; optional proposal boosting consumes additional Connects. A proposal does not guarantee views, interviews or a contract.
-- Memberships and paid add-ons may cost extra. Do not treat Connects or Freelancer Plus as a guaranteed route to clients.
+- Freelancer Service Fee: 0%–15% per contract. The exact percentage is displayed when submitting a proposal or receiving an offer; it is fixed once the contract begins.
+- Connects cost US$0.15 each. The job post shows the number required, and this can change while the job is live.
+- Proposal boosting is optional and consumes additional Connects.
+- Connects expire one year after issue. Invitations and direct offers do not normally require Connects, although some new freelancers may first need a qualifying Connects purchase or Freelancer Plus to submit proposals.
+- Connects do not guarantee that a client views a proposal, replies, interviews or hires the freelancer.
+- The current pricing page lists Basic at US$0/month and Freelancer Plus at US$19.99/month; the exact Connects allowance and features should be checked at checkout. Paid plans are optional and do not guarantee work.
 
-## Payout routes in all six markets
+## Payout routes — what is and is not confirmed
 
-Current Direct to Local Bank country list:
-- Ireland: EUR.
-- United Kingdom: GBP.
-- India: INR.
-- Nigeria: NGN.
-- South Africa: ZAR.
+Upwork's general payout page says available methods vary by country and may include local bank transfer, US ACH, PayPal, Payoneer and Direct to Wallet. The account's Withdrawals screen is the final authority.
 
-The Direct to Local Bank method costs US$0.99 per withdrawal, normally arrives within four business days, and has a US$5 minimum or a higher location-specific minimum. Some receiving banks may charge additional fees.
+**Direct to Local Bank (outside the US):**
+- General published fee: US$0.99 per withdrawal.
+- General arrival estimate: within four business days after the method is active.
+- General minimum: US$5 or higher depending on location; some receiving banks may charge extra.
+- New withdrawal methods activate after a three-calendar-day security delay.
+- The country-limit table explicitly lists Nigeria with a US$3,000 withdrawal cap. It does not publish a complete six-market matrix. Do not claim that Ireland, UK, India or South Africa is individually confirmed for local bank transfer solely from the generic "outside the US" wording.
 
-United States:
-- Direct to U.S. Bank (ACH): free for freelancers with a US tax address.
+**Nigeria Direct to Wallet:**
+- Nigeria is explicitly listed.
+- Supported wallet options include SmartCash/Airtel and MTN Mobile Money.
+- Availability depends on profile country, account eligibility, provider requirements and rollout.
+- Upwork shows the fee, exchange rate and estimated local-currency amount before confirmation; wallet provider fees may also apply.
+- Transfers usually arrive within minutes, but delays can occur.
+
+**United States:**
+- Direct to US Bank (ACH): free for freelancers with a US tax address.
 - ACH: US$2.99 for freelancers with an international tax address, effective 1 September 2026.
-- US-dollar wire transfer: US$50 per withdrawal.
+- US-dollar wire: US$50 per withdrawal.
 - Instant Pay for eligible US freelancers: US$2.
 
-Additional methods:
-- PayPal: available only in countries where PayPal supports receiving payments; provider fees and currency conversion may apply.
-- Payoneer: available to freelancers outside the US; provider fees may apply.
-- Direct to Wallet: currently listed for Nigeria, Bangladesh, Colombia, Egypt, Ethiopia, Indonesia, Kenya, Pakistan, Peru, Philippines, Tanzania, Uganda and Vietnam. For Nigeria, Upwork lists SmartCash/Airtel and MTN Mobile Money options for eligible accounts; exact fees and FX are shown before confirmation, and transfers usually arrive within minutes.
+**Other options:**
+- PayPal may be available depending on country and account; PayPal receiving support and fees/FX must be checked.
+- Payoneer is offered to freelancers outside the US, but Upwork and Payoneer may both charge fees; Payoneer may also charge activation, maintenance, conversion, transfer or card fees and may set location-specific limits.
+- Do not claim one payout route is available in all six markets. Check the live withdrawal screen after tax information and identity verification.
 
-The user's withdrawal page is the final authority for a particular account. The beneficiary name must match the verified Upwork name. New withdrawal methods become active after a three-calendar-day security hold.
+## When earnings become available
 
-## Earnings availability and payment protection
+- Hourly contracts: hours are billed Monday–Sunday; standard earnings availability is ten days later (the following Wednesday). Some eligible contracts may offer faster payment.
+- Fixed-price contracts and Project Catalog: after submission, the client can review for up to 14 days. After approval or automatic release, a further five-day security period applies before funds become available.
+- Bonuses: funds are generally available five days after the client's payment is processed.
+- New payout methods take three calendar days to activate.
+- Tax information must be entered before earnings can be withdrawn.
 
-- Hourly contracts: time is billed Monday–Sunday; earnings become available ten days later (the following Wednesday). Payment protection requires qualifying time tracked in the Upwork Desktop App; manual time is not protected.
-- Fixed-price contracts and Project Catalog: funds clear five days after the client approves the milestone/order. The milestone must be funded before work starts.
-- Bonuses: funds clear five days after the client's payment is processed.
-- Tax information must be submitted before withdrawal.
-- Once a withdrawal starts, it cannot be cancelled or reversed.
+## Payment protection and safety conditions
 
-## Age and compliance
+**Fixed-price:** protection is conditional. The milestone must be fully funded before work begins; the freelancer must submit using Upwork's Submit Work for Payment button; and the work must match the funded milestone. Work outside the funded milestone or outside the official submission flow is not covered.
 
-Upwork requires users to be 18 or the age of majority in their country, whichever is older. Freelancers must comply with local work-authorisation and tax requirements. Identity and payment-name verification may be required.
+**Hourly:** payment protection requires an hourly contract, time logged with the Upwork Desktop App, relevant activity screenshots and memos, hours within the weekly limit, verified identity, a client with a verified billing method and an account in good standing. Manual time, idle time, unrelated activity and poorly documented time are excluded.
+
+Keep communication and payment on Upwork. Avoid requests for free work, off-platform payments, suspicious links, account sharing, fake identity/location details or paying a client to unlock work.
 
 ## Card accuracy
 
-- 180+ country support; all six focus markets eligible subject to local restrictions — confirmed.
-- Direct to Local Bank: IE EUR, UK GBP, IN INR, NG NGN, ZA ZAR; US ACH — confirmed.
-- Direct bank fee US$0.99, four business days, US$5+ location-specific minimum — confirmed.
-- US ACH free for US tax address; US$2.99 for international tax address from 1 Sep 2026; USD wire US$50 — confirmed.
-- Nigeria Direct to Wallet listed for SmartCash/Airtel and MTN Mobile Money — confirmed.
-- Freelancer fee 0%–15% per contract — confirmed.
-- Connects US$0.15 each — confirmed.
-- Hourly availability 10 days after weekly billing; fixed-price 5 days after approval — confirmed.
-- 18+ or local age of majority — confirmed.
+- Updated country language: broad 180+ country coverage, not a verified six-market payout matrix.
+- Removed unsupported statement that local-bank transfer is individually confirmed in IE, UK, India and South Africa.
+- Kept Nigeria Direct to Wallet as explicitly listed, with provider and rollout caveats.
+- Kept Nigeria local-bank withdrawal cap of US$3,000; generic minimum US$5 or higher by location.
+- Confirmed US$0.99 local-bank fee, four-business-day estimate, three-day activation and US ACH fee change.
+- Confirmed 0%–15% contract fee and US$0.15 Connects with variable proposal cost, boosts and one-year expiry.
+- Clarified hourly 10-day availability and fixed-price 14-day client review plus five-day security period.
+- Added exact conditions for fixed-price and hourly payment protection.
 
 ## Official sources
 
 - Country eligibility: https://support.upwork.com/hc/en-us/articles/211067778-Who-s-eligible-to-join-and-use-Upwork
 - Freelancer Service Fee: https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee
-- How to get paid (updated payout methods and availability): https://support.upwork.com/hc/en-us/articles/211060918-How-to-get-paid-on-Upwork
-- Direct to Local Bank countries, fee and minimums: https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments
-- Direct to Local Bank setup and country list: https://support.upwork.com/hc/en-us/articles/211063888-How-to-withdraw-earnings-with-Direct-to-Local-Bank
-- Connects pricing: https://support.upwork.com/hc/en-us/articles/211062898-Understanding-and-using-Connects
-- Terms: https://www.upwork.com/legal#terms-of-service
+- Connects pricing and expiry: https://support.upwork.com/hc/en-us/articles/211062898-About-Connects-costs-uses-balances-and-expiration
+- Current freelancer pricing: https://www.upwork.com/pricing/freelancer
+- How to get paid: https://support.upwork.com/hc/en-us/articles/211060918-How-to-get-paid-on-Upwork
+- Direct to Local Bank fee, timing and country limits: https://support.upwork.com/hc/en-us/articles/211060578-What-are-the-fees-limits-and-timing-of-Direct-to-Local-Bank-payments
+- Nigeria Direct to Wallet fees and supported wallets: https://support.upwork.com/hc/en-us/articles/115001615787-What-are-the-fees-and-timing-of-Direct-to-Wallet-payments
+- Payoneer payout fees: https://support.upwork.com/hc/en-us/articles/211064008-How-quickly-Payoneer-pays-and-what-fees-apply
+- Fixed-Price Payment Protection: https://support.upwork.com/hc/en-us/articles/211063748-How-Fixed-Price-Payment-Protection-works-for-freelancers-on-Upwork
+- Hourly Payment Protection: https://support.upwork.com/hc/en-us/articles/211068288-How-Hourly-Payment-Protection-works-for-freelancers
+- Terms: https://www.upwork.com/legal
 
 ## Recheck triggers
 
-Recheck 0%–15% service fee, Connects price, Direct to Local Bank countries and minimums, US ACH fee from Sep 2026, Nigeria wallet providers, PayPal/Payoneer country support, three-day method activation and contract-specific payment protection. Do not promise work or client acquisition.
+Recheck 180+ country eligibility and restrictions, live signup access in each focus market, the account-specific withdrawal menu, Nigeria wallet providers/rollout, local-bank fees and limits, US ACH international-address fee, Connects pricing, Freelancer Plus pricing, 0%–15% service fee, payment timing, tax/identity rules and payment-protection conditions. Do not promise work or client acquisition.
