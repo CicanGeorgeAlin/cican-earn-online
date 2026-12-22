@@ -1,14 +1,15 @@
 # CICAN EARN — Autopilot progress ledger
 
-Last updated: 2026-12-19
+Last updated: 2026-12-22
 
-## Programme progress
+## Programme progress — reconciled 22 December 2026
 
-**Programme completion: 28.0%.**  
-**Active stage: Stage 2 — Global opportunity discovery.**  
-**Active stage completion: 86.0%.**
+**Programme completion: 42.2%.**  
+**Completed stages: 0, 1 and 2.**  
+**Active stage: Stage 3 — Country/payment intelligence.**  
+**Active stage completion: 81.6% (40/49 catalogue records reviewed).**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 completion is measured by discovery leads with a documented disposition (publish, hold, or existing-listing overlap) divided by the current 43-lead queue (40 initial leads plus three verified discoveries added during research); only evidence-passing leads become public records.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 40/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
 
 ## Weighted roadmap
 
@@ -16,14 +17,23 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 |---|---:|---|---:|
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
-| 2. Global opportunity discovery | 15% | In progress | 86.0% |
-| 3. Country/payment intelligence | 15% | Not started | 0% |
+| 2. Global opportunity discovery | 15% | Complete | 100% |
+| 3. Country/payment intelligence | 15% | In progress | 81.6% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
 | 6. Emerging opportunity radar | 10% | Not started | 0% |
 | 7. Five-year Future Watch | 5% | Not started | 0% |
 | 8. Growth and sustainability | 10% | Not started | 0% |
 | 9. Continuous quality and expansion | 10% | Not started | 0% |
+
+## Latest reconciliation — 22 December 2026
+
+- Stage 2 discovery queue: 43/43 leads have a documented disposition (100%); evidence-gated publication remains separate from lead disposition.
+- Stage 3 country/payment audit: 40/49 public listings reviewed (81.6%); 9 remain pending.
+- Current public catalogue: 49 opportunity records; 49 unique audit-register IDs; no duplicate IDs found.
+- Upwork re-audited. Corrected the earlier unsupported claim that direct local-bank payouts were individually confirmed in Ireland, the UK, India and South Africa. The provider publishes broad 180+ country support, but its account-specific Withdrawals screen is authoritative. Nigeria's Direct to Wallet providers are explicitly listed.
+- Remaining Stage 3 work continues from the highest-priority pending record in `research/stage3-audit-queue.csv`.
+- Historical entries below are retained as a chronological log; older percentages and "next lead" references describe the date they were recorded and are not the current dashboard.
 
 ## Stage 0 — Foundations: accepted
 
