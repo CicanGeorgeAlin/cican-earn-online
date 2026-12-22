@@ -4,12 +4,12 @@ Last updated: 2026-12-22
 
 ## Programme progress — reconciled 22 December 2026
 
-**Programme completion: 42.2%.**  
+**Programme completion: 42.6%.**  
 **Completed stages: 0, 1 and 2.**  
 **Active stage: Stage 3 — Country/payment intelligence.**  
-**Active stage completion: 81.6% (40/49 catalogue records reviewed).**
+**Active stage completion: 83.7% (41/49 catalogue records reviewed).**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 40/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 41/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
 
 ## Weighted roadmap
 
@@ -18,7 +18,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
 | 2. Global opportunity discovery | 15% | Complete | 100% |
-| 3. Country/payment intelligence | 15% | In progress | 81.6% |
+| 3. Country/payment intelligence | 15% | In progress | 83.7% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
 | 6. Emerging opportunity radar | 10% | Not started | 0% |
@@ -29,9 +29,10 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 ## Latest reconciliation — 22 December 2026
 
 - Stage 2 discovery queue: 43/43 leads have a documented disposition (100%); evidence-gated publication remains separate from lead disposition.
-- Stage 3 country/payment audit: 40/49 public listings reviewed (81.6%); 9 remain pending.
+- Stage 3 country/payment audit: 41/49 public listings reviewed (83.7%); 8 remain pending.
 - Current public catalogue: 49 opportunity records; 49 unique audit-register IDs; no duplicate IDs found.
 - Upwork re-audited. Corrected the earlier unsupported claim that direct local-bank payouts were individually confirmed in Ireland, the UK, India and South Africa. The provider publishes broad 180+ country support, but its account-specific Withdrawals screen is authoritative. Nigeria's Direct to Wallet providers are explicitly listed.
+- Superprof expanded from Ireland-only to six country-specific tutor marketplaces, with country-specific payout and commission models.
 - Remaining Stage 3 work continues from the highest-priority pending record in `research/stage3-audit-queue.csv`.
 - Historical entries below are retained as a chronological log; older percentages and "next lead" references describe the date they were recorded and are not the current dashboard.
 
@@ -1214,3 +1215,12 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated six-market provider caveats, including Nigeria PayPal partner uncertainty; updated card, audit register and Stage 3 queue; added research/stage3-audit-notes/fiverr.md.
 - Stage 3: 39/49 listings reviewed (79.6%); 10 remain pending.
 - Next Stage 3 audit: Upwork (upwork), priority 19.
+
+### 22 December 2026 — Stage 3 audit: Superprof
+- [x] Expanded the audit from Ireland-only to country-specific tutor marketplaces in all six focus markets.
+- [x] Confirmed different payment models: IE/UK/US offer platform online payment with 10% commission unless country-priced annual Premium; NG/IN/ZA use direct tutor-student payments without platform payment processing/commission.
+- [x] Recorded local age rules, optional visibility subscription costs and automatic-renewal conditions, first free lesson rules, platform payout methods/thresholds for IE/UK/US, and separate student-side Student Pass fees.
+- [x] Kept the Irish bank-versus-PayPal payout inconsistency visible; did not invent payout routes for Nigeria, India or South Africa.
+- [x] Updated public card, catalogue audit and Stage 3 queue; added research/stage3-audit-notes/superprof.md.
+- Stage 3: 41/49 listings reviewed (83.7%); 8 remain pending.
+- Next Stage 3 audit: RED C Live (redclive), priority 21.
