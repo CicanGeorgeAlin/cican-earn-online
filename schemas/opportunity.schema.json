@@ -235,7 +235,8 @@
         "mobile",
         "rate",
         "priority",
-        "source_url"
+        "source_url",
+        "age"
       ],
       "properties": {
         "initials": {
@@ -309,6 +310,9 @@
         "source_url": {
           "type": "string",
           "format": "uri"
+        },
+        "age": {
+          "type": "string"
         }
       },
       "additionalProperties": false
