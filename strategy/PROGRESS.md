@@ -4,12 +4,12 @@ Last updated: 2026-12-22
 
 ## Programme progress — reconciled 22 December 2026
 
-**Programme completion: 44.1%.**  
+**Programme completion: 44.7%.**  
 **Completed stages: 0, 1 and 2.**  
 **Active stage: Stage 3 — Country/payment intelligence.**  
-**Active stage completion: 93.9% (46/49 catalogue records reviewed).**
+**Active stage completion: 98.0% (48/49 catalogue records reviewed).**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 46/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 48/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
 
 ## Weighted roadmap
 
@@ -18,7 +18,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
 | 2. Global opportunity discovery | 15% | Complete | 100% |
-| 3. Country/payment intelligence | 15% | In progress | 93.9% |
+| 3. Country/payment intelligence | 15% | In progress | 98.0% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
 | 6. Emerging opportunity radar | 10% | Not started | 0% |
@@ -29,7 +29,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 ## Latest reconciliation — 22 December 2026
 
 - Stage 2 discovery queue: 43/43 leads have a documented disposition (100%); evidence-gated publication remains separate from lead disposition.
-- Stage 3 country/payment audit: 46/49 public listings reviewed (93.9%); 3 remain pending.
+- Stage 3 country/payment audit: 48/49 public listings reviewed (98.0%); 1 remains pending.
 - Current public catalogue: 49 opportunity records; 49 unique audit-register IDs; no duplicate IDs found.
 - Upwork re-audited. Corrected the earlier unsupported claim that direct local-bank payouts were individually confirmed in Ireland, the UK, India and South Africa. The provider publishes broad 180+ country support, but its account-specific Withdrawals screen is authoritative. Nigeria's Direct to Wallet providers are explicitly listed.
 - Superprof expanded from Ireland-only to six country-specific tutor marketplaces, with country-specific payout and commission models.
@@ -1275,3 +1275,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public card, catalogue audit and Stage 3 queue; added research/stage3-audit-notes/rws-ireland.md.
 - Stage 3: 46/49 listings reviewed (93.9%); 3 remain pending.
 - Next Stage 3 audit: YouTube Partner Programme (youtube-partner-programme), priority 26.
+
+### 22 December 2026 — Stage 3 audit: TikTok creator monetisation
+- [x] Separated Creator Rewards, Effect Creator Rewards, TikTok Shop affiliate and TikTok One rather than presenting a single global programme.
+- [x] Confirmed Creator Rewards' eight-country list; only UK/US among six focus markets.
+- [x] Added separate Effect Creator Rewards from official Effect House FAQ: Ireland, South Africa, UK and US included; desktop Effect House, creator badges, effect-use thresholds, AI-generated effect exclusion, US$10 payout threshold and monthly 15th payout.
+- [x] Rechecked TikTok Shop affiliate in IE/UK/US, Ireland's 500-follower/same-Member-State permission rule and 30-day pilot, product-specific/refund-adjusted commissions, 3rd/15th day commission release, 90-day automatic payout, KYC, local bank and tax rules.
+- [x] Confirmed TikTok One general 18+/10,000 followers/1,000 post views/3 posts criteria with regional variation; no campaign guarantee.
+- [x] Explicitly avoided applying the seller-side €1 payout minimum to creator affiliate payouts; no universal creator minimum/fee published.
+- [x] Updated public card, catalogue audit and Stage 3 queue; added research/stage3-audit-notes/tiktok-creator-monetisation.md.
+- Stage 3: 48/49 listings reviewed (98.0%); 1 remains pending.
+- Next Stage 3 audit: TranscribeMe (transcribeme), priority 28.
