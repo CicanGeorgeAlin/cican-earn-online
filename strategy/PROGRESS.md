@@ -4,11 +4,11 @@ Last updated: 2026-12-22
 
 ## Programme progress — reconciled 22 December 2026
 
-**Programme completion: 45.0%.**  
-**Completed stages: 0, 1, 2 and 3.**  
-**Latest completed stage: Stage 3 — Country/payment intelligence.**  
-**Stage 3 completion: 100% (49/49 catalogue records reviewed).**  
-**Next stage: Stage 4 — Structured catalogue migration (not started).**
+**Programme completion: 55.0%.**  
+**Completed stages: 0, 1, 2, 3 and 4.**  
+**Latest completed stage: Stage 4 — Structured catalogue migration.**  
+**Stage 4 completion: 100% (49/49 records migrated; schema, parity, filter regression and deployment checks passed).**  
+**Next stage: Stage 5 — Discovery and comparison (not started).**
 
 Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 49/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
 
@@ -20,21 +20,32 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | 1. Audit current catalogue | 10% | Complete | 100% |
 | 2. Global opportunity discovery | 15% | Complete | 100% |
 | 3. Country/payment intelligence | 15% | Complete | 100% |
-| 4. Structured catalogue migration | 10% | Not started | 0% |
+| 4. Structured catalogue migration | 10% | Complete | 100% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
 | 6. Emerging opportunity radar | 10% | Not started | 0% |
 | 7. Five-year Future Watch | 5% | Not started | 0% |
 | 8. Growth and sustainability | 10% | Not started | 0% |
 | 9. Continuous quality and expansion | 10% | Not started | 0% |
 
+## Stage 4 migration checkpoint — 22 December 2026
+
+- Canonical source: `data/opportunities.json` (49 structured records).
+- Contract: `schemas/opportunity.schema.json`, including preserved display fields and country-specific age evidence.
+- Build: `scripts/build_catalogue.py` validates required fields/enums, six-market evidence, source URLs/dates, ID parity against the catalogue audit, Stage 3 queue and legacy parity snapshot; it also runs filter regression fixtures and Node syntax checking.
+- Deployment: GitHub Pages workflow generates the card array from structured JSON; it no longer relies on a hand-maintained inline list.
+- Regression fixes: blank country selection now shows all markets; confirmed-country filtering no longer mislabels feature-dependent programmes as confirmed; check/broad evidence filters use their respective country modes; age filtering now respects Superprof's different age rules by country.
+- Gate: 49/49 IDs match across structured data, audit register, Stage 3 queue and parity snapshot; 49 unique records; build and deploy passed in [GitHub Actions run 650](https://github.com/CicanGeorgeAlin/cican-earn-online/actions/runs/51049208751).
+- Limitation: automated syntax/parity/filter-regression checks passed; a separate manual browser-based visual/responsive session was not available during this run.
+
 ## Latest reconciliation — 22 December 2026
 
 - Stage 2 discovery queue: 43/43 leads have a documented disposition (100%); evidence-gated publication remains separate from lead disposition.
 - Stage 3 country/payment audit: 49/49 public listings reviewed (100%); no pending records.
+- Stage 4 structured migration: 49/49 records generated from JSON; schema, audit, queue, parity and filter regression checks passed; GitHub Pages deployment succeeded.
 - Current public catalogue: 49 opportunity records; 49 unique audit-register IDs; no duplicate IDs found.
 - Upwork re-audited. Corrected the earlier unsupported claim that direct local-bank payouts were individually confirmed in Ireland, the UK, India and South Africa. The provider publishes broad 180+ country support, but its account-specific Withdrawals screen is authoritative. Nigeria's Direct to Wallet providers are explicitly listed.
 - Superprof expanded from Ireland-only to six country-specific tutor marketplaces, with country-specific payout and commission models.
-- Stage 3 is complete. Next: Stage 4 structured catalogue migration, preserving all 49 public records and passing parity checks before any interface switch.
+- Stages 3 and 4 are complete. Next: Stage 5 discovery and comparison pages; every comparison must remain evidence-based and clearly dated.
 - Historical entries below are retained as a chronological log; older percentages and "next lead" references describe the date they were recorded and are not the current dashboard.
 
 ## Stage 0 — Foundations: accepted
@@ -1294,3 +1305,14 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Catalogue and audit register contain 49 unique matching IDs; no index-only or audit-only IDs were found.
 - [x] Stage 2 discovery queue remains 43/43 dispositions complete.
 - [x] Next roadmap gate: Stage 4 — Structured catalogue migration. First inspect the current HTML data structure, schema, scripts, build process and Pages workflow. Preserve current UI and all 49 records; no cutover until generated output matches the existing catalogue exactly.
+
+### 22 December 2026 — Stage 4 completed
+- [x] Created canonical 49-record JSON source at data/opportunities.json.
+- [x] Extended the opportunity schema with a display adapter preserving all legacy card fields and country-specific age mapping.
+- [x] Created the legacy parity snapshot and documented the new source-of-truth workflow.
+- [x] Added scripts/build_catalogue.py with schema/enum/type checks, six-market evidence checks, source/date checks, ID parity checks against audit and Stage 3 queue, filter regression fixtures and Node inline-JavaScript syntax validation.
+- [x] Updated the Pages workflow to generate the public catalogue from JSON during deployment.
+- [x] Fixed country, evidence and age filter edge cases; Superprof age eligibility is now country-specific.
+- [x] Verified 49/49 unique IDs match across JSON, audit register, Stage 3 queue and parity baseline.
+- [x] GitHub Actions run 650 completed successfully; build and deployment jobs both passed.
+- Stage 4 acceptance gate passed. Next stage: Stage 5 — Discovery and comparison.
