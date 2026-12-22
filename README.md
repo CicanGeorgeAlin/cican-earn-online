@@ -68,3 +68,10 @@ Review official sources regularly. Recheck country coverage, recruitment status,
 
 ## Deployment source
 The website is hosted through GitHub Pages. In repository Settings → Pages, use GitHub Actions as the build and deployment source.
+
+
+## Catalogue architecture
+
+The canonical catalogue now lives in `data/opportunities.json`, governed by `schemas/opportunity.schema.json`. GitHub Pages runs `scripts/build_catalogue.py` before deployment to validate source records, six-market evidence, source dates, audit/queue parity and filter regression fixtures, then generates the existing front-end card array. Edit the structured JSON, not the generated card block in `index.html`.
+
+Stage 4 migration completed on 22 December 2026: 49/49 records preserved and matched against the audit register, Stage 3 queue and migration parity baseline. The deployment build also checks inline JavaScript syntax.
