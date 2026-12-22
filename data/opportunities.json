@@ -75,7 +75,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -251,7 +251,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -416,7 +416,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -551,7 +551,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation."
@@ -751,7 +751,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -889,7 +889,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -1020,7 +1020,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -1150,7 +1150,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -1283,7 +1283,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -1415,7 +1415,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -1541,7 +1541,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -1673,7 +1673,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation.",
@@ -1790,7 +1790,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking."
     ],
@@ -1940,7 +1940,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -2061,7 +2061,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -2187,7 +2187,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -2310,7 +2310,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation.",
@@ -2435,7 +2435,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional."
@@ -2560,7 +2560,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking."
     ],
@@ -2682,7 +2682,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -2809,7 +2809,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -2935,7 +2935,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3054,7 +3054,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3174,7 +3174,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3295,7 +3295,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3421,7 +3421,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3537,7 +3537,7 @@
     ],
     "equipment": [],
     "skills": [],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3658,7 +3658,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3794,7 +3794,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -3923,7 +3923,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -4052,7 +4052,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -4177,7 +4177,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional."
@@ -4301,7 +4301,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Country eligibility and/or local payout route is conditional.",
       "AI assistance is restricted or prohibited for assigned work.",
@@ -4433,7 +4433,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Country eligibility and/or local payout route is conditional.",
       "Local tax or tax-verification obligations may apply."
@@ -4570,7 +4570,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -4705,7 +4705,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Work, sales, survey volume or income is not guaranteed.",
       "Payout threshold or cashout conditions vary or require confirmation.",
@@ -4838,7 +4838,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "AI assistance is restricted or prohibited for assigned work.",
       "Review privacy, data-sharing and retention terms."
@@ -4961,7 +4961,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -5093,7 +5093,7 @@
       "noexperience",
       "mobile"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation.",
@@ -5220,7 +5220,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation."
@@ -5337,7 +5337,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Payout threshold or cashout conditions vary or require confirmation.",
@@ -5466,7 +5466,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -5599,7 +5599,7 @@
       "beginner",
       "noexperience"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -5737,7 +5737,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Country eligibility and/or local payout route is conditional.",
       "Local tax or tax-verification obligations may apply."
@@ -5861,7 +5861,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Country eligibility and/or local payout route is conditional.",
       "Work, sales, survey volume or income is not guaranteed.",
@@ -5987,7 +5987,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -6114,7 +6114,7 @@
     "skills": [
       "beginner"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -6237,7 +6237,7 @@
     "skills": [
       "higher"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Application, waitlist or work-availability conditions require checking.",
       "Country eligibility and/or local payout route is conditional.",
@@ -6363,7 +6363,7 @@
     "skills": [
       "beginner"
     ],
-    "first_payment_timing": null,
+    "first_payment_timing": "Not published or varies by country/account; check provider payout settings.",
     "risk_flags": [
       "Country eligibility and/or local payout route is conditional.",
       "Payout threshold or cashout conditions vary or require confirmation."
