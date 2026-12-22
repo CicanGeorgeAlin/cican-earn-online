@@ -227,7 +227,7 @@ def validate_inline_javascript(html: str) -> None:
     if not node:
         print("Node.js not found; skipped inline JavaScript syntax check.")
         return
-    blocks = re.findall(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, flags=re.IGNORECASE)
+    blocks = re.findall(r"<script\b([^>]*)>([\s\S]*?)</script>", html, flags=re.IGNORECASE)
     checked = 0
     for attributes, body in blocks:
         if "application/ld+json" in attributes.lower() or not body.strip():
