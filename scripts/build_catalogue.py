@@ -111,6 +111,12 @@ def validate_records(records: list[dict], schema: dict) -> None:
             fail(f"{record['id']}: display field mismatch; missing={display_missing}, extra={display_extra}")
         if display["status_type"] not in display_schema["properties"]["status_type"]["enum"]:
             fail(f"{record['id']}: invalid display status_type")
+        age_by_country = display["age_by_country"]
+        if not isinstance(age_by_country, dict) or any(
+            country not in FOCUS or not isinstance(minimum, int) or minimum < 0
+            for country, minimum in age_by_country.items()
+        ):
+            fail(f"{record['id']}: invalid country-specific minimum age data")
         if display["country_mode"] not in display_schema["properties"]["country_mode"]["enum"]:
             fail(f"{record['id']}: invalid display country_mode")
         if not valid_url(display["source_url"]):
@@ -175,6 +181,7 @@ def render_cards(records: list[dict]) -> str:
             "statusType": display["status_type"],
             "minAge": record["age_minimum"],
             "age": display["age"],
+            "ageByCountry": display["age_by_country"],
             "level": display["level"],
             "tags": display["tags"],
             "mobile": display["mobile"],
