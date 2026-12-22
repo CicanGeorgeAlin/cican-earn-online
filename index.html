@@ -130,11 +130,13 @@ function render(){
  let list=opportunities.filter(o=>{
   const text=(o.name+" "+o.desc+" "+o.catLabel+" "+o.rate).toLowerCase();
   const matchQ=!q||text.includes(q);
-  const matchC=!country||(countryCode?(!(o.excludedCountries&&o.excludedCountries.includes(countryCode))&&(o.countries.includes(countryCode)||o.countryMode!=="confirmed")):o.countryMode!=="confirmed");
+  const uncertainCountryModes=["live_check","check","global_signup","broad_marketplace"];
+  const matchC=!country||!countryCode||(!(o.excludedCountries&&o.excludedCountries.includes(countryCode))&&(o.countries.includes(countryCode)||uncertainCountryModes.includes(o.countryMode)));
   const matchCat=cat==="all"||o.cat===cat;
   const matchPay=pay==="all"||o.methods.includes(pay)||(pay==="varies"&&o.methods.includes("varies"));
-  const matchAge=age==="all"||(age==="18plus")||(age==="16-17"&&Number(o.minAge||(/^16\+/.test(o.age)?16:18))<=16)||(age==="under16"&&false);
-  const matchEvidence=evidence==="all"||(evidence==="confirmed"&&(countryCode?o.countries.includes(countryCode):o.countries.length>0))||(evidence==="check"&&(!countryCode||!o.countries.includes(countryCode))&&o.countryMode==="live_check")||(evidence==="broad"&&(o.countryMode==="broad_marketplace"||o.countryMode==="global_signup"));
+  const countryAge=countryCode&&o.ageByCountry&&Number.isFinite(o.ageByCountry[countryCode])?o.ageByCountry[countryCode]:Number(o.minAge||(/^16\+/.test(o.age)?16:18));
+  const matchAge=age==="all"||(age==="18plus")||(age==="16-17"&&countryAge<=17)||(age==="under16"&&false);
+  const matchEvidence=evidence==="all"||(evidence==="confirmed"&&(countryCode?(o.countryMode==="confirmed"&&o.countries.includes(countryCode)):(o.countryMode==="confirmed"&&o.countries.length>0)))||(evidence==="check"&&["live_check","check","limited"].includes(o.countryMode))||(evidence==="broad"&&(o.countryMode==="broad_marketplace"||o.countryMode==="global_signup"));
   const matchDevice=device==="all"||(device==="phone"&&o.mobile);
   const matchChip=activeChip==="all"||(activeChip==="beginner"&&o.tags.includes("beginner"))||(activeChip==="noexperience"&&o.tags.includes("noexperience"))||(activeChip==="higher"&&o.tags.includes("higher"))||(activeChip==="mobile"&&o.mobile);
   return matchQ&&matchC&&matchCat&&matchPay&&matchChip&&matchAge&&matchDevice&&matchEvidence;
