@@ -12,7 +12,8 @@
     "country_evidence",
     "age_minimum",
     "last_verified",
-    "sources"
+    "sources",
+    "display"
   ],
   "properties": {
     "id": {
@@ -214,6 +215,103 @@
       "items": {
         "type": "string"
       }
+    },
+    "display": {
+      "type": "object",
+      "required": [
+        "initials",
+        "category",
+        "category_label",
+        "description",
+        "short_pay",
+        "country_codes",
+        "excluded_countries",
+        "country_mode",
+        "country_note",
+        "status_label",
+        "status_type",
+        "level",
+        "tags",
+        "mobile",
+        "rate",
+        "priority",
+        "source_url"
+      ],
+      "properties": {
+        "initials": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "category_label": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "short_pay": {
+          "type": "string"
+        },
+        "country_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "excluded_countries": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "country_mode": {
+          "enum": [
+            "confirmed",
+            "live_check",
+            "global_signup",
+            "limited",
+            "broad_marketplace",
+            "check"
+          ]
+        },
+        "country_note": {
+          "type": "string"
+        },
+        "status_label": {
+          "type": "string"
+        },
+        "status_type": {
+          "enum": [
+            "open",
+            "limited",
+            "check"
+          ]
+        },
+        "level": {
+          "type": "string"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mobile": {
+          "type": "boolean"
+        },
+        "rate": {
+          "type": "string"
+        },
+        "priority": {
+          "type": "number"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
     }
   },
   "additionalProperties": false
