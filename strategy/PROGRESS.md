@@ -4,12 +4,13 @@ Last updated: 2026-12-22
 
 ## Programme progress — reconciled 22 December 2026
 
-**Programme completion: 44.7%.**  
-**Completed stages: 0, 1 and 2.**  
-**Active stage: Stage 3 — Country/payment intelligence.**  
-**Active stage completion: 98.0% (48/49 catalogue records reviewed).**
+**Programme completion: 45.0%.**  
+**Completed stages: 0, 1, 2 and 3.**  
+**Latest completed stage: Stage 3 — Country/payment intelligence.**  
+**Stage 3 completion: 100% (49/49 catalogue records reviewed).**  
+**Next stage: Stage 4 — Structured catalogue migration (not started).**
 
-Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 48/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
+Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md). Programme completion is the sum of each stage's weight multiplied by its verified completion fraction. Stage 2 has 43/43 discovery leads with a documented disposition (publish, hold, or existing-listing overlap). Stage 3 has 49/49 public catalogue records with a documented country, payout, fee, timing and source-freshness audit. Only evidence-passing opportunities are public records; a Stage 3 audit may retain caveats or require account-level checks.
 
 ## Weighted roadmap
 
@@ -18,7 +19,7 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 | 0. Foundations | 5% | Complete | 100% |
 | 1. Audit current catalogue | 10% | Complete | 100% |
 | 2. Global opportunity discovery | 15% | Complete | 100% |
-| 3. Country/payment intelligence | 15% | In progress | 98.0% |
+| 3. Country/payment intelligence | 15% | Complete | 100% |
 | 4. Structured catalogue migration | 10% | Not started | 0% |
 | 5. Discovery and comparison | 10% | Not started | 0% |
 | 6. Emerging opportunity radar | 10% | Not started | 0% |
@@ -29,11 +30,11 @@ Percentages use the weighted roadmap in [MASTER-STRATEGY.md](MASTER-STRATEGY.md)
 ## Latest reconciliation — 22 December 2026
 
 - Stage 2 discovery queue: 43/43 leads have a documented disposition (100%); evidence-gated publication remains separate from lead disposition.
-- Stage 3 country/payment audit: 48/49 public listings reviewed (98.0%); 1 remains pending.
+- Stage 3 country/payment audit: 49/49 public listings reviewed (100%); no pending records.
 - Current public catalogue: 49 opportunity records; 49 unique audit-register IDs; no duplicate IDs found.
 - Upwork re-audited. Corrected the earlier unsupported claim that direct local-bank payouts were individually confirmed in Ireland, the UK, India and South Africa. The provider publishes broad 180+ country support, but its account-specific Withdrawals screen is authoritative. Nigeria's Direct to Wallet providers are explicitly listed.
 - Superprof expanded from Ireland-only to six country-specific tutor marketplaces, with country-specific payout and commission models.
-- Remaining Stage 3 work continues from the highest-priority pending record in `research/stage3-audit-queue.csv`.
+- Stage 3 is complete. Next: Stage 4 structured catalogue migration, preserving all 49 public records and passing parity checks before any interface switch.
 - Historical entries below are retained as a chronological log; older percentages and "next lead" references describe the date they were recorded and are not the current dashboard.
 
 ## Stage 0 — Foundations: accepted
@@ -1286,3 +1287,10 @@ Do not count unverified leads as published opportunities, and do not describe qu
 - [x] Updated public card, catalogue audit and Stage 3 queue; added research/stage3-audit-notes/tiktok-creator-monetisation.md.
 - Stage 3: 48/49 listings reviewed (98.0%); 1 remains pending.
 - Next Stage 3 audit: TranscribeMe (transcribeme), priority 28.
+
+### 22 December 2026 — Stage 3 completed
+- [x] All 49 public catalogue records have a documented country/payment/fees/timing/source-freshness audit.
+- [x] Stage 3 queue contains 49 records; all 49 have a reviewed disposition and none remain pending.
+- [x] Catalogue and audit register contain 49 unique matching IDs; no index-only or audit-only IDs were found.
+- [x] Stage 2 discovery queue remains 43/43 dispositions complete.
+- [x] Next roadmap gate: Stage 4 — Structured catalogue migration. First inspect the current HTML data structure, schema, scripts, build process and Pages workflow. Preserve current UI and all 49 records; no cutover until generated output matches the existing catalogue exactly.
