@@ -161,6 +161,63 @@ def validate_parity(records: list[dict]) -> None:
                 fail(f"{row['id']}: migration parity mismatch in {field}: {row[field]!r} != {expected!r}")
 
 
+
+def validate_filter_regressions(records: list[dict]) -> None:
+    by_id = {record["id"]: record for record in records}
+
+    def country_matches(record: dict, country: str) -> bool:
+        display = record["display"]
+        if country in display["excluded_countries"]:
+            return False
+        uncertain = {"live_check", "check", "global_signup", "broad_marketplace"}
+        return country in display["country_codes"] or display["country_mode"] in uncertain
+
+    def evidence_matches(record: dict, evidence: str, country: str | None = None) -> bool:
+        display = record["display"]
+        mode = display["country_mode"]
+        if evidence == "confirmed":
+            return mode == "confirmed" and (
+                country in display["country_codes"] if country else bool(display["country_codes"])
+            )
+        if evidence == "check":
+            return mode in {"live_check", "check", "limited"}
+        if evidence == "broad":
+            return mode in {"broad_marketplace", "global_signup"}
+        return True
+
+    def minimum_age(record: dict, country: str | None = None) -> int:
+        display = record["display"]
+        if country and country in display["age_by_country"]:
+            return display["age_by_country"][country]
+        if record["age_minimum"] is not None:
+            return record["age_minimum"]
+        return 16 if display["age"].startswith("16+") else 18
+
+    required = {
+        "superprof": by_id.get("superprof"),
+        "redclive": by_id.get("redclive"),
+        "tiktok-creator-monetisation": by_id.get("tiktok-creator-monetisation"),
+        "contra": by_id.get("contra"),
+        "prolific": by_id.get("prolific"),
+    }
+    missing = [key for key, value in required.items() if value is None]
+    if missing:
+        fail(f"filter regression fixtures missing: {missing}")
+    superprof = required["superprof"]
+    expected_age = {"IE": 18, "NG": 18, "GB": 18, "US": 16, "IN": 13, "ZA": 16}
+    for country, expected in expected_age.items():
+        if minimum_age(superprof, country) != expected:
+            fail(f"Superprof age filter regression for {country}")
+    if minimum_age(superprof, "IE") <= 17 or minimum_age(superprof, "US") > 17:
+        fail("Superprof 16–17 age filter must differ between Ireland and US")
+    if not country_matches(required["redclive"], "IE") or country_matches(required["redclive"], "NG"):
+        fail("Ireland-only country filter regression for RED C Live")
+    tiktok = required["tiktok-creator-monetisation"]
+    if evidence_matches(tiktok, "confirmed", "UK") or not evidence_matches(tiktok, "check", "UK"):
+        fail("feature-dependent TikTok evidence filter regression")
+    if not evidence_matches(required["contra"], "broad") or not evidence_matches(required["prolific"], "confirmed", "IE"):
+        fail("broad/confirmed evidence filter regression")
+
 def render_cards(records: list[dict]) -> str:
     cards = []
     for record in records:
@@ -206,6 +263,7 @@ def main() -> None:
         fail("data/opportunities.json must contain a non-empty array")
     validate_records(records, schema)
     validate_parity(records)
+    validate_filter_regressions(records)
 
     html = INDEX.read_text(encoding="utf-8")
     has_start = START in html
