@@ -5,7 +5,10 @@ from __future__ import annotations
 import csv
 import json
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
@@ -218,6 +221,26 @@ def validate_filter_regressions(records: list[dict]) -> None:
     if not evidence_matches(required["upwork"], "broad") or not evidence_matches(required["prolific"], "confirmed", "IE"):
         fail("broad/confirmed evidence filter regression")
 
+
+def validate_inline_javascript(html: str) -> None:
+    node = shutil.which("node")
+    if not node:
+        print("Node.js not found; skipped inline JavaScript syntax check.")
+        return
+    blocks = re.findall(r"<script\\b([^>]*)>([\\s\\S]*?)</script>", html, flags=re.IGNORECASE)
+    checked = 0
+    for attributes, body in blocks:
+        if "application/ld+json" in attributes.lower() or not body.strip():
+            continue
+        with tempfile.TemporaryDirectory() as directory:
+            script_path = Path(directory) / "inline-script.js"
+            script_path.write_text(body, encoding="utf-8")
+            result = subprocess.run([node, "--check", str(script_path)], capture_output=True, text=True)
+            if result.returncode:
+                fail("inline JavaScript syntax error: " + result.stderr.strip())
+            checked += 1
+    print(f"Inline JavaScript syntax check passed ({checked} script block(s)).")
+
 def render_cards(records: list[dict]) -> str:
     cards = []
     for record in records:
@@ -276,13 +299,15 @@ def main() -> None:
         if end_at < start_at:
             fail("catalogue generation markers are out of order")
         output = html[:start_at] + "\n" + render_cards(records) + "\n" + html[end_at:]
+        validate_inline_javascript(output)
         INDEX.write_text(output, encoding="utf-8")
         generated_ids = re.findall(r'"id":\s*"([^"]+)"', output[start_at:start_at + len(render_cards(records)) + 100])
         if len(generated_ids) != len(records) or len(set(generated_ids)) != len(records):
             fail("generated HTML card IDs do not match structured data")
         print(f"Built {len(records)} catalogue cards; schema, country evidence, sources, audit, queue and parity checks passed.")
     else:
-        print(f"Validated {len(records)} structured records and legacy parity; HTML generation markers not installed yet.")
+        validate_inline_javascript(html)
+        print(f"Validated {len(records)} structured records and migration parity; HTML generation markers not installed yet.")
 
 
 if __name__ == "__main__":
